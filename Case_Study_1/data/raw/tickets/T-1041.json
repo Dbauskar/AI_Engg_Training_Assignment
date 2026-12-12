@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1041",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Second laptop, same mess: CloudSync won't sync, and I've already rebooted twice. The CloudSync tray menu isn't giving me anything useful. Please don't send another generic restart tip.",
+ "resolution_summary": "For E-4096, use csync probe --dhcp --level 1, restart the file-sync desktop client service 'dhcp-guard', then confirm the status light/entry shows code READY-89.",
+ "error_code": "E-4096",
+ "date": "2024-07-18"
+}

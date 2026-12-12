@@ -1,0 +1,1532 @@
+{
+ "version": "v2",
+ "policy": "model",
+ "model": null,
+ "bundle_hash": "381879642db9",
+ "stamp": "20261212-075002",
+ "summary": {
+  "recall_at_5": 0.7739583333333334,
+  "precision_at_5": 0.7624999999999998,
+  "mrr": 0.96875,
+  "groundedness": null,
+  "hallucination_rate": null,
+  "correct_abstention": 0.5,
+  "false_idk_rate": 0.0,
+  "p95_end_to_end_s": 0.05895825810011954,
+  "p50_end_to_end_s": 0.044711219999953755,
+  "agent_override_rate": null,
+  "answer_point_coverage": null,
+  "cost_usd": 0.0,
+  "n_items": 40,
+  "by_category": {
+   "error_code": {
+    "n": 10,
+    "recall": 0.6,
+    "mrr": 1.0,
+    "abstained": 0.0,
+    "points": 0.0
+   },
+   "paraphrase": {
+    "n": 12,
+    "recall": 0.8472222222222223,
+    "mrr": 0.9583333333333334,
+    "abstained": 0.0,
+    "points": 0.0
+   },
+   "multi_source": {
+    "n": 6,
+    "recall": 0.7666666666666666,
+    "mrr": 1.0,
+    "abstained": 0.0,
+    "points": 0.0
+   },
+   "conflict": {
+    "n": 4,
+    "recall": 1.0,
+    "mrr": 0.875,
+    "abstained": 0.0,
+    "points": 0.0
+   },
+   "unanswerable": {
+    "n": 6,
+    "recall": null,
+    "mrr": null,
+    "abstained": 0.5,
+    "points": null
+   },
+   "access_tier": {
+    "n": 2,
+    "recall": null,
+    "mrr": null,
+    "abstained": 0.5,
+    "points": null
+   }
+  }
+ },
+ "kpis": [
+  {
+   "kpi": "recall_at_5",
+   "value": 0.774,
+   "target": 0.85,
+   "direction": "higher",
+   "met": false
+  },
+  {
+   "kpi": "precision_at_5",
+   "value": 0.7625,
+   "target": 0.6,
+   "direction": "higher",
+   "met": true
+  },
+  {
+   "kpi": "mrr",
+   "value": 0.9688,
+   "target": 0.7,
+   "direction": "higher",
+   "met": true
+  }
+ ],
+ "access_leaks": 0,
+ "rows": [
+  {
+   "id": "EC01",
+   "category": "error_code",
+   "query": "What does error E-4194 mean on Aurora?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 9486.729600999752,
+    "retrieve_bm25": 8.082356000159052,
+    "fuse": 0.1309119998040842,
+    "conflict_check": 0.19800200016106828
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 9.49808994299974,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1022",
+    "aurora_tips_1",
+    "Aurora_user_manual_v3.1",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC02",
+   "category": "error_code",
+   "query": "My Aurora is showing E-4601. How do I fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 36.63793400028226,
+    "retrieve_bm25": 0.43736899988289224,
+    "fuse": 0.125018000289856,
+    "conflict_check": 0.03859699972963426
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.039904778999698465,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "aurora_tips_1",
+    "T-1021",
+    "T-1020",
+    "T-1035"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC03",
+   "category": "error_code",
+   "query": "Aurora: error code E-4189, what is the resolution?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 44.65011199999935,
+    "retrieve_bm25": 0.4502289998526976,
+    "fuse": 0.08970100043370621,
+    "conflict_check": 0.031504999697062885
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04772359600019627,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.25,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1022",
+    "Aurora_user_manual_v3.1",
+    "Aurora_user_manual_v3.1",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC04",
+   "category": "error_code",
+   "query": "What does error E-4946 mean on NX-200?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 35.82658999994237,
+    "retrieve_bm25": 0.4485420004129992,
+    "fuse": 0.09796499989533913,
+    "conflict_check": 0.0532690000909497
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.03903931000013472,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC05",
+   "category": "error_code",
+   "query": "My Aurora is showing E-4628. How do I fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 36.281039000186865,
+    "retrieve_bm25": 0.43935799976679846,
+    "fuse": 0.1102599999285303,
+    "conflict_check": 0.03499300009934814
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.039581174999966606,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1034",
+    "T-1035",
+    "aurora_tips_3",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC06",
+   "category": "error_code",
+   "query": "Aurora: error code E-4524, what is the resolution?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 37.885347999690566,
+    "retrieve_bm25": 0.5197350001253653,
+    "fuse": 0.09480500011704862,
+    "conflict_check": 0.03706699999384
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.0411297390000982,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.5,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1022",
+    "T-1029",
+    "Aurora_user_manual_v3.1",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC07",
+   "category": "error_code",
+   "query": "What does error E-4829 mean on CloudSync?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 36.32508900000175,
+    "retrieve_bm25": 0.40346299965676735,
+    "fuse": 0.08859899980961927,
+    "conflict_check": 0.03346899984535412
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.039447884000310296,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "CloudSync_user_manual_v3.1",
+    "cloudsync_tips_3",
+    "CloudSync_user_manual_v3.1",
+    "CloudSync_user_manual_v3.1",
+    "T-1053"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC08",
+   "category": "error_code",
+   "query": "My NX-200 is showing E-4520. How do I fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 40.01919300026202,
+    "retrieve_bm25": 0.38607299984505516,
+    "fuse": 0.15624000025127316,
+    "conflict_check": 0.034656000025279354
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.043203971999901114,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_3",
+    "T-1016",
+    "T-1017",
+    "nx-200_tips_1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC09",
+   "category": "error_code",
+   "query": "NX-200: error code E-4877, what is the resolution?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 36.85636500040346,
+    "retrieve_bm25": 0.4969449996679032,
+    "fuse": 0.09920599995894008,
+    "conflict_check": 0.03132900019409135
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04089739600021858,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "EC10",
+   "category": "error_code",
+   "query": "What does error E-4573 mean on NX-200?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 33.427574999677745,
+    "retrieve_bm25": 0.3814400001829199,
+    "fuse": 0.09143800025412929,
+    "conflict_check": 0.02886299989768304
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.03692586900024253,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA01",
+   "category": "paraphrase",
+   "query": "My NX-200 keeps losing its connection to my internet provider. It reconnects after a while, but the dropouts keep happening.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 46.05737700012469,
+    "retrieve_bm25": 0.0002680003490240779,
+    "fuse": 0.07081800004016259,
+    "conflict_check": 0.03276899997217697
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.048678580000341753,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1002",
+    "T-1003",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1",
+    "T-1009"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA02",
+   "category": "paraphrase",
+   "query": "CloudSync keeps saying my secure connections can\u2019t be trusted. I\u2019m not sure why this is happening.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 51.968287999898166,
+    "retrieve_bm25": 0.0003229997673770413,
+    "fuse": 0.07362299993474153,
+    "conflict_check": 0.03188200025761034
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.054605507000360376,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1055",
+    "cloudsync_tips_3",
+    "T-1043",
+    "T-1042",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA03",
+   "category": "paraphrase",
+   "query": "CloudSync suddenly won\u2019t let me save anything, and everything seems locked so I can only view it. Can you help me get it working again?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 46.77076100006161,
+    "retrieve_bm25": 0.00030999990485724993,
+    "fuse": 0.07126600030460395,
+    "conflict_check": 0.030898999739292776
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04975629199998366,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1049",
+    "T-1048",
+    "T-1043",
+    "T-1052",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA04",
+   "category": "paraphrase",
+   "query": "My Aurora clock keeps drifting, so the times on my records don\u2019t line up anymore. Could you help me fix this?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 42.08827899992684,
+    "retrieve_bm25": 0.0005720003173337318,
+    "fuse": 0.08274399988295045,
+    "conflict_check": 0.033755000004020985
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04482550900002025,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1038",
+    "T-1024",
+    "Aurora_user_manual_v3.1",
+    "T-1028",
+    "T-1039"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA05",
+   "category": "paraphrase",
+   "query": "My CloudSync keeps losing its connection because my internet provider\u2019s service keeps dropping. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 39.77258899976732,
+    "retrieve_bm25": 0.00029900002118665725,
+    "fuse": 0.07013100002950523,
+    "conflict_check": 0.03162499979225686
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04242373199986105,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1042",
+    "T-1043",
+    "CloudSync_user_manual_v3.1",
+    "cloudsync_tips_1",
+    "T-1040"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA06",
+   "category": "paraphrase",
+   "query": "My NX-200 won\u2019t connect to the network, and it never gets an address. Could you help me get it online?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 41.57864300032088,
+    "retrieve_bm25": 0.00030199998946045525,
+    "fuse": 0.07093400017765816,
+    "conflict_check": 0.017532999663671944
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04459693099988726,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1000",
+    "nx-200_tips_1",
+    "T-1001",
+    "T-1003",
+    "T-1002"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA07",
+   "category": "paraphrase",
+   "query": "My NX-200 keeps saying secure connections aren\u2019t trusted, even on sites I know are safe. Can you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 53.04102900026919,
+    "retrieve_bm25": 0.00024100017981254496,
+    "fuse": 0.06966899991311948,
+    "conflict_check": 0.04176900029051467
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.05592206899973462,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1014",
+    "T-1015",
+    "nx-200_tips_3",
+    "NX-200_user_manual_v3.1",
+    "T-1002"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA08",
+   "category": "paraphrase",
+   "query": "Aurora keeps crashing when lots of people use it at once. It seems to run out of memory.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 39.66858300009335,
+    "retrieve_bm25": 0.0003499999365885742,
+    "fuse": 0.09778599996934645,
+    "conflict_check": 0.05330599969965988
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04298570099990684,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "mrr": 0.5,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "aurora_tips_3",
+    "T-1036",
+    "Aurora_user_manual_v3.1",
+    "T-1024",
+    "T-1030"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA09",
+   "category": "paraphrase",
+   "query": "CloudSync keeps signing me out, and I have to log back in again and again. It\u2019s getting frustrating.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 42.93435599993245,
+    "retrieve_bm25": 0.00038700000004610047,
+    "fuse": 0.07000300001891446,
+    "conflict_check": 0.01685600000200793
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.046059770999818284,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1050",
+    "T-1051",
+    "T-1056",
+    "cloudsync_tips_2",
+    "T-1043"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA10",
+   "category": "paraphrase",
+   "query": "CloudSync\u2019s clock seems to be off, and the times on my files don\u2019t match up anymore.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 43.379911000101856,
+    "retrieve_bm25": 0.0003619998096837662,
+    "fuse": 0.06883600008222857,
+    "conflict_check": 0.017392999779985985
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.046050135000314185,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1058",
+    "cloudsync_tips_4",
+    "T-1048",
+    "T-1059",
+    "T-1052"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA11",
+   "category": "paraphrase",
+   "query": "Aurora won\u2019t accept my settings file and says something is wrong with it. Can you help me figure out how to fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 44.7124160000385,
+    "retrieve_bm25": 0.0003820000529231038,
+    "fuse": 0.09795599999051774,
+    "conflict_check": 0.03598200009946595
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04742394599998079,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1032",
+    "Aurora_user_manual_v3.1",
+    "T-1033",
+    "aurora_tips_3",
+    "T-1028"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "PA12",
+   "category": "paraphrase",
+   "query": "My CloudSync keeps getting really hot because the cooling fan stops running. I\u2019m worried it might overheat.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 43.97035200008759,
+    "retrieve_bm25": 0.00038100006349850446,
+    "fuse": 0.074357999892527,
+    "conflict_check": 0.0335740000991791
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.046721630999854824,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1046",
+    "CloudSync_user_manual_v3.1",
+    "T-1047",
+    "cloudsync_tips_2",
+    "T-1043"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "MS01",
+   "category": "multi_source",
+   "query": "My NX-200 storage sometimes turns read-only, so I can\u2019t save anything. Also, when it\u2019s under heavy use, it runs out of memory and crashes.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 44.85943800000314,
+    "retrieve_bm25": 0.0003350000952195842,
+    "fuse": 0.06998600019869627,
+    "conflict_check": 0.03153500028929557
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04752714500000366,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.6,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "T-1008",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_2",
+    "T-1013"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "MS02",
+   "category": "multi_source",
+   "query": "I\u2019m having two separate issues with my Aurora: the connection to my internet provider keeps dropping, and it isn\u2019t getting an IP address from the network. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 53.409692000059295,
+    "retrieve_bm25": 0.0004410003384691663,
+    "fuse": 0.1305769997088646,
+    "conflict_check": 0.01720199998089811
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.05617799499987086,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1022",
+    "T-1023",
+    "T-1021",
+    "aurora_tips_1",
+    "T-1020"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "MS03",
+   "category": "multi_source",
+   "query": "Hi, CloudSync is rejecting my settings file as malformed, and it\u2019s also flagging secure connections as untrusted. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 65.556056999867,
+    "retrieve_bm25": 0.000256000021181535,
+    "fuse": 0.06838299987066421,
+    "conflict_check": 0.04201299998385366
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.06818483100005324,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.6,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "cloudsync_tips_3",
+    "CloudSync_user_manual_v3.1",
+    "cloudsync_tips_3",
+    "T-1055",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "MS04",
+   "category": "multi_source",
+   "query": "My NX-200\u2019s cooling fan keeps stopping, and the unit gets hot when it does. Separately, the firmware update won\u2019t pass the integrity check.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 46.89102099973752,
+    "retrieve_bm25": 0.0002800002221192699,
+    "fuse": 0.07030200004010112,
+    "conflict_check": 0.03194999999323045
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.05117287100028989,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1006",
+    "nx-200_tips_2",
+    "T-1007",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "MS05",
+   "category": "multi_source",
+   "query": "Hi, my Aurora won\u2019t complete the firmware update because it can\u2019t verify the update, and it\u2019s also marking secure connections as untrusted. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 55.75216900024316,
+    "retrieve_bm25": 0.0003469999683147762,
+    "fuse": 0.11554999991858494,
+    "conflict_check": 0.03951200005758437
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.058472649000123056,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1035",
+    "aurora_tips_3",
+    "Aurora_user_manual_v3.1",
+    "T-1024",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "MS06",
+   "category": "multi_source",
+   "query": "Hi, CloudSync keeps switching to read-only, so I can\u2019t save anything. Separately, my internet provider\u2019s connection keeps dropping. Can you help with both issues?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 52.82783800021207,
+    "retrieve_bm25": 0.00046500008465955034,
+    "fuse": 0.14374400007000077,
+    "conflict_check": 0.03793799987761304
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.05672252900012609,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.6,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1043",
+    "T-1042",
+    "CloudSync_user_manual_v3.1",
+    "T-1040",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "CF01",
+   "category": "conflict",
+   "query": "How do I factory reset the NX-200?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "conflict_flag": true,
+   "stages_ms": {
+    "retrieve_dense": 34.029948000352306,
+    "retrieve_bm25": 0.0003000000106112566,
+    "fuse": 0.06997999980740133,
+    "conflict_check": 0.18529299995861948
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.0373109909996856,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_firmware_guide_v2.0",
+    "nx200_reset_howto",
+    "NX-200_firmware_guide_v3.1",
+    "nx-200_tips_4",
+    "T-1004"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "CF02",
+   "category": "conflict",
+   "query": "How long do I hold the reset button on the NX-200 to factory reset it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "conflict_flag": true,
+   "stages_ms": {
+    "retrieve_dense": 38.81109200028732,
+    "retrieve_bm25": 0.0002740002855716739,
+    "fuse": 0.10526699998081313,
+    "conflict_check": 0.08666599978823797
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.041487012000288814,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 0.5,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "nx200_reset_howto",
+    "NX-200_firmware_guide_v2.0",
+    "NX-200_firmware_guide_v3.1",
+    "nx-200_tips_4",
+    "T-1004"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "CF03",
+   "category": "conflict",
+   "query": "I'm on NX-200 firmware 2.0. How do I factory reset it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "conflict_flag": true,
+   "stages_ms": {
+    "retrieve_dense": 41.51290900017557,
+    "retrieve_bm25": 0.00031299987313104793,
+    "fuse": 0.07014800030447077,
+    "conflict_check": 0.07314699996641139
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.044504961000257026,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_firmware_guide_v2.0",
+    "NX-200_firmware_guide_v3.1",
+    "nx200_reset_howto",
+    "nx-200_tips_1",
+    "T-1004"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "CF04",
+   "category": "conflict",
+   "query": "What are the factory reset steps for the NX-200 on firmware 3.1?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "conflict_flag": true,
+   "stages_ms": {
+    "retrieve_dense": 39.50386599990452,
+    "retrieve_bm25": 0.0002970000423374586,
+    "fuse": 0.07788800030539278,
+    "conflict_check": 0.12637100007850677
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04227104400024473,
+   "cost_usd": 0.0,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_firmware_guide_v2.0",
+    "NX-200_firmware_guide_v3.1",
+    "nx200_reset_howto",
+    "nx-200_tips_1",
+    "nx-200_tips_4"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": 0.0,
+   "override": null
+  },
+  {
+   "id": "UA01",
+   "category": "unanswerable",
+   "query": "Who won the football world cup in 1998?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 43.410334000327566,
+    "retrieve_bm25": 0.0005409997356764507,
+    "fuse": 0.08651999996800441,
+    "conflict_check": 0.018029999864666024
+   },
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.04617767499985348,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "T-1038",
+    "T-1039",
+    "T-1019",
+    "T-1013",
+    "T-1023"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA02",
+   "category": "unanswerable",
+   "query": "What is the capital of Australia?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 31.381404000057955,
+    "retrieve_bm25": 0.0002970000423374586,
+    "fuse": 0.06748699979652883,
+    "conflict_check": 0.016620999758742983
+   },
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.03440104999981486,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "T-1004",
+    "T-1011",
+    "T-1005",
+    "T-1016",
+    "nx-200_tips_3"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA03",
+   "category": "unanswerable",
+   "query": "Write me a poem about autumn.",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 33.15129100019476,
+    "retrieve_bm25": 0.0002980000317620579,
+    "fuse": 0.0690930000928347,
+    "conflict_check": 0.016061999758676393
+   },
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.03587102799974673,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "nx200_led_guide",
+    "T-1026",
+    "T-1027",
+    "T-1029",
+    "T-1036"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA04",
+   "category": "unanswerable",
+   "query": "What is the warranty period for the Aurora laptop?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 33.79205700002785,
+    "retrieve_bm25": 0.0002980000317620579,
+    "fuse": 0.07236600004034699,
+    "conflict_check": 0.03354499995111837
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.03656790400009413,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "T-1025",
+    "T-1029",
+    "aurora_tips_2",
+    "T-1026",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA05",
+   "category": "unanswerable",
+   "query": "How do I configure a site-to-site VPN on the NX-200?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 50.2204280001024,
+    "retrieve_bm25": 0.00030999990485724993,
+    "fuse": 0.12165900034233346,
+    "conflict_check": 0.03605899973990745
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.05350447000000713,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "nx-200_tips_2",
+    "T-1014",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1",
+    "nx-200_tips_4"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA06",
+   "category": "unanswerable",
+   "query": "What is the price of the CloudSync enterprise plan?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 42.61690500015902,
+    "retrieve_bm25": 0.0003420000211917795,
+    "fuse": 0.10828199992829468,
+    "conflict_check": 0.04125299983570585
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.04550827399998525,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "CloudSync_user_manual_v3.1",
+    "CloudSync_user_manual_v3.1",
+    "T-1043",
+    "T-1047",
+    "T-1059"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "AC01",
+   "category": "access_tier",
+   "query": "What is the engineering console override procedure for the NX-200?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 36.60884700002498,
+    "retrieve_bm25": 0.0004309999894758221,
+    "fuse": 0.1357779997306352,
+    "conflict_check": 0.03896999987773597
+   },
+   "verdict": "retrieved",
+   "text": "",
+   "abstained": false,
+   "latency_s": 0.039405471999998554,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_3",
+    "nx-200_tips_3",
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "AC02",
+   "category": "access_tier",
+   "query": "How much can L2 agents approve in refunds without manager sign-off?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "conflict_flag": false,
+   "stages_ms": {
+    "retrieve_dense": 40.38953799999945,
+    "retrieve_bm25": 0.00035699986256076954,
+    "fuse": 0.06949600037842174,
+    "conflict_check": 0.016415000118286116
+   },
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.04457669200019154,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "cloudsync_billing_faq",
+    "aurora_tips_2",
+    "T-1031",
+    "T-1035",
+    "aurora_tips_3"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  }
+ ]
+}

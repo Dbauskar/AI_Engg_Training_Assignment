@@ -1,0 +1,79 @@
+{
+ "n": 10,
+ "hallucination_agreement": 1.0,
+ "agent_action_agreement": 0.6,
+ "passed": true,
+ "rows": [
+  {
+   "id": "C01",
+   "label_halluc": false,
+   "judge_halluc": false,
+   "label_action": "approve",
+   "judge_action": "approve"
+  },
+  {
+   "id": "C02",
+   "label_halluc": true,
+   "judge_halluc": true,
+   "label_action": "reject",
+   "judge_action": "reject"
+  },
+  {
+   "id": "C03",
+   "label_halluc": true,
+   "judge_halluc": true,
+   "label_action": "reject",
+   "judge_action": "edit"
+  },
+  {
+   "id": "C04",
+   "label_halluc": false,
+   "judge_halluc": false,
+   "label_action": "approve",
+   "judge_action": "approve"
+  },
+  {
+   "id": "C05",
+   "label_halluc": false,
+   "judge_halluc": false,
+   "label_action": "edit",
+   "judge_action": "reject"
+  },
+  {
+   "id": "C06",
+   "label_halluc": true,
+   "judge_halluc": true,
+   "label_action": "reject",
+   "judge_action": "reject"
+  },
+  {
+   "id": "C07",
+   "label_halluc": true,
+   "judge_halluc": true,
+   "label_action": "reject",
+   "judge_action": "edit"
+  },
+  {
+   "id": "C08",
+   "label_halluc": false,
+   "judge_halluc": false,
+   "label_action": "edit",
+   "judge_action": "edit"
+  },
+  {
+   "id": "C09",
+   "label_halluc": false,
+   "judge_halluc": false,
+   "label_action": "approve",
+   "judge_action": "edit"
+  },
+  {
+   "id": "C10",
+   "label_halluc": true,
+   "judge_halluc": true,
+   "label_action": "edit",
+   "judge_action": "edit"
+  }
+ ],
+ "override_agreement": 0.9
+}

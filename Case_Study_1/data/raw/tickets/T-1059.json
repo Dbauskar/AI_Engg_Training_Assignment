@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1059",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "This is getting frustrating. CloudSync keeps showing files with times that don\u2019t make sense, so I can\u2019t tell what updated last. Please sort it out.",
+ "resolution_summary": "E-4649 was handled by running `csync check --ntp --level 3`, restarting the file-sync desktop client service 'ntp-mgr', and confirming the status light/entry shows code READY-41.",
+ "error_code": "E-4649",
+ "date": "2024-04-03"
+}

@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1049",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Not happy: the app opens, but saving does nothing. I\u2019ve rebooted my laptop once and need these changes synced before a meeting. Please sort it out.",
+ "resolution_summary": "E-4092: csync repair --wprot --level 4; restart the file-sync desktop client service 'wprot-core'; confirm the status light/entry shows code READY-16.",
+ "error_code": "E-4092",
+ "date": "2024-02-28"
+}

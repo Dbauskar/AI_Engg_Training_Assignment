@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1046",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "\u201cCloudSync has been acting weird, and the computer gets really warm after I leave it syncing. I found the tray menu but don\u2019t know what to try.\u201d",
+ "resolution_summary": "For E-4145, run csync probe --fan --level 2, restart the file-sync desktop client service 'fan-agent', and confirm the status light/entry shows code OK-97.",
+ "error_code": "E-4145",
+ "date": "2024-02-20"
+}

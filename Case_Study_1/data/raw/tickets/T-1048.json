@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1048",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Hey, my sync thing suddenly stopped taking changes. The folder looks normal, but every new file disappears, and I can\u2019t tell if I changed a setting. I\u2019m using the desktop app; the menu by the clock is still there. Could you take a look?",
+ "resolution_summary": "E-4092: csync repair --wprot --level 4; restart the file-sync desktop client service 'wprot-core'; confirm the status light/entry shows code READY-16.",
+ "error_code": "E-4092",
+ "date": "2024-09-03"
+}

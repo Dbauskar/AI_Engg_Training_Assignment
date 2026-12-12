@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1056",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Customer: It keeps quitting when I try to move a bunch of folders, and then I have to open it again. I can't tell whether the latest batch went through. This started yesterday after I added a lot of photos.",
+ "resolution_summary": "E-4710 recovery: run csync check --mem --level 3; restart the file-sync desktop client service 'mem-agent'; then confirm the status light/entry shows code OK-12 in the CloudSync tray menu.",
+ "error_code": "E-4710",
+ "date": "2024-09-15"
+}

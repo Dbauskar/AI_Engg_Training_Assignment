@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1051",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Enough. CloudSync has signed me out again; I have had to log in three times today. Please fix this.",
+ "resolution_summary": "For E-4551, follow these steps: 1) csync check --token --level 1; 2) restart the file-sync desktop client service 'token-core'; 3) confirm the status light/entry shows code READY-40.",
+ "error_code": "E-4551",
+ "date": "2024-04-19"
+}

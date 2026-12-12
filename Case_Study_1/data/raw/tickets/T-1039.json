@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1039",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "Clock is off again. Meeting notes show one time, the laptop says another, and I'm tired of correcting it. Please fix it without making me dig through settings.",
+ "resolution_summary": "For E-4190, run aurora-diag check --ntp --level 1, restart the business laptop service 'ntp-core', then confirm the status light/entry shows code OK-84.",
+ "error_code": "E-4190",
+ "date": "2024-04-03"
+}

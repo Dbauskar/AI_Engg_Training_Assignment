@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1032",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "Hey, my settings won't load, and the laptop keeps rejecting the file. I\u2019m not sure what I changed, but I need to get back into the usual setup.",
+ "resolution_summary": "For E-4644, run `aurora-diag reset --schema --level 1`, restart the business laptop service 'schema-agent', then confirm the status light/entry shows code OK-60.",
+ "error_code": "E-4644",
+ "date": "2024-02-07"
+}

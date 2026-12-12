@@ -1,0 +1,20 @@
+# Only models present in this OpenRouter key's catalogue (see plan.md section 2).
+cheap: openai/gpt-6-luna
+strong: anthropic/claude-sonnet-5.5
+fallback:
+  cheap: anthropic/claude-haiku-5.5      # different provider from the OpenAI primary
+  strong: openai/gpt-6-luna-pro          # different provider from the Anthropic primary
+judge:
+  for_anthropic_outputs: openai/gpt-6-luna-pro
+  for_openai_outputs: anthropic/claude-haiku-5.5
+generation:
+  temperature: 0.1
+  max_tokens: 500
+  reasoning_effort: low   # both tiers are reasoning models; max_tokens counts hidden reasoning, so 'medium' sometimes returns empty text
+  timeout_s: 8
+  retries: 1
+pricing_per_mtok:        # USD per million tokens (OpenRouter catalogue); used only for the router's cost-if-strong estimate
+  openai/gpt-6-luna: {in: 0.10, out: 0.50}
+  openai/gpt-6-luna-pro: {in: 0.10, out: 0.50}
+  anthropic/claude-haiku-5.5: {in: 0.10, out: 0.50}
+  anthropic/claude-sonnet-5.5: {in: 2.00, out: 10.00}

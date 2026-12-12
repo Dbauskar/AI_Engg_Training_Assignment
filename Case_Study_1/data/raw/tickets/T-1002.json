@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1002",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "My internet keeps cutting out, then comes back for a bit. I haven\u2019t changed anything and it\u2019s making work pretty difficult. Could someone help get it stable?",
+ "resolution_summary": "E-4886: nxctl check --wan --level 1; restart the enterprise router service 'wan-core'; confirm the status light/entry shows code OK-34.",
+ "error_code": "E-4886",
+ "date": "2024-01-15"
+}

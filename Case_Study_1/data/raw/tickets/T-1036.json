@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1036",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "My Aurora keeps falling over when I have a lot open. It was fine earlier, but now the app just disappears and I have to start again. I'm not sure what changed.",
+ "resolution_summary": "E-4812 was addressed by running aurora-diag reset --mem --level 1, restarting the business laptop service 'mem-guard', and confirming the status light/entry shows code READY-59.",
+ "error_code": "E-4812",
+ "date": "2024-06-02"
+}

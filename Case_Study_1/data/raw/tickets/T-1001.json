@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1001",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "This is still down. Devices see the network, but there's no connection, and I need this fixed soon.",
+ "resolution_summary": "E-4463 calls for nxctl check --dhcp --level 4, restarting the enterprise router service 'dhcp-mgr', and confirming the status light/entry shows code OK-89.",
+ "error_code": "E-4463",
+ "date": "2024-03-08"
+}

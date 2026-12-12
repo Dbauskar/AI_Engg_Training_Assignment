@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1040",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "CloudSync keeps sitting there like it can't get online, and my folders haven't moved since this morning. I don't know what changed; the little tray thing just looks wrong.",
+ "resolution_summary": "E-4096 was addressed with csync probe --dhcp --level 1, restart the file-sync desktop client service 'dhcp-guard', and confirm the status light/entry shows code READY-89.",
+ "error_code": "E-4096",
+ "date": "2024-08-12"
+}

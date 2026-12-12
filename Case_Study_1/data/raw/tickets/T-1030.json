@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1030",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "Hey, my Aurora keeps kicking me out while I\u2019m working, and then I have to sign in again. It\u2019s happened a bunch today. Can someone sort it?",
+ "resolution_summary": "E-4487 was resolved by running aurora-diag repair --token --level 4, restarting the business laptop service 'token-agent', and confirming the status light/entry shows code OK-44.",
+ "error_code": "E-4487",
+ "date": "2024-09-22"
+}

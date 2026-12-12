@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1004",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Hey, I tried updating our NX-200 and it keeps stopping before it finishes. The web console at 192.168.1.1 leaves me unsure whether anything took, and we need the router back before the evening shift.",
+ "resolution_summary": "E-4573: nxctl probe --fwsum --level 1; restart the enterprise router service 'fwsum-mgr'; confirm the status light/entry shows code READY-66.",
+ "error_code": "E-4573",
+ "date": "2024-04-15"
+}

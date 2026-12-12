@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1009",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "This is getting ridiculous. The router keeps dropping every change I save, and now I can't store anything at all. Please sort it out without sending me in circles.",
+ "resolution_summary": "To clear E-4946, run nxctl check --wprot --level 4, restart the enterprise router service 'wprot-guard', and confirm the status light/entry shows code READY-80.",
+ "error_code": "E-4946",
+ "date": "2024-08-12"
+}

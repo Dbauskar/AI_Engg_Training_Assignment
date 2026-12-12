@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1012",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "My settings upload keeps getting bounced, and I can't tell what's wrong. I tried again twice; can someone get it accepted?",
+ "resolution_summary": "E-4476 was addressed using `nxctl reset --schema --level 1`; the remaining actions are to restart the enterprise router service 'schema-core' and confirm the status light/entry shows code OK-61.",
+ "error_code": "E-4476",
+ "date": "2024-08-22"
+}

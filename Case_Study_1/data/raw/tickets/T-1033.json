@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1033",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "This is frustrating\u2014the settings file gets bounced every time I try. Please just get the laptop working again.",
+ "resolution_summary": "E-4644 is addressed with `aurora-diag reset --schema --level 1`, restarting the business laptop service 'schema-agent', and confirming the status light/entry shows code OK-60.",
+ "error_code": "E-4644",
+ "date": "2024-10-15"
+}

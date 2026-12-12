@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1025",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "\u201cThis update is going nowhere. It quits and leaves me unsure if the laptop is usable. Please give me a clear fix, not another guess.\u201d",
+ "resolution_summary": "For E-4189, run aurora-diag probe --fwsum --level 1; restart the business laptop service 'fwsum-core'; confirm the status light/entry shows code OK-69.",
+ "error_code": "E-4189",
+ "date": "2024-07-03"
+}

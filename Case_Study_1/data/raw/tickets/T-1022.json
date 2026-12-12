@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1022",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "My internet keeps dropping out, and I have to reconnect again and again. It started this morning, and I\u2019m not sure what changed. Could someone help get it to stay up?",
+ "resolution_summary": "Error code E-4194 was addressed with aurora-diag reset --wan --level 1, a restart of the business laptop service 'wan-mgr', and confirmation that the status light/entry shows code OK-27.",
+ "error_code": "E-4194",
+ "date": "2024-03-18"
+}

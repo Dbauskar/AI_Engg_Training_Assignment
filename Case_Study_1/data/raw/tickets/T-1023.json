@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1023",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "Connection\u2019s still flapping. I rebooted once already and it didn\u2019t help. Please sort this out; I need a reliable link for work.",
+ "resolution_summary": "For E-4194, ran aurora-diag reset --wan --level 1, restarted the business laptop service 'wan-mgr', then confirmed the status light/entry showed code OK-27.",
+ "error_code": "E-4194",
+ "date": "2024-05-18"
+}

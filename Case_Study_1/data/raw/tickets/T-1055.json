@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1055",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Again, syncing stalled and the app says connections aren't trusted. This is blocking my work. I already quit and reopened CloudSync; please give me a fix that actually sticks.",
+ "resolution_summary": "For E-4911, run csync probe --cert --level 1, restart the file-sync desktop client service 'cert-agent', and confirm the status light/entry shows code OK-71.",
+ "error_code": "E-4911",
+ "date": "2024-02-19"
+}

@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1054",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "The sync icon has been acting strange since this morning. Files seem to sit there, and a couple of secure sign-ins got a warning even though I haven't changed anything. I restarted my laptop once but it didn't help.",
+ "resolution_summary": "For E-4911, run csync probe --cert --level 1, restart the file-sync desktop client service 'cert-agent', and confirm the status light/entry shows code OK-71.",
+ "error_code": "E-4911",
+ "date": "2024-03-16"
+}

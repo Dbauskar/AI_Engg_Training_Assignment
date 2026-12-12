@@ -1,0 +1,9 @@
+system,category,n,hit_at_5,mrr,p50_ms,p95_ms
+v1 dense (500-tok fixed),error_code,30,0.9,0.667,39,48
+v1 dense (500-tok fixed),paraphrase,60,0.833,0.71,54,68
+v2 dense only (structure chunks),error_code,30,1.0,0.892,40,47
+v2 dense only (structure chunks),paraphrase,60,0.867,0.655,52,65
+"v2 hybrid (BM25+dense, RRF)",error_code,30,1.0,1.0,42,47
+"v2 hybrid (BM25+dense, RRF)",paraphrase,60,0.833,0.649,54,65
+v2 hybrid + re-rank,error_code,30,1.0,0.944,1024,1078
+v2 hybrid + re-rank,paraphrase,60,0.667,0.456,1140,1270

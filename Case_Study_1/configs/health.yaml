@@ -1,0 +1,10 @@
+# Health monitor: rolling window over the active version's most recent traces (plan section 10.2 / 11.4).
+window: 20                  # queries; no automatic rollback until the window is full
+thresholds:
+  verifier_pass_rate: {min: 0.85}      # mean over answered (non-gated, non-abstained) queries
+  fallback_rate:      {max: 0.30}      # share of queries that used any fallback
+  p95_latency_s:      {max: 8.0}
+  guard_blocks:       {max: 2}         # output-guard blocks in the window
+  abstention_rate:    {max: 0.50}      # share of queries answered 'insufficient evidence' (golden set baseline is 0.15)
+amber_margin: 0.10          # within 10% of a threshold = amber
+breaker: {failures: 3, open_seconds: 60}

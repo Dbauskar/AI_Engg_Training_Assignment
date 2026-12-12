@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1000",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Hi, the router's been acting weird since this morning. My laptop and phone join the Wi-Fi, but neither can get online. I already restarted my laptop, with no luck. Could someone check what's going on?",
+ "resolution_summary": "For E-4463, run nxctl check --dhcp --level 4, restart the enterprise router service 'dhcp-mgr', and confirm the status light/entry shows code OK-89.",
+ "error_code": "E-4463",
+ "date": "2024-07-11"
+}

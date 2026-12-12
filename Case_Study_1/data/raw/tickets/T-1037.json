@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1037",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "This laptop locks up when I push it. Restarting didn't help. Fix it; I'm tired of losing work again.",
+ "resolution_summary": "For E-4812, I ran aurora-diag reset --mem --level 1, restarted the business laptop service 'mem-guard', and checked that the status light/entry shows code READY-59.",
+ "error_code": "E-4812",
+ "date": "2024-11-14"
+}

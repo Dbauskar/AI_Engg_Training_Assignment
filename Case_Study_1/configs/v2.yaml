@@ -1,0 +1,24 @@
+# Structure-aware chunks, hybrid retrieval, injection-line stripping.
+# Note: bge-small truncates input at 512 tokens, so manual chunks use 450 (plan's starting value was 600).
+version: v2
+embedding: {model: BAAI/bge-small-en-v1.5}
+chunking:
+  strategy: structure
+  manual: {size: 450, overlap: 80}
+  wiki: {size: 350, overlap: 40}
+  ticket: whole
+strip_injection: true
+retrieval:
+  mode: hybrid
+  top_k_per_retriever: 20
+  rrf_k: 60
+  bm25_mode: code_gated      # 'always' hurt paraphrase queries; see plan section 0.1
+  code_pattern: '\bE-\d{4}\b'
+  final_k: 5
+  max_per_doc: 2           # at most 2 chunks per document in the top-k: recall 0.77 -> 0.85 (retrieval-only eval), see README
+  min_similarity: 0.65       # dense cosine gate; sweep optimum (eval/sweep.py), lowest answerable golden query scores 0.74
+  min_bm25_exact: 8.0        # a strong keyword match (e.g. an exact error code) also opens the gate
+  rerank:
+    enabled: false           # decided by evaluation: kept only if it earns its ~400 ms
+    model: cross-encoder/ms-marco-MiniLM-L-6-v2
+    threshold: null

@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1020",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "My Aurora is on, but it still isn't getting online, and I can't tell what changed. I tried reconnecting once; could someone check it from the app?",
+ "resolution_summary": "For E-4601, run aurora-diag probe --dhcp --level 3, restart the business laptop service 'dhcp-guard', and confirm the status light/entry shows code OK-49.",
+ "error_code": "E-4601",
+ "date": "2024-12-21"
+}

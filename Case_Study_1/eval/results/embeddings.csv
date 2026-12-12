@@ -1,0 +1,5 @@
+model,query_group,n,recall_at_5,precision_at_5,mrr
+bge-small-en-v1.5,"short (error_code, conflict)",14,0.625,0.743,0.964
+bge-small-en-v1.5,"ticket-length (paraphrase, multi_source)",18,0.82,0.756,0.972
+all-MiniLM-L6-v2,"short (error_code, conflict)",14,0.607,0.629,0.821
+all-MiniLM-L6-v2,"ticket-length (paraphrase, multi_source)",18,0.884,0.811,0.972

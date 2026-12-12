@@ -1,0 +1,20 @@
+{
+ "para:NX-200:wan": "My NX-200 keeps losing its connection to my internet provider. It reconnects after a while, but the dropouts keep happening.",
+ "para:CloudSync:cert": "CloudSync keeps saying my secure connections can\u2019t be trusted. I\u2019m not sure why this is happening.",
+ "para:CloudSync:wprot": "CloudSync suddenly won\u2019t let me save anything, and everything seems locked so I can only view it. Can you help me get it working again?",
+ "para:Aurora:ntp": "My Aurora clock keeps drifting, so the times on my records don\u2019t line up anymore. Could you help me fix this?",
+ "para:CloudSync:wan": "My CloudSync keeps losing its connection because my internet provider\u2019s service keeps dropping. Could you help me figure out what\u2019s going on?",
+ "para:NX-200:dhcp": "My NX-200 won\u2019t connect to the network, and it never gets an address. Could you help me get it online?",
+ "para:NX-200:cert": "My NX-200 keeps saying secure connections aren\u2019t trusted, even on sites I know are safe. Can you help me figure out what\u2019s going on?",
+ "para:Aurora:mem": "Aurora keeps crashing when lots of people use it at once. It seems to run out of memory.",
+ "para:CloudSync:token": "CloudSync keeps signing me out, and I have to log back in again and again. It\u2019s getting frustrating.",
+ "para:CloudSync:ntp": "CloudSync\u2019s clock seems to be off, and the times on my files don\u2019t match up anymore.",
+ "para:Aurora:schema": "Aurora won\u2019t accept my settings file and says something is wrong with it. Can you help me figure out how to fix it?",
+ "para:CloudSync:fan": "My CloudSync keeps getting really hot because the cooling fan stops running. I\u2019m worried it might overheat.",
+ "multi:NX-200:wprot+NX-200:mem": "My NX-200 storage sometimes turns read-only, so I can\u2019t save anything. Also, when it\u2019s under heavy use, it runs out of memory and crashes.",
+ "multi:Aurora:wan+Aurora:dhcp": "I\u2019m having two separate issues with my Aurora: the connection to my internet provider keeps dropping, and it isn\u2019t getting an IP address from the network. Could you help me figure out what\u2019s going on?",
+ "multi:CloudSync:schema+CloudSync:cert": "Hi, CloudSync is rejecting my settings file as malformed, and it\u2019s also flagging secure connections as untrusted. Could you help me figure out what\u2019s going on?",
+ "multi:NX-200:fan+NX-200:fwsum": "My NX-200\u2019s cooling fan keeps stopping, and the unit gets hot when it does. Separately, the firmware update won\u2019t pass the integrity check.",
+ "multi:Aurora:fwsum+Aurora:cert": "Hi, my Aurora won\u2019t complete the firmware update because it can\u2019t verify the update, and it\u2019s also marking secure connections as untrusted. Could you help me figure out what\u2019s going on?",
+ "multi:CloudSync:wprot+CloudSync:wan": "Hi, CloudSync keeps switching to read-only, so I can\u2019t save anything. Separately, my internet provider\u2019s connection keeps dropping. Can you help with both issues?"
+}

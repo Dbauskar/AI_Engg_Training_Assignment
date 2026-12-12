@@ -1,0 +1,13 @@
+# Router policy (part of the version bundle). Complexity thresholds were tuned once from the misroute analysis in eval/router_eval.py
+# (first run: routed cost 53% of always-strong, target <= 40%; high-risk rules were left untouched).
+high_risk_to_strong: [conflict, injection_flag, internal_doc]
+low_confidence_below: 0.50          # retrieval confidence score (0-1); band 'Low' also counts
+complexity:
+  multi_error_codes: 2              # distinct error codes in the query
+  long_query_words: 60
+  multi_problem_markers: false      # tuned off: multi-problem questions were over-routed (MS01-03); the cheap model answered them fine
+  max_non_ticket_docs: 3            # tuned from 2: more distinct manual/wiki documents than this in the top results
+cascade:
+  enabled: true
+  min_pass_rate: 0.80               # a cheap draft below this (or with a forged citation) is re-run once on the strong model
+cost_cap_usd: 0.50                  # per session; above it, non-high-risk queries use the cheap model and cascade is skipped

@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1021",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "This laptop keeps failing to get me online. I've already wasted time rebooting it; please sort it out without sending me through a pile of settings.",
+ "resolution_summary": "For E-4601, run aurora-diag probe --dhcp --level 3, restart the business laptop service 'dhcp-guard', and confirm the status light/entry shows code OK-49.",
+ "error_code": "E-4601",
+ "date": "2024-03-04"
+}

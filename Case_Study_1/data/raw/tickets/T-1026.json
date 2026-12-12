@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1026",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "My Aurora keeps getting really warm, and I noticed the fan just quit. I\u2019m not sure if it\u2019s supposed to do that, but I need it for work tomorrow. Can someone sort it out?",
+ "resolution_summary": "Agent ran aurora-diag repair --fan --level 2, restarted the business laptop service 'fan-agent', and confirmed READY-75 for error code E-4823.",
+ "error_code": "E-4823",
+ "date": "2024-12-19"
+}

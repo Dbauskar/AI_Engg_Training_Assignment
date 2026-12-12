@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1019",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Still seeing the time mismatch on our router. This is disrupting our handoff, and I need it sorted without another long back-and-forth. Nothing obvious changed here.",
+ "resolution_summary": "E-4875 is handled by running `nxctl repair --ntp --level 4`, restarting the enterprise router service 'ntp-mgr', then checking for code OK-82 on the status light/entry.",
+ "error_code": "E-4875",
+ "date": "2024-11-24"
+}

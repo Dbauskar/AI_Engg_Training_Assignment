@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1029",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "This is ridiculous: my Aurora keeps refusing to save my work, and I have a deadline. It was fine yesterday; please tell me what to do.",
+ "resolution_summary": "E-4524 requires aurora-diag probe --wprot --level 2; restart the business laptop service 'wprot-mgr' and confirm the status light/entry shows code READY-24.",
+ "error_code": "E-4524",
+ "date": "2024-09-11"
+}

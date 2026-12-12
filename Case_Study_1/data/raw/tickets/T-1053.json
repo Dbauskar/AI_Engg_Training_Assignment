@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1053",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "CloudSync stopped syncing again. Settings are apparently broken, and the tray menu isn't helping. I need this fixed today; I have already restarted my computer twice and don't want to keep guessing.",
+ "resolution_summary": "E-4829 was addressed with csync repair --schema --level 3; restart the file-sync desktop client service 'schema-mgr' and verify the status light/entry shows code READY-47.",
+ "error_code": "E-4829",
+ "date": "2024-10-10"
+}

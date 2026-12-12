@@ -1,0 +1,142 @@
+[
+ {
+  "system": "dense_minilm (A/v1-style)",
+  "cat": "error_code",
+  "hit5": 0.867,
+  "recall5": 0.311,
+  "prec5": 0.187,
+  "mrr": 0.58,
+  "p50_ms": 17,
+  "p95_ms": 22
+ },
+ {
+  "system": "dense_minilm (A/v1-style)",
+  "cat": "paraphrase",
+  "hit5": 1.0,
+  "recall5": 1.0,
+  "prec5": 0.6,
+  "mrr": 1.0,
+  "p50_ms": 19,
+  "p95_ms": 24
+ },
+ {
+  "system": "hybrid_minilm",
+  "cat": "error_code",
+  "hit5": 1.0,
+  "recall5": 0.4,
+  "prec5": 0.24,
+  "mrr": 0.875,
+  "p50_ms": 17,
+  "p95_ms": 18
+ },
+ {
+  "system": "hybrid_minilm",
+  "cat": "paraphrase",
+  "hit5": 1.0,
+  "recall5": 0.667,
+  "prec5": 0.4,
+  "mrr": 1.0,
+  "p50_ms": 20,
+  "p95_ms": 22
+ },
+ {
+  "system": "hybrid+rerank_minilm (C/v2)",
+  "cat": "error_code",
+  "hit5": 1.0,
+  "recall5": 0.6,
+  "prec5": 0.36,
+  "mrr": 1.0,
+  "p50_ms": 380,
+  "p95_ms": 428
+ },
+ {
+  "system": "hybrid+rerank_minilm (C/v2)",
+  "cat": "paraphrase",
+  "hit5": 1.0,
+  "recall5": 0.667,
+  "prec5": 0.4,
+  "mrr": 1.0,
+  "p50_ms": 452,
+  "p95_ms": 487
+ },
+ {
+  "system": "dense_bge (A/v1-style)",
+  "cat": "error_code",
+  "hit5": 1.0,
+  "recall5": 0.433,
+  "prec5": 0.26,
+  "mrr": 0.929,
+  "p50_ms": 29,
+  "p95_ms": 34
+ },
+ {
+  "system": "dense_bge (A/v1-style)",
+  "cat": "paraphrase",
+  "hit5": 1.0,
+  "recall5": 0.7,
+  "prec5": 0.42,
+  "mrr": 1.0,
+  "p50_ms": 35,
+  "p95_ms": 41
+ },
+ {
+  "system": "hybrid_bge",
+  "cat": "error_code",
+  "hit5": 1.0,
+  "recall5": 0.644,
+  "prec5": 0.387,
+  "mrr": 1.0,
+  "p50_ms": 30,
+  "p95_ms": 34
+ },
+ {
+  "system": "hybrid_bge",
+  "cat": "paraphrase",
+  "hit5": 1.0,
+  "recall5": 0.667,
+  "prec5": 0.4,
+  "mrr": 1.0,
+  "p50_ms": 34,
+  "p95_ms": 39
+ },
+ {
+  "system": "hybrid+rerank_bge (C/v2)",
+  "cat": "error_code",
+  "hit5": 1.0,
+  "recall5": 0.611,
+  "prec5": 0.367,
+  "mrr": 1.0,
+  "p50_ms": 387,
+  "p95_ms": 425
+ },
+ {
+  "system": "hybrid+rerank_bge (C/v2)",
+  "cat": "paraphrase",
+  "hit5": 1.0,
+  "recall5": 0.667,
+  "prec5": 0.4,
+  "mrr": 1.0,
+  "p50_ms": 461,
+  "p95_ms": 485
+ },
+ {
+  "system": "bm25_only",
+  "cat": "error_code",
+  "hit5": 1.0,
+  "recall5": 1.0,
+  "prec5": 0.6,
+  "mrr": 1.0,
+  "p50_ms": 0,
+  "p95_ms": 0
+ },
+ {
+  "system": "bm25_only",
+  "cat": "paraphrase",
+  "hit5": 1.0,
+  "recall5": 0.667,
+  "prec5": 0.4,
+  "mrr": 1.0,
+  "p50_ms": 1,
+  "p95_ms": 1
+ }
+]

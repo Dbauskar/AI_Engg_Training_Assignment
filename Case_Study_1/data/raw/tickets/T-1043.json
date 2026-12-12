@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1043",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.",
+ "resolution_summary": "E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.",
+ "error_code": "E-4457",
+ "date": "2024-01-16"
+}

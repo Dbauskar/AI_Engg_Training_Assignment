@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1034",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "My Aurora keeps warning me that sites aren't safe, even ones I use for work. It started this morning, and I can't tell whether anything actually changed. Could someone take a look?",
+ "resolution_summary": "For E-4628, run aurora-diag check --cert --level 1; restart the business laptop service 'cert-agent'; confirm the status light/entry shows code OK-66.",
+ "error_code": "E-4628",
+ "date": "2024-09-13"
+}

@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1008",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Hey, since this morning the box won't keep any changes I make, and the storage page looks locked or something. I tried saving the settings twice, but they disappear after I leave. Can someone check it out?",
+ "resolution_summary": "E-4946 was addressed by running nxctl check --wprot --level 4, restarting the enterprise router service 'wprot-guard', and confirming the status light/entry shows code READY-80.",
+ "error_code": "E-4946",
+ "date": "2024-04-07"
+}

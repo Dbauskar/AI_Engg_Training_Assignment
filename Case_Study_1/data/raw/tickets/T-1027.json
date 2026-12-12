@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1027",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "This thing is running hot again. Fan stopped, and I can\u2019t sit here waiting for it to cool down\u2014please fix it.",
+ "resolution_summary": "Agent used aurora-diag repair --fan --level 2, restarted the business laptop service 'fan-agent', then confirmed code READY-75 for error code E-4823.",
+ "error_code": "E-4823",
+ "date": "2024-11-17"
+}

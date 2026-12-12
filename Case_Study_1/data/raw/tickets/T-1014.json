@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1014",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Hey, secure sites started showing warnings today, and nobody here knows whether it\u2019s safe to continue. I haven't touched the settings, and restarting didn't help. Could you tell me where to look in the console?",
+ "resolution_summary": "For E-4462, run nxctl check --cert --level 3, restart the enterprise router service 'cert-mgr', and confirm the status light/entry shows code OK-12.",
+ "error_code": "E-4462",
+ "date": "2024-02-06"
+}

@@ -1,0 +1,90 @@
+{
+ "always_cheap": {
+  "quality": 0.78125,
+  "groundedness": 0.87109375,
+  "hallucination": 0.0625,
+  "override": 0.21875,
+  "p95_s": 2.9667962842501523,
+  "gen_cost": 0.00417147,
+  "false_idk": 0.0,
+  "route_mix": {
+   "cheap": 36
+  },
+  "escalated": 0,
+  "points": 0.90625
+ },
+ "always_strong": {
+  "quality": 0.78125,
+  "groundedness": 0.8847812499999999,
+  "hallucination": 0.1875,
+  "override": 0.21875,
+  "p95_s": 3.325507563350129,
+  "gen_cost": 0.20420000000000002,
+  "false_idk": 0.0,
+  "route_mix": {
+   "strong": 36
+  },
+  "escalated": 0,
+  "points": 1.0
+ },
+ "routed": {
+  "quality": 0.875,
+  "groundedness": 0.9190625,
+  "hallucination": 0.0625,
+  "override": 0.125,
+  "p95_s": 5.393096323700066,
+  "gen_cost": 0.0666791,
+  "false_idk": 0.0,
+  "route_mix": {
+   "strong": 11,
+   "cheap": 25
+  },
+  "escalated": 4,
+  "points": 1.0
+ },
+ "target": {
+  "quality_ratio": 1.12,
+  "cost_ratio": 0.32653819784524973,
+  "met": true
+ },
+ "misroutes": {
+  "under_routed": [
+   {
+    "id": "MS05",
+    "category": "multi_source",
+    "tier": "strong",
+    "reason": "cascade_verifier_fail",
+    "features": null
+   },
+   {
+    "id": "CF01",
+    "category": "conflict",
+    "tier": "strong",
+    "reason": "high_risk:conflict",
+    "features": null
+   }
+  ],
+  "over_routed": [
+   {
+    "id": "PA04",
+    "category": "paraphrase",
+    "reason": "high_risk:injection_flag"
+   },
+   {
+    "id": "MS04",
+    "category": "multi_source",
+    "reason": "cascade_verifier_fail"
+   },
+   {
+    "id": "MS05",
+    "category": "multi_source",
+    "reason": "cascade_verifier_fail"
+   },
+   {
+    "id": "CF04",
+    "category": "conflict",
+    "reason": "high_risk:conflict"
+   }
+  ]
+ }
+}

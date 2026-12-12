@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1045",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Customer: Update stalled again. I tried twice; still no clear sign it's done. Please sort this out.",
+ "resolution_summary": "E-4310 procedure: run csync probe --fwsum --level 2; restart the file-sync desktop client service 'fwsum-guard'; confirm the status light/entry shows code OK-88.",
+ "error_code": "E-4310",
+ "date": "2024-05-09"
+}

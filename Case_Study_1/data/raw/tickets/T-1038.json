@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1038",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "My laptop's clock keeps wandering, and the times on my files don't seem to match what I remember. I tried closing the app, but it didn't sort things out. Could someone tell me what to check?",
+ "resolution_summary": "For E-4190, run aurora-diag check --ntp --level 1, restart the business laptop service 'ntp-core', and confirm the status light/entry shows code OK-84.",
+ "error_code": "E-4190",
+ "date": "2024-11-09"
+}

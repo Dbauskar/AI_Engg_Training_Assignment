@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1016",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "My NX-200 has been getting flaky whenever the office gets busy. Things freeze and then it drops out, and I can't tell if it's recovering on its own. I found the web console but haven't changed anything yet.",
+ "resolution_summary": "E-4520: run `nxctl check --mem --level 2`, restart the enterprise router service 'mem-agent', and confirm the status light/entry shows code OK-70.",
+ "error_code": "E-4520",
+ "date": "2024-06-25"
+}

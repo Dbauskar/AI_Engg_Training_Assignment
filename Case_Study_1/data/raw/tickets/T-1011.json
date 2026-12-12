@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1011",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "This is getting annoying: I log in, walk away briefly, and have to sign in all over again. Happened several times today, and I\u2019m not sure what\u2019s triggering it. Please check the console.",
+ "resolution_summary": "For E-4799, run `nxctl check --token --level 3`, restart the enterprise router service 'token-guard', and confirm the status light/entry shows code OK-75.",
+ "error_code": "E-4799",
+ "date": "2024-08-06"
+}

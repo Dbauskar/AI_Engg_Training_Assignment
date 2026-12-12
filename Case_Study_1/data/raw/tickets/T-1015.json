@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1015",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Again: secure logins are getting scary warnings, and the console gives me no useful clue. I need this fixed before the next shift; please don't send generic reboot advice.",
+ "resolution_summary": "For E-4462, run nxctl check --cert --level 3, restart the enterprise router service 'cert-mgr', then confirm the status light/entry shows code OK-12.",
+ "error_code": "E-4462",
+ "date": "2024-04-05"
+}

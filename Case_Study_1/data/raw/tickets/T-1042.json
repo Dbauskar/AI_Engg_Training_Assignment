@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1042",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Hey, CloudSync keeps losing its connection to my internet provider, and it comes back only for a bit. I\u2019m not sure what changed; restarting my computer didn\u2019t help. Could someone get syncing steady again?",
+ "resolution_summary": "E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.",
+ "error_code": "E-4457",
+ "date": "2024-11-03"
+}

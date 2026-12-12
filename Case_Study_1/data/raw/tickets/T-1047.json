@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1047",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "\u201cSync is still running, but this thing is getting hot and I\u2019m tired of guessing. Please tell me the quickest fix.\u201d",
+ "resolution_summary": "Address E-4145 by running csync probe --fan --level 2, restarting the file-sync desktop client service 'fan-agent', then confirming the status light/entry shows code OK-97.",
+ "error_code": "E-4145",
+ "date": "2024-06-05"
+}

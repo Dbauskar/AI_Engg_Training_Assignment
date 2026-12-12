@@ -1,0 +1,8 @@
+# Baseline: dense only, fixed-size chunks for every source, no structure, no conflict check.
+version: v1
+embedding: {model: BAAI/bge-small-en-v1.5}
+chunking:
+  strategy: fixed
+  fixed: {size: 500, overlap: 0}
+strip_injection: false      # flags are still recorded as metadata
+retrieval: {mode: dense, top_k: 5, min_similarity: 0.5}   # cosine cutoff; the gate abstains below it

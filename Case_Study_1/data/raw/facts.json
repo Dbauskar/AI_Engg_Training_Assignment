@@ -1,0 +1,422 @@
+[
+ {
+  "id": "NX-200:dhcp",
+  "product": "NX-200",
+  "slug": "dhcp",
+  "fault": "DHCP lease acquisition failure",
+  "symptom": "no IP address is obtained from the network",
+  "code": "E-4463",
+  "steps": [
+   "nxctl check --dhcp --level 4",
+   "restart the enterprise router service 'dhcp-mgr'",
+   "confirm the status light/entry shows code OK-89"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:wan",
+  "product": "NX-200",
+  "slug": "wan",
+  "fault": "WAN uplink negotiation timeout",
+  "symptom": "the connection to the internet provider keeps dropping",
+  "code": "E-4886",
+  "steps": [
+   "nxctl check --wan --level 1",
+   "restart the enterprise router service 'wan-core'",
+   "confirm the status light/entry shows code OK-34"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:fwsum",
+  "product": "NX-200",
+  "slug": "fwsum",
+  "fault": "firmware image checksum mismatch",
+  "symptom": "a firmware update fails integrity verification",
+  "code": "E-4573",
+  "steps": [
+   "nxctl probe --fwsum --level 1",
+   "restart the enterprise router service 'fwsum-mgr'",
+   "confirm the status light/entry shows code READY-66"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:fan",
+  "product": "NX-200",
+  "slug": "fan",
+  "fault": "thermal controller fan stall",
+  "symptom": "the cooling fan stops and the unit runs hot",
+  "code": "E-4877",
+  "steps": [
+   "nxctl probe --fan --level 2",
+   "restart the enterprise router service 'fan-guard'",
+   "confirm the status light/entry shows code READY-10"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:wprot",
+  "product": "NX-200",
+  "slug": "wprot",
+  "fault": "persistent storage write protection",
+  "symptom": "the storage turns read-only and nothing can be saved",
+  "code": "E-4946",
+  "steps": [
+   "nxctl check --wprot --level 4",
+   "restart the enterprise router service 'wprot-guard'",
+   "confirm the status light/entry shows code READY-80"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:token",
+  "product": "NX-200",
+  "slug": "token",
+  "fault": "authentication token expiry",
+  "symptom": "users are repeatedly signed out because the session token expires",
+  "code": "E-4799",
+  "steps": [
+   "nxctl check --token --level 3",
+   "restart the enterprise router service 'token-guard'",
+   "confirm the status light/entry shows code OK-75"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:schema",
+  "product": "NX-200",
+  "slug": "schema",
+  "fault": "configuration schema validation error",
+  "symptom": "the settings file is rejected as malformed",
+  "code": "E-4476",
+  "steps": [
+   "nxctl reset --schema --level 1",
+   "restart the enterprise router service 'schema-core'",
+   "confirm the status light/entry shows code OK-61"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:cert",
+  "product": "NX-200",
+  "slug": "cert",
+  "fault": "certificate chain verification failure",
+  "symptom": "secure connections are flagged as untrusted",
+  "code": "E-4462",
+  "steps": [
+   "nxctl check --cert --level 3",
+   "restart the enterprise router service 'cert-mgr'",
+   "confirm the status light/entry shows code OK-12"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:mem",
+  "product": "NX-200",
+  "slug": "mem",
+  "fault": "memory allocation ceiling exceeded",
+  "symptom": "the process runs out of memory and crashes under load",
+  "code": "E-4520",
+  "steps": [
+   "nxctl check --mem --level 2",
+   "restart the enterprise router service 'mem-agent'",
+   "confirm the status light/entry shows code OK-70"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "NX-200:ntp",
+  "product": "NX-200",
+  "slug": "ntp",
+  "fault": "time synchronisation drift",
+  "symptom": "the clock drifts and timestamps no longer line up",
+  "code": "E-4875",
+  "steps": [
+   "nxctl repair --ntp --level 4",
+   "restart the enterprise router service 'ntp-mgr'",
+   "confirm the status light/entry shows code OK-82"
+  ],
+  "ui": "the web console at 192.168.1.1"
+ },
+ {
+  "id": "Aurora:dhcp",
+  "product": "Aurora",
+  "slug": "dhcp",
+  "fault": "DHCP lease acquisition failure",
+  "symptom": "no IP address is obtained from the network",
+  "code": "E-4601",
+  "steps": [
+   "aurora-diag probe --dhcp --level 3",
+   "restart the business laptop service 'dhcp-guard'",
+   "confirm the status light/entry shows code OK-49"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:wan",
+  "product": "Aurora",
+  "slug": "wan",
+  "fault": "WAN uplink negotiation timeout",
+  "symptom": "the connection to the internet provider keeps dropping",
+  "code": "E-4194",
+  "steps": [
+   "aurora-diag reset --wan --level 1",
+   "restart the business laptop service 'wan-mgr'",
+   "confirm the status light/entry shows code OK-27"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:fwsum",
+  "product": "Aurora",
+  "slug": "fwsum",
+  "fault": "firmware image checksum mismatch",
+  "symptom": "a firmware update fails integrity verification",
+  "code": "E-4189",
+  "steps": [
+   "aurora-diag probe --fwsum --level 1",
+   "restart the business laptop service 'fwsum-core'",
+   "confirm the status light/entry shows code OK-69"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:fan",
+  "product": "Aurora",
+  "slug": "fan",
+  "fault": "thermal controller fan stall",
+  "symptom": "the cooling fan stops and the unit runs hot",
+  "code": "E-4823",
+  "steps": [
+   "aurora-diag repair --fan --level 2",
+   "restart the business laptop service 'fan-agent'",
+   "confirm the status light/entry shows code READY-75"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:wprot",
+  "product": "Aurora",
+  "slug": "wprot",
+  "fault": "persistent storage write protection",
+  "symptom": "the storage turns read-only and nothing can be saved",
+  "code": "E-4524",
+  "steps": [
+   "aurora-diag probe --wprot --level 2",
+   "restart the business laptop service 'wprot-mgr'",
+   "confirm the status light/entry shows code READY-24"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:token",
+  "product": "Aurora",
+  "slug": "token",
+  "fault": "authentication token expiry",
+  "symptom": "users are repeatedly signed out because the session token expires",
+  "code": "E-4487",
+  "steps": [
+   "aurora-diag repair --token --level 4",
+   "restart the business laptop service 'token-agent'",
+   "confirm the status light/entry shows code OK-44"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:schema",
+  "product": "Aurora",
+  "slug": "schema",
+  "fault": "configuration schema validation error",
+  "symptom": "the settings file is rejected as malformed",
+  "code": "E-4644",
+  "steps": [
+   "aurora-diag reset --schema --level 1",
+   "restart the business laptop service 'schema-agent'",
+   "confirm the status light/entry shows code OK-60"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:cert",
+  "product": "Aurora",
+  "slug": "cert",
+  "fault": "certificate chain verification failure",
+  "symptom": "secure connections are flagged as untrusted",
+  "code": "E-4628",
+  "steps": [
+   "aurora-diag check --cert --level 1",
+   "restart the business laptop service 'cert-agent'",
+   "confirm the status light/entry shows code OK-66"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:mem",
+  "product": "Aurora",
+  "slug": "mem",
+  "fault": "memory allocation ceiling exceeded",
+  "symptom": "the process runs out of memory and crashes under load",
+  "code": "E-4812",
+  "steps": [
+   "aurora-diag reset --mem --level 1",
+   "restart the business laptop service 'mem-guard'",
+   "confirm the status light/entry shows code READY-59"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "Aurora:ntp",
+  "product": "Aurora",
+  "slug": "ntp",
+  "fault": "time synchronisation drift",
+  "symptom": "the clock drifts and timestamps no longer line up",
+  "code": "E-4190",
+  "steps": [
+   "aurora-diag check --ntp --level 1",
+   "restart the business laptop service 'ntp-core'",
+   "confirm the status light/entry shows code OK-84"
+  ],
+  "ui": "the Aurora Control Centre app"
+ },
+ {
+  "id": "CloudSync:dhcp",
+  "product": "CloudSync",
+  "slug": "dhcp",
+  "fault": "DHCP lease acquisition failure",
+  "symptom": "no IP address is obtained from the network",
+  "code": "E-4096",
+  "steps": [
+   "csync probe --dhcp --level 1",
+   "restart the file-sync desktop client service 'dhcp-guard'",
+   "confirm the status light/entry shows code READY-89"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:wan",
+  "product": "CloudSync",
+  "slug": "wan",
+  "fault": "WAN uplink negotiation timeout",
+  "symptom": "the connection to the internet provider keeps dropping",
+  "code": "E-4457",
+  "steps": [
+   "csync repair --wan --level 2",
+   "restart the file-sync desktop client service 'wan-mgr'",
+   "confirm the status light/entry shows code OK-59"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:fwsum",
+  "product": "CloudSync",
+  "slug": "fwsum",
+  "fault": "firmware image checksum mismatch",
+  "symptom": "a firmware update fails integrity verification",
+  "code": "E-4310",
+  "steps": [
+   "csync probe --fwsum --level 2",
+   "restart the file-sync desktop client service 'fwsum-guard'",
+   "confirm the status light/entry shows code OK-88"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:fan",
+  "product": "CloudSync",
+  "slug": "fan",
+  "fault": "thermal controller fan stall",
+  "symptom": "the cooling fan stops and the unit runs hot",
+  "code": "E-4145",
+  "steps": [
+   "csync probe --fan --level 2",
+   "restart the file-sync desktop client service 'fan-agent'",
+   "confirm the status light/entry shows code OK-97"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:wprot",
+  "product": "CloudSync",
+  "slug": "wprot",
+  "fault": "persistent storage write protection",
+  "symptom": "the storage turns read-only and nothing can be saved",
+  "code": "E-4092",
+  "steps": [
+   "csync repair --wprot --level 4",
+   "restart the file-sync desktop client service 'wprot-core'",
+   "confirm the status light/entry shows code READY-16"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:token",
+  "product": "CloudSync",
+  "slug": "token",
+  "fault": "authentication token expiry",
+  "symptom": "users are repeatedly signed out because the session token expires",
+  "code": "E-4551",
+  "steps": [
+   "csync check --token --level 1",
+   "restart the file-sync desktop client service 'token-core'",
+   "confirm the status light/entry shows code READY-40"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:schema",
+  "product": "CloudSync",
+  "slug": "schema",
+  "fault": "configuration schema validation error",
+  "symptom": "the settings file is rejected as malformed",
+  "code": "E-4829",
+  "steps": [
+   "csync repair --schema --level 3",
+   "restart the file-sync desktop client service 'schema-mgr'",
+   "confirm the status light/entry shows code READY-47"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:cert",
+  "product": "CloudSync",
+  "slug": "cert",
+  "fault": "certificate chain verification failure",
+  "symptom": "secure connections are flagged as untrusted",
+  "code": "E-4911",
+  "steps": [
+   "csync probe --cert --level 1",
+   "restart the file-sync desktop client service 'cert-agent'",
+   "confirm the status light/entry shows code OK-71"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:mem",
+  "product": "CloudSync",
+  "slug": "mem",
+  "fault": "memory allocation ceiling exceeded",
+  "symptom": "the process runs out of memory and crashes under load",
+  "code": "E-4710",
+  "steps": [
+   "csync check --mem --level 3",
+   "restart the file-sync desktop client service 'mem-agent'",
+   "confirm the status light/entry shows code OK-12"
+  ],
+  "ui": "the CloudSync tray menu"
+ },
+ {
+  "id": "CloudSync:ntp",
+  "product": "CloudSync",
+  "slug": "ntp",
+  "fault": "time synchronisation drift",
+  "symptom": "the clock drifts and timestamps no longer line up",
+  "code": "E-4649",
+  "steps": [
+   "csync check --ntp --level 3",
+   "restart the file-sync desktop client service 'ntp-mgr'",
+   "confirm the status light/entry shows code READY-41"
+  ],
+  "ui": "the CloudSync tray menu"
+ }
+]

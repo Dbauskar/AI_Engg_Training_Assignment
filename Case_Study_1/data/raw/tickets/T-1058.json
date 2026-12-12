@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1058",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Hey, my file times look weird today, and a few things show up in the wrong order. I\u2019m not sure what changed. Could someone help me get them matching again?",
+ "resolution_summary": "For E-4649, run `csync check --ntp --level 3`; restart the file-sync desktop client service 'ntp-mgr'; then confirm the status light/entry shows code READY-41.",
+ "error_code": "E-4649",
+ "date": "2024-10-14"
+}

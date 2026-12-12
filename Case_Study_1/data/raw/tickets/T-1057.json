@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1057",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Customer: This app has vanished twice during big transfers. I need the files to finish syncing today, not another guessing game.",
+ "resolution_summary": "For E-4710, run csync check --mem --level 3; restart the file-sync desktop client service 'mem-agent'; confirm the status light/entry shows code OK-12 in the CloudSync tray menu.",
+ "error_code": "E-4710",
+ "date": "2024-01-16"
+}

@@ -1,0 +1,22 @@
+# Deliberately broken v2 used to demonstrate automatic rollback: a mis-set similarity threshold (0.99; cosine scores top out around 0.8)
+# closes the gate on almost every query, so the copilot answers "insufficient evidence" to questions it could answer. Same index as v2.
+# (A gate-off / single-source variant was tried first; it only moved the verifier pass rate to 0.93, which the monitor does not flag.)
+version: v2-bad
+index: v2
+embedding: {model: BAAI/bge-small-en-v1.5}
+chunking:
+  strategy: structure
+  manual: {size: 450, overlap: 80}
+  wiki: {size: 350, overlap: 40}
+  ticket: whole
+strip_injection: true
+retrieval:
+  mode: hybrid
+  top_k_per_retriever: 20
+  rrf_k: 60
+  bm25_mode: code_gated      # 'always' hurt paraphrase queries; see plan section 0.1
+  code_pattern: '\bE-\d{4}\b'
+  final_k: 5
+  min_similarity: 0.99
+  min_bm25_exact: 9999   # even exact error-code keyword hits cannot open the gate
+  rerank: {enabled: false}

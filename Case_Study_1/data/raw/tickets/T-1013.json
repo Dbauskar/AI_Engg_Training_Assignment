@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1013",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Nothing saves. This keeps failing, and I need it fixed before my team arrives.",
+ "resolution_summary": "To clear E-4476, use `nxctl reset --schema --level 1`, then restart the enterprise router service 'schema-core' and confirm the status light/entry shows code OK-61.",
+ "error_code": "E-4476",
+ "date": "2024-05-24"
+}

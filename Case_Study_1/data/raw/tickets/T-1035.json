@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1035",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "Every secure page is suddenly marked untrusted on my Aurora. This is blocking my work. Please fix it; I have already rebooted and don't need another generic checklist.",
+ "resolution_summary": "E-4628: aurora-diag check --cert --level 1; restart the business laptop service 'cert-agent'; confirm the status light/entry shows code OK-66.",
+ "error_code": "E-4628",
+ "date": "2024-09-21"
+}

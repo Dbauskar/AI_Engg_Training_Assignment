@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1028",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "My Aurora laptop suddenly won\u2019t keep anything I save; every time I try, it acts like the drive is locked. I\u2019ve restarted my apps but no luck. Could someone help me get it back to normal?",
+ "resolution_summary": "For E-4524, run aurora-diag probe --wprot --level 2, restart the business laptop service 'wprot-mgr', then confirm the status light/entry shows code READY-24.",
+ "error_code": "E-4524",
+ "date": "2024-02-18"
+}

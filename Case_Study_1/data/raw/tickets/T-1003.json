@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1003",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "This connection drops constantly. Rebooting hasn\u2019t helped, and I need a fix soon.",
+ "resolution_summary": "E-4886: nxctl check --wan --level 1; restart the enterprise router service 'wan-core'; confirm the status light/entry shows code OK-34.",
+ "error_code": "E-4886",
+ "date": "2024-04-19"
+}

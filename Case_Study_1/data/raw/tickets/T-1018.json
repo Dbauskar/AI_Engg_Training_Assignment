@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1018",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Hey, our router time seems off again. Reports from different systems are showing odd times, and it's making the morning checks confusing. I haven't changed anything recently. Could someone tell me what to try?",
+ "resolution_summary": "For E-4875, run `nxctl repair --ntp --level 4`, restart the enterprise router service 'ntp-mgr', and confirm the status light/entry shows code OK-82.",
+ "error_code": "E-4875",
+ "date": "2024-03-13"
+}

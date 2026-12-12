@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1024",
+ "product": "Aurora",
+ "subject": "Aurora issue",
+ "body": "\u201cMy Aurora update keeps stopping halfway, and I can\u2019t tell whether it actually took. I\u2019ve already tried again once. Could someone help me get this sorted?\u201d",
+ "resolution_summary": "For E-4189, run aurora-diag probe --fwsum --level 1, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69.",
+ "error_code": "E-4189",
+ "date": "2024-12-01"
+}

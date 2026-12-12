@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1006",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "My box keeps getting really warm, and the fan seems to quit. I\u2019m not sure what changed; could someone help?",
+ "resolution_summary": "For E-4877, run nxctl probe --fan --level 2, restart the enterprise router service 'fan-guard', and confirm the status light/entry shows code READY-10.",
+ "error_code": "E-4877",
+ "date": "2024-10-09"
+}

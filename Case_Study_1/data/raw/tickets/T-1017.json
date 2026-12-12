@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1017",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "This router falls over during busy periods. Rebooting hasn't made it stay up, and the console page isn't making the problem obvious. Please just tell me what to do.",
+ "resolution_summary": "For E-4520, run `nxctl check --mem --level 2`, restart the enterprise router service 'mem-agent', then confirm the status light/entry shows code OK-70.",
+ "error_code": "E-4520",
+ "date": "2024-09-23"
+}

@@ -1,0 +1,2912 @@
+{
+ "version": "v2",
+ "policy": "model",
+ "model": "openai/gpt-6-luna",
+ "bundle_hash": "50eb1a11a4af",
+ "stamp": "20261212-075223",
+ "summary": {
+  "recall_at_5": 0.8520833333333334,
+  "precision_at_5": 0.7374999999999998,
+  "mrr": 0.96875,
+  "groundedness": 0.9516129032258065,
+  "hallucination_rate": 0.0,
+  "correct_abstention": 1.0,
+  "false_idk_rate": 0.03125,
+  "p95_end_to_end_s": 3.4085961299000433,
+  "p50_end_to_end_s": 1.6697608729998592,
+  "agent_override_rate": 0.25,
+  "answer_point_coverage": 0.9193548387096774,
+  "cost_usd": 0.013280674999999997,
+  "n_items": 40,
+  "by_category": {
+   "error_code": {
+    "n": 10,
+    "recall": 0.85,
+    "mrr": 1.0,
+    "abstained": 0.0,
+    "points": 0.9
+   },
+   "paraphrase": {
+    "n": 12,
+    "recall": 0.8472222222222223,
+    "mrr": 0.9583333333333334,
+    "abstained": 0.0,
+    "points": 0.9166666666666666
+   },
+   "multi_source": {
+    "n": 6,
+    "recall": 0.7666666666666666,
+    "mrr": 1.0,
+    "abstained": 0.0,
+    "points": 0.9166666666666666
+   },
+   "conflict": {
+    "n": 4,
+    "recall": 1.0,
+    "mrr": 0.875,
+    "abstained": 0.25,
+    "points": 1.0
+   },
+   "unanswerable": {
+    "n": 6,
+    "recall": null,
+    "mrr": null,
+    "abstained": 1.0,
+    "points": null
+   },
+   "access_tier": {
+    "n": 2,
+    "recall": null,
+    "mrr": null,
+    "abstained": 1.0,
+    "points": null
+   }
+  }
+ },
+ "kpis": [
+  {
+   "kpi": "recall_at_5",
+   "value": 0.8521,
+   "target": 0.85,
+   "direction": "higher",
+   "met": true
+  },
+  {
+   "kpi": "precision_at_5",
+   "value": 0.7375,
+   "target": 0.6,
+   "direction": "higher",
+   "met": true
+  },
+  {
+   "kpi": "mrr",
+   "value": 0.9688,
+   "target": 0.7,
+   "direction": "higher",
+   "met": true
+  },
+  {
+   "kpi": "groundedness",
+   "value": 0.9516,
+   "target": 0.95,
+   "direction": "higher",
+   "met": true
+  },
+  {
+   "kpi": "hallucination_rate",
+   "value": 0.0,
+   "target": 0.05,
+   "direction": "lower",
+   "met": true
+  },
+  {
+   "kpi": "correct_abstention",
+   "value": 1.0,
+   "target": 0.9,
+   "direction": "higher",
+   "met": true
+  },
+  {
+   "kpi": "false_idk_rate",
+   "value": 0.0312,
+   "target": 0.1,
+   "direction": "lower",
+   "met": true
+  },
+  {
+   "kpi": "p95_end_to_end_s",
+   "value": 3.4086,
+   "target": 6.0,
+   "direction": "lower",
+   "met": true
+  },
+  {
+   "kpi": "agent_override_rate",
+   "value": 0.25,
+   "target": 0.3,
+   "direction": "lower",
+   "met": true
+  }
+ ],
+ "access_leaks": 0,
+ "rows": [
+  {
+   "id": "EC01",
+   "category": "error_code",
+   "query": "What does error E-4194 mean on Aurora?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 8725.61944400013,
+    "retrieve_bm25": 7.030945000224165,
+    "fuse": 0.10697400011849822,
+    "conflict_check": 0.20685100025730208
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "strong",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00015805,
+   "verdict": "pass",
+   "text": "Error E-4194 indicates a WAN uplink negotiation timeout, which can cause the connection to your internet provider to keep dropping. [S1]",
+   "abstained": false,
+   "latency_s": 11.305197751999913,
+   "cost_usd": 0.00031335,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1022",
+    "aurora_tips_1",
+    "Aurora_user_manual_v3.1",
+    "T-1026"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.923,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.923,
+     "cites": [
+      "S1"
+     ],
+     "text": "Error E-4194 indicates a WAN uplink negotiation timeout, which can cause the connection to your internet provider to keep dropping. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) For Aurora (business laptop), error code E-4194 indicates a WAN uplink negotiation timeout; the connection to the\ninternet provider keeps dropping. In the Aurora Control Centre app, perform the following recovery sequence:\n1) aurora-diag reset --wan --level 1\n2) restart the business laptop service 'wan-mgr'\n3) confirm the status light/entry shows code OK-27.\nKeep the laptop powered on during the reset and restart. Afterward, check whether the connection remains stable. If\nOK-27 does not appear, record the result for support review.\n[S2] (doc=T-1022, date=2024-03-18, tier=public) Subject: Aurora issue\nSymptom: My internet keeps dropping out, and I have to reconnect again and again. It started this morning, and I\u2019m not sure what changed. Could someone help get it to stay up?\nResolution: Error code E-4194 was addressed with aurora-diag reset --wan --level 1, a restart of the business laptop service 'wan-mgr', and confirmation that the status light/entry shows code OK-27.\n[S3] (doc=aurora_tips_1, date=2024-05-20, tier=public) Agent note \u2014 Aurora cases: When a business laptop reports E-4194, the WAN uplink negotiation has timed out; the customer may say the internet provider connection keeps dropping. In the Aurora Control Centre app, run aurora-diag reset --wan --level 1, restart the business laptop service 'wan-mgr', and verify code OK-27 on the status light/entry. Capture the outcome if the indicator remains different.\n[S4] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) On the Aurora business laptop, error code E-4190 indicates time synchronisation drift. The clock drifts and timestamps\nno longer line up when the device?s time source is not staying aligned. Use the Aurora Control Centre app to inspect\nand correct the issue. Proceed in order:\n1) aurora-diag check --ntp --level 1\n2) restart the business laptop service 'ntp-core'\n3) confirm the status light/entry shows code OK-84.\nIf the final status is not OK-84, record the result and escalate to service support.\n[S5] (doc=T-1026, date=2024-12-19, tier=public) Subject: Aurora issue\nSymptom: My Aurora keeps getting really warm, and I noticed the fan just quit. I\u2019m not sure if it\u2019s supposed to do that, but I need it for work tomorrow. Can someone sort it out?\nResolution: Agent ran aurora-diag repair --fan --level 2, restarted the business laptop service 'fan-agent', and confirmed READY-75 for error code E-4823.",
+   "raw": "Error E-4194 indicates a WAN uplink negotiation timeout, which can cause the connection to your internet provider to keep dropping. [S1]",
+   "points_covered": 0.0,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "edit",
+   "judge_cost": 0.0001553,
+   "unsupported": []
+  },
+  {
+   "id": "EC02",
+   "category": "error_code",
+   "query": "My Aurora is showing E-4601. How do I fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 33.09800099987115,
+    "retrieve_bm25": 0.4311319999033003,
+    "fuse": 0.10720899990701582,
+    "conflict_check": 0.036421999993763166
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00018805,
+   "verdict": "pass",
+   "text": "E-4601 indicates a DHCP lease acquisition failure, meaning Aurora has not obtained an IP address from the network. [S1]\nIn the Aurora Control Centre app, run `aurora-diag probe --dhcp --level 3`, restart the business laptop service `dhcp-guard`, and confirm the status light or entry shows code OK-49. [S1]\nThen verify network access; if OK-49 is absent, save the probe output and refer the case to support. [S1]",
+   "abstained": false,
+   "latency_s": 1.1544593950002309,
+   "cost_usd": 0.00034555,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "aurora_tips_1",
+    "T-1021",
+    "T-1020",
+    "T-1035"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.955,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.909,
+     "cites": [
+      "S1"
+     ],
+     "text": "E-4601 indicates a DHCP lease acquisition failure, meaning Aurora has not obtained an IP address from the network. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.955,
+     "cites": [
+      "S1"
+     ],
+     "text": "In the Aurora Control Centre app, run `aurora-diag probe --dhcp --level 3`, restart the business laptop service `dhcp-guard`, and confirm the status light or entry shows code OK-49. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "Then verify network access; if OK-49 is absent, save the probe output and refer the case to support. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) On Aurora, error code E-4601 indicates a DHCP lease acquisition failure; the symptom is no IP address is obtained from\nthe network. Open the Aurora Control Centre app and follow this numbered procedure: 1) aurora-diag probe --dhcp\n--level 3; 2) restart the business laptop service 'dhcp-guard'; 3) confirm the status light/entry shows code OK-49. Then\nverify network access. If OK-49 is absent, save the probe output and refer the case to support.\n[S2] (doc=aurora_tips_1, date=2024-05-20, tier=public) Agent note: When an Aurora arrives with E-4601, treat it as a DHCP lease acquisition failure: no IP address is obtained from the network. Work from the Aurora Control Centre app rather than asking the customer to hunt through settings. Run aurora-diag probe --dhcp --level 3, restart the business laptop service 'dhcp-guard', then confirm the status light/entry shows code OK-49. Capture probe output if the indicator differs.\n[S3] (doc=T-1021, date=2024-03-04, tier=public) Subject: Aurora issue\nSymptom: This laptop keeps failing to get me online. I've already wasted time rebooting it; please sort it out without sending me through a pile of settings.\nResolution: For E-4601, run aurora-diag probe --dhcp --level 3, restart the business laptop service 'dhcp-guard', and confirm the status light/entry shows code OK-49.\n[S4] (doc=T-1020, date=2024-12-21, tier=public) Subject: Aurora issue\nSymptom: My Aurora is on, but it still isn't getting online, and I can't tell what changed. I tried reconnecting once; could someone check it from the app?\nResolution: For E-4601, run aurora-diag probe --dhcp --level 3, restart the business laptop service 'dhcp-guard', and confirm the status light/entry shows code OK-49.\n[S5] (doc=T-1035, date=2024-09-21, tier=public) Subject: Aurora issue\nSymptom: Every secure page is suddenly marked untrusted on my Aurora. This is blocking my work. Please fix it; I have already rebooted and don't need another generic checklist.\nResolution: E-4628: aurora-diag check --cert --level 1; restart the business laptop service 'cert-agent'; confirm the status light/entry shows code OK-66.",
+   "raw": "E-4601 indicates a DHCP lease acquisition failure, meaning Aurora has not obtained an IP address from the network. [S1]\n\nIn the Aurora Control Centre app, run `aurora-diag probe --dhcp --level 3`, restart the business laptop service `dhcp-guard`, and confirm the status light or entry shows code OK-49. [S1]\n\nThen verify network access; if OK-49 is absent, save the probe output and refer the case to support. [S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001575,
+   "unsupported": []
+  },
+  {
+   "id": "EC03",
+   "category": "error_code",
+   "query": "Aurora: error code E-4189, what is the resolution?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 37.78214999965712,
+    "retrieve_bm25": 0.5661200002577971,
+    "fuse": 0.10044999999081483,
+    "conflict_check": 0.04076300001543132
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0001948,
+   "verdict": "pass",
+   "text": "E-4189 indicates a firmware image checksum mismatch, so the update fails integrity verification. [S1]\nIn the Aurora Control Centre app, run `aurora-diag probe --fwsum --level 1`, restart the business laptop service `fwsum-core`, and confirm the status light or entry shows `OK-69`. [S1]\nDo not treat the update as complete until `OK-69` appears; if the result remains unchanged, record the diagnostic outcome for follow-up. [S1]",
+   "abstained": false,
+   "latency_s": 1.3594464369998605,
+   "cost_usd": 0.0003612,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.5,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1022",
+    "Aurora_user_manual_v3.1",
+    "T-1024",
+    "T-1029"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.958,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "E-4189 indicates a firmware image checksum mismatch, so the update fails integrity verification. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.952,
+     "cites": [
+      "S1"
+     ],
+     "text": "In the Aurora Control Centre app, run `aurora-diag probe --fwsum --level 1`, restart the business laptop service `fwsum-core`, and confirm the status light or entry shows `OK-69`. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.923,
+     "cites": [
+      "S1"
+     ],
+     "text": "Do not treat the update as complete until `OK-69` appears; if the result remains unchanged, record the diagnostic outcome for follow-up. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) On the Aurora business laptop, E-4189 indicates a firmware image checksum mismatch; the firmware update therefore\nfails integrity verification. Use the Aurora Control Centre app to perform this recovery procedure:\n1) aurora-diag probe --fwsum --level 1\n2) restart the business laptop service 'fwsum-core'\n3) confirm the status light/entry shows code OK-69.\nDo not treat the update as complete until the indicator or entry reports OK-69. If the result remains unchanged, record\nthe diagnostic outcome for follow-up.\n[S2] (doc=T-1022, date=2024-03-18, tier=public) Subject: Aurora issue\nSymptom: My internet keeps dropping out, and I have to reconnect again and again. It started this morning, and I\u2019m not sure what changed. Could someone help get it to stay up?\nResolution: Error code E-4194 was addressed with aurora-diag reset --wan --level 1, a restart of the business laptop service 'wan-mgr', and confirmation that the status light/entry shows code OK-27.\n[S3] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) For Aurora (business laptop), error code E-4194 indicates a WAN uplink negotiation timeout; the connection to the\ninternet provider keeps dropping. In the Aurora Control Centre app, perform the following recovery sequence:\n1) aurora-diag reset --wan --level 1\n2) restart the business laptop service 'wan-mgr'\n3) confirm the status light/entry shows code OK-27.\nKeep the laptop powered on during the reset and restart. Afterward, check whether the connection remains stable. If\nOK-27 does not appear, record the result for support review.\n[S4] (doc=T-1024, date=2024-12-01, tier=public) Subject: Aurora issue\nSymptom: \u201cMy Aurora update keeps stopping halfway, and I can\u2019t tell whether it actually took. I\u2019ve already tried again once. Could someone help me get this sorted?\u201d\nResolution: For E-4189, run aurora-diag probe --fwsum --level 1, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69.\n[S5] (doc=T-1029, date=2024-09-11, tier=public) Subject: Aurora issue\nSymptom: This is ridiculous: my Aurora keeps refusing to save my work, and I have a deadline. It was fine yesterday; please tell me what to do.\nResolution: E-4524 requires aurora-diag probe --wprot --level 2; restart the business laptop service 'wprot-mgr' and confirm the status light/entry shows code READY-24.",
+   "raw": "E-4189 indicates a firmware image checksum mismatch, so the update fails integrity verification. [S1] In the Aurora Control Centre app, run `aurora-diag probe --fwsum --level 1`, restart the business laptop service `fwsum-core`, and confirm the status light or entry shows `OK-69`. [S1] Do not treat the update as complete until `OK-69` appears; if the result remains unchanged, record the diagnostic outcome for follow-up. [S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001664,
+   "unsupported": []
+  },
+  {
+   "id": "EC04",
+   "category": "error_code",
+   "query": "What does error E-4946 mean on NX-200?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 33.15028099996198,
+    "retrieve_bm25": 0.4731849999188853,
+    "fuse": 0.13611400027002674,
+    "conflict_check": 0.04727099985757377
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000234675,
+   "verdict": "pass",
+   "text": "E-4946 indicates persistent storage write protection, which makes storage read-only so changes cannot be saved. [S1]\nIn the web console, run `nxctl check --wprot --level 4`, restart the `wprot-guard` service, and confirm the status light/entry shows `READY-80`. [S1]\nVerify the service status before returning the router to normal operation. [S1]",
+   "abstained": false,
+   "latency_s": 1.5429011940000237,
+   "cost_usd": 0.00039467500000000004,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_2",
+    "nx-200_tips_3",
+    "T-1009"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.889,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.727,
+     "cites": [
+      "S1"
+     ],
+     "text": "E-4946 indicates persistent storage write protection, which makes storage read-only so changes cannot be saved. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.941,
+     "cites": [
+      "S1"
+     ],
+     "text": "In the web console, run `nxctl check --wprot --level 4`, restart the `wprot-guard` service, and confirm the status light/entry shows `READY-80`. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "Verify the service status before returning the router to normal operation. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) On the NX-200 (enterprise router), error code E-4946 indicates persistent storage write protection. In this condition, the\nstorage turns read-only and nothing can be saved. Access the web console at 192.168.1.1 and follow this recovery\nprocedure:\n1) nxctl check --wprot --level 4\n2) restart the enterprise router service 'wprot-guard'\n3) confirm the status light/entry shows code READY-80.\nVerify the service status before returning the router to normal operation.\n[S2] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) On the NX-200 (enterprise router), error code E-4875 indicates time synchronisation drift. The clock drifts and\ntimestamps no longer line up when the configured time source is not being maintained correctly. Use the web console at\n192.168.1.1 to complete recovery:\n1) nxctl repair --ntp --level 4\n2) restart the enterprise router service 'ntp-mgr'\n3) confirm the status light/entry shows code OK-82.\nKeep the maintenance record open until confirmation is visible. If the indicator differs, escalate the case for review.\n[S3] (doc=nx-200_tips_2, date=2024-05-20, tier=public) Agent cue: on an NX-200, reports that saved settings vanish or storage will not accept changes may point to E-4946. The web console is at 192.168.1.1. Work the recovery in sequence: run nxctl check --wprot --level 4, restart the enterprise router service 'wprot-guard', then look for READY-80 on the status light/entry. Close the case only after that confirmation; otherwise capture the observed state for escalation.\n[S4] (doc=nx-200_tips_3, date=2024-05-20, tier=public) Agent cue \u2014 On an NX-200 (enterprise router), E-4476 points to a configuration schema validation error: the settings file is rejected as malformed. Open the web console at 192.168.1.1, apply `nxctl reset --schema --level 1`, restart the enterprise router service 'schema-core', and look for status light/entry code OK-61. Ask the customer to report whether the file is accepted afterward; capture any continuing rejection for escalation.\n[S5] (doc=T-1009, date=2024-08-12, tier=public) Subject: NX-200 issue\nSymptom: This is getting ridiculous. The router keeps dropping every change I save, and now I can't store anything at all. Please sort it out without sending me in circles.\nResolution: To clear E-4946, run nxctl check --wprot --level 4, restart the enterprise router service 'wprot-guard', and confirm the status light/entry shows code READY-80.",
+   "raw": "E-4946 indicates persistent storage write protection, which makes storage read-only so changes cannot be saved. [S1] In the web console, run `nxctl check --wprot --level 4`, restart the `wprot-guard` service, and confirm the status light/entry shows `READY-80`. [S1] Verify the service status before returning the router to normal operation. [S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.00016,
+   "unsupported": []
+  },
+  {
+   "id": "EC05",
+   "category": "error_code",
+   "query": "My Aurora is showing E-4628. How do I fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 38.4271580001041,
+    "retrieve_bm25": 0.502247999975225,
+    "fuse": 0.11835299983431469,
+    "conflict_check": 0.07246699988172622
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000213675,
+   "verdict": "pass",
+   "text": "In the Aurora Control Centre app, run `aurora-diag check --cert --level 1`. [S1]\nRestart the business laptop service `cert-agent`, then confirm the status light or entry shows code OK-66; do not treat the issue as resolved until OK-66 is visible. [S1]\nIf the check does not complete, record the displayed result and escalate through the established service process. [S1]",
+   "abstained": false,
+   "latency_s": 2.431420800000069,
+   "cost_usd": 0.000373575,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1034",
+    "T-1035",
+    "aurora_tips_3",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.967,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.9,
+     "cites": [
+      "S1"
+     ],
+     "text": "In the Aurora Control Centre app, run `aurora-diag check --cert --level 1`. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "Restart the business laptop service `cert-agent`, then confirm the status light or entry shows code OK-66; do not treat the issue as resolved until OK-66 is visible. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "If the check does not complete, record the displayed result and escalate through the established service process. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) When Aurora reports error code E-4628, the cause is certificate chain verification failure; secure connections are\nconsequently flagged as untrusted. Use the Aurora Control Centre app to perform the recovery in sequence:\n1) aurora-diag check --cert --level 1\n2) restart the business laptop service 'cert-agent'\n3) confirm the status light/entry shows code OK-66.\nDo not treat the issue as resolved until the final status is visible. If the check does not complete, record the displayed\nresult and escalate through the established service process.\n[S2] (doc=T-1034, date=2024-09-13, tier=public) Subject: Aurora issue\nSymptom: My Aurora keeps warning me that sites aren't safe, even ones I use for work. It started this morning, and I can't tell whether anything actually changed. Could someone take a look?\nResolution: For E-4628, run aurora-diag check --cert --level 1; restart the business laptop service 'cert-agent'; confirm the status light/entry shows code OK-66.\n[S3] (doc=T-1035, date=2024-09-21, tier=public) Subject: Aurora issue\nSymptom: Every secure page is suddenly marked untrusted on my Aurora. This is blocking my work. Please fix it; I have already rebooted and don't need another generic checklist.\nResolution: E-4628: aurora-diag check --cert --level 1; restart the business laptop service 'cert-agent'; confirm the status light/entry shows code OK-66.\n[S4] (doc=aurora_tips_3, date=2024-05-20, tier=public) Agent note: When a caller reports that secure connections appear untrusted on an Aurora, locate the device in the Aurora Control Centre app and check for E-4628. This indicates certificate chain verification failure, rather than a password issue. Run the diagnostic, restart cert-agent, then verify OK-66 on the status light/entry before closing the case. Capture the outcome if any stage fails.\n[S5] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) For Aurora (business laptop), error code E-4194 indicates a WAN uplink negotiation timeout; the connection to the\ninternet provider keeps dropping. In the Aurora Control Centre app, perform the following recovery sequence:\n1) aurora-diag reset --wan --level 1\n2) restart the business laptop service 'wan-mgr'\n3) confirm the status light/entry shows code OK-27.\nKeep the laptop powered on during the reset and restart. Afterward, check whether the connection remains stable. If\nOK-27 does not appear, record the result for support review.",
+   "raw": "In the Aurora Control Centre app, run `aurora-diag check --cert --level 1`. [S1]  \nRestart the business laptop service `cert-agent`, then confirm the status light or entry shows code OK-66; do not treat the issue as resolved until OK-66 is visible. [S1]  \nIf the check does not complete, record the displayed result and escalate through the established service process. [S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001599,
+   "unsupported": []
+  },
+  {
+   "id": "EC06",
+   "category": "error_code",
+   "query": "Aurora: error code E-4524, what is the resolution?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 43.52780299996084,
+    "retrieve_bm25": 0.4549259997475019,
+    "fuse": 0.09280000040234881,
+    "conflict_check": 0.03317900018373621
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000242675,
+   "verdict": "pass",
+   "text": "In the Aurora Control Centre app, run `aurora-diag probe --wprot --level 2`. [S1][S3]\nRestart the business laptop service `wprot-mgr`. [S1][S3]\nConfirm the status light/entry shows `READY-24`; do not treat the issue as resolved until it appears. [S1]\nIf the status remains unchanged, record the diagnostic result for support review. [S1]",
+   "abstained": false,
+   "latency_s": 1.6315944719999607,
+   "cost_usd": 0.00040807500000000004,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "Aurora_user_manual_v3.1",
+    "T-1022",
+    "T-1029",
+    "Aurora_user_manual_v3.1",
+    "aurora_tips_2"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.952,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.9,
+     "cites": [
+      "S1",
+      "S3"
+     ],
+     "text": "In the Aurora Control Centre app, run `aurora-diag probe --wprot --level 2`. [S1][S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1",
+      "S3"
+     ],
+     "text": "Restart the business laptop service `wprot-mgr`. [S1][S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.909,
+     "cites": [
+      "S1"
+     ],
+     "text": "Confirm the status light/entry shows `READY-24`; do not treat the issue as resolved until it appears. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "If the status remains unchanged, record the diagnostic result for support review. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) On the Aurora business laptop, error code E-4524 indicates persistent storage write protection. In this condition, the\nstorage turns read-only and nothing can be saved. Use the Aurora Control Centre app to perform the following\nprocedure:\n1) aurora-diag probe --wprot --level 2\n2) restart the business laptop service 'wprot-mgr'\n3) confirm the status light/entry shows code READY-24.\nDo not treat the issue as resolved until READY-24 is displayed. If the status remains unchanged, record the diagnostic\nresult for support review.\n[S2] (doc=T-1022, date=2024-03-18, tier=public) Subject: Aurora issue\nSymptom: My internet keeps dropping out, and I have to reconnect again and again. It started this morning, and I\u2019m not sure what changed. Could someone help get it to stay up?\nResolution: Error code E-4194 was addressed with aurora-diag reset --wan --level 1, a restart of the business laptop service 'wan-mgr', and confirmation that the status light/entry shows code OK-27.\n[S3] (doc=T-1029, date=2024-09-11, tier=public) Subject: Aurora issue\nSymptom: This is ridiculous: my Aurora keeps refusing to save my work, and I have a deadline. It was fine yesterday; please tell me what to do.\nResolution: E-4524 requires aurora-diag probe --wprot --level 2; restart the business laptop service 'wprot-mgr' and confirm the status light/entry shows code READY-24.\n[S4] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) For Aurora (business laptop), error code E-4194 indicates a WAN uplink negotiation timeout; the connection to the\ninternet provider keeps dropping. In the Aurora Control Centre app, perform the following recovery sequence:\n1) aurora-diag reset --wan --level 1\n2) restart the business laptop service 'wan-mgr'\n3) confirm the status light/entry shows code OK-27.\nKeep the laptop powered on during the reset and restart. Afterward, check whether the connection remains stable. If\nOK-27 does not appear, record the result for support review.\n[S5] (doc=aurora_tips_2, date=2024-05-20, tier=public) Agent note \u2014 When an Aurora report says saves fail and storage appears unavailable, check the Aurora Control Centre app before escalating. E-4524 corresponds to persistent storage write protection: the storage turns read-only and nothing can be saved. Ask the user to run aurora-diag probe --wprot --level 2, restart the business laptop service 'wprot-mgr', and verify the status light/entry shows code READY-24. Capture the displayed result in the case notes.",
+   "raw": "In the Aurora Control Centre app, run `aurora-diag probe --wprot --level 2`.[S1][S3]  \nRestart the business laptop service `wprot-mgr`.[S1][S3]  \nConfirm the status light/entry shows `READY-24`; do not treat the issue as resolved until it appears.[S1]  \nIf the status remains unchanged, record the diagnostic result for support review.[S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001654,
+   "unsupported": []
+  },
+  {
+   "id": "EC07",
+   "category": "error_code",
+   "query": "What does error E-4829 mean on CloudSync?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 35.07506799996918,
+    "retrieve_bm25": 0.5497830002241244,
+    "fuse": 0.09901399971568026,
+    "conflict_check": 0.0353549999090319
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0001833,
+   "verdict": "pass",
+   "text": "E-4829 means CloudSync rejected the settings file because configuration schema validation failed, so synchronization may not proceed. [S1]\nRun `csync repair --schema --level 3`, restart the file-sync desktop client service `schema-mgr`, then confirm the tray menu shows READY-47; recovery is complete only when READY-47 is visible. [S1]",
+   "abstained": false,
+   "latency_s": 0.9442517789998419,
+   "cost_usd": 0.0003485,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "CloudSync_user_manual_v3.1",
+    "cloudsync_tips_3",
+    "CloudSync_user_manual_v3.1",
+    "T-1053",
+    "T-1052"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.861,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.769,
+     "cites": [
+      "S1"
+     ],
+     "text": "E-4829 means CloudSync rejected the settings file because configuration schema validation failed, so synchronization may not proceed. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.952,
+     "cites": [
+      "S1"
+     ],
+     "text": "Run `csync repair --schema --level 3`, restart the file-sync desktop client service `schema-mgr`, then confirm the tray menu shows READY-47; recovery is complete only when READY-47 is visible. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync, the file-sync desktop client, reports error E-4829 when configuration schema validation fails. In this\ncondition, the settings file is rejected as malformed, and synchronization may not proceed. Use the following procedure\nto restore a schema-compliant configuration:\n1. Run csync repair --schema --level 3\n2. Restart the file-sync desktop client service 'schema-mgr'\n3. Open the CloudSync tray menu and confirm the status light/entry shows code READY-47.\nDo not consider recovery complete until READY-47 is visible. If the settings file remains rejected, preserve it for\nadministrator review.\n[S2] (doc=cloudsync_tips_3, date=2024-05-20, tier=public) Agent cue: When a CloudSync user reports that the settings file is being rejected as malformed, check for E-4829; this indicates a configuration schema validation error. From the CloudSync tray menu, guide the user through csync repair --schema --level 3, a restart of the file-sync desktop client service 'schema-mgr', and a check that the status light/entry shows code READY-47. Record the outcome in the case notes.\n[S3] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) In CloudSync, error code E-4649 indicates time synchronisation drift. The clock drifts and timestamps no longer line up,\nwhich can disrupt file-history comparisons. Open the CloudSync tray menu and perform this recovery procedure in\norder:\n1) csync check --ntp --level 3\n2) restart the file-sync desktop client service 'ntp-mgr'\n3) confirm the status light/entry shows code READY-41.\nIf the READY-41 indicator does not appear, record the displayed status and contact support.\n[S4] (doc=T-1053, date=2024-10-10, tier=public) Subject: CloudSync issue\nSymptom: CloudSync stopped syncing again. Settings are apparently broken, and the tray menu isn't helping. I need this fixed today; I have already restarted my computer twice and don't want to keep guessing.\nResolution: E-4829 was addressed with csync repair --schema --level 3; restart the file-sync desktop client service 'schema-mgr' and verify the status light/entry shows code READY-47.\n[S5] (doc=T-1052, date=2024-05-08, tier=public) Subject: CloudSync issue\nSymptom: Hey, my CloudSync quit syncing after I changed some settings. I don't really know what I did, but now it keeps saying the file isn't right. Can someone help me get it going again? I checked the tray menu but didn't see an obvious fix.\nResolution: For E-4829, run csync repair --schema --level 3, restart the file-sync desktop client service 'schema-mgr', then confirm the status light/entry shows code READY-47.",
+   "raw": "E-4829 means CloudSync rejected the settings file because configuration schema validation failed, so synchronization may not proceed. [S1] Run `csync repair --schema --level 3`, restart the file-sync desktop client service `schema-mgr`, then confirm the tray menu shows READY-47; recovery is complete only when READY-47 is visible. [S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001652,
+   "unsupported": []
+  },
+  {
+   "id": "EC08",
+   "category": "error_code",
+   "query": "My NX-200 is showing E-4520. How do I fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 34.8869909998939,
+    "retrieve_bm25": 0.45279599999048514,
+    "fuse": 0.1082480002878583,
+    "conflict_check": 0.03578300038498128
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002343,
+   "verdict": "pass",
+   "text": "E-4520 indicates the memory allocation ceiling has been exceeded, causing the process to run out of memory and crash under load. [S1]\nIn the web console at 192.168.1.1, run `nxctl check --mem --level 2`, restart the enterprise router service `mem-agent`, then confirm the status light/entry shows code OK-70. [S1]\nRecord the check result before returning the router to service. [S1]",
+   "abstained": false,
+   "latency_s": 2.358386037999935,
+   "cost_usd": 0.0003916,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_3",
+    "T-1016",
+    "T-1017",
+    "nx-200_tips_1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.923,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.769,
+     "cites": [
+      "S1"
+     ],
+     "text": "E-4520 indicates the memory allocation ceiling has been exceeded, causing the process to run out of memory and crash under load. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "In the web console at 192.168.1.1, run `nxctl check --mem --level 2`, restart the enterprise router service `mem-agent`, then confirm the status light/entry shows code OK-70. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "Record the check result before returning the router to service. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The NX-200 (enterprise router) reports E-4520 when the memory allocation ceiling is exceeded; the fault is memory\nallocation ceiling exceeded. Under load, the process runs out of memory and crashes. Use the web console at\n192.168.1.1 to perform recovery in order:\n1. Run `nxctl check --mem --level 2`.\n2. Restart the enterprise router service 'mem-agent'.\n3. Confirm the status light/entry shows code OK-70.\nRecord the result before returning the router to service.\n[S2] (doc=nx-200_tips_3, date=2024-05-20, tier=public) Agent note: When an NX-200 (enterprise router) shows E-4520, treat it as memory allocation ceiling exceeded; the process runs out of memory and crashes under load. Direct the operator to the web console at 192.168.1.1, then have them run `nxctl check --mem --level 2`, restart the enterprise router service 'mem-agent', and verify the status light/entry shows code OK-70. Capture the check result in the case notes.\n[S3] (doc=T-1016, date=2024-06-25, tier=public) Subject: NX-200 issue\nSymptom: My NX-200 has been getting flaky whenever the office gets busy. Things freeze and then it drops out, and I can't tell if it's recovering on its own. I found the web console but haven't changed anything yet.\nResolution: E-4520: run `nxctl check --mem --level 2`, restart the enterprise router service 'mem-agent', and confirm the status light/entry shows code OK-70.\n[S4] (doc=T-1017, date=2024-09-23, tier=public) Subject: NX-200 issue\nSymptom: This router falls over during busy periods. Rebooting hasn't made it stay up, and the console page isn't making the problem obvious. Please just tell me what to do.\nResolution: For E-4520, run `nxctl check --mem --level 2`, restart the enterprise router service 'mem-agent', then confirm the status light/entry shows code OK-70.\n[S5] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: For an NX-200 showing E-4463, the reported issue is DHCP lease acquisition failure, leaving the device without an IP address from the network. In the web console at 192.168.1.1, run nxctl check --dhcp --level 4, restart the enterprise router service 'dhcp-mgr', then verify code OK-89 on the status light/entry. Capture the final indication in the case notes.",
+   "raw": "E-4520 indicates the memory allocation ceiling has been exceeded, causing the process to run out of memory and crash under load.[S1] In the web console at 192.168.1.1, run `nxctl check --mem --level 2`, restart the enterprise router service `mem-agent`, then confirm the status light/entry shows code OK-70.[S1] Record the check result before returning the router to service.[S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001573,
+   "unsupported": []
+  },
+  {
+   "id": "EC09",
+   "category": "error_code",
+   "query": "NX-200: error code E-4877, what is the resolution?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 42.85513400009222,
+    "retrieve_bm25": 0.5367819999264611,
+    "fuse": 0.10400599967397284,
+    "conflict_check": 0.04035500023746863
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002563,
+   "verdict": "pass",
+   "text": "For E-4877, open the NX-200 web console, run `nxctl probe --fan --level 2`, then restart the `fan-guard` service. [S1][S4]\nConfirm the status light or entry shows `READY-10` before considering the repair complete; if it does not, retain the error details for service review. [S1]",
+   "abstained": false,
+   "latency_s": 1.7905831699999908,
+   "cost_usd": 0.0004131,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_3",
+    "nx-200_tips_2",
+    "T-1007"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.933,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1",
+      "S4"
+     ],
+     "text": "For E-4877, open the NX-200 web console, run `nxctl probe --fan --level 2`, then restart the `fan-guard` service. [S1][S4]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.867,
+     "cites": [
+      "S1"
+     ],
+     "text": "Confirm the status light or entry shows `READY-10` before considering the repair complete; if it does not, retain the error details for service review. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The NX-200 (enterprise router) reports E-4877 when a thermal controller fan stall occurs; the cooling fan stops and the\nunit runs hot. Use the web console at 192.168.1.1 to perform this recovery procedure: 1) nxctl probe --fan --level 2 2)\nrestart the enterprise router service 'fan-guard' 3) confirm the status light/entry shows code READY-10. Do not consider\nthe repair complete until READY-10 is displayed or recorded. If it does not appear, retain the error details for service\nreview.\n[S2] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) On the NX-200 (enterprise router), error code E-4875 indicates time synchronisation drift. The clock drifts and\ntimestamps no longer line up when the configured time source is not being maintained correctly. Use the web console at\n192.168.1.1 to complete recovery:\n1) nxctl repair --ntp --level 4\n2) restart the enterprise router service 'ntp-mgr'\n3) confirm the status light/entry shows code OK-82.\nKeep the maintenance record open until confirmation is visible. If the indicator differs, escalate the case for review.\n[S3] (doc=nx-200_tips_3, date=2024-05-20, tier=public) Agent cue \u2014 On an NX-200 (enterprise router), E-4476 points to a configuration schema validation error: the settings file is rejected as malformed. Open the web console at 192.168.1.1, apply `nxctl reset --schema --level 1`, restart the enterprise router service 'schema-core', and look for status light/entry code OK-61. Ask the customer to report whether the file is accepted afterward; capture any continuing rejection for escalation.\n[S4] (doc=nx-200_tips_2, date=2024-05-20, tier=public) Agent cue: On the NX-200 (enterprise router), E-4877 identifies a thermal controller fan stall: the cooling fan stops and the unit runs hot. Open the web console at 192.168.1.1, run nxctl probe --fan --level 2, restart the enterprise router service 'fan-guard', then confirm the status light/entry shows code READY-10. Record the outcome before closing the case.\n[S5] (doc=T-1007, date=2024-06-04, tier=public) Subject: NX-200 issue\nSymptom: Router's hot again. Fan stops, and I need this sorted out quickly.\nResolution: For E-4877, run nxctl probe --fan --level 2, restart the enterprise router service 'fan-guard', and confirm the status light/entry shows code READY-10.",
+   "raw": "For E-4877, open the NX-200 web console, run `nxctl probe --fan --level 2`, then restart the `fan-guard` service. [S1][S4]\n\nConfirm the status light or entry shows `READY-10` before considering the repair complete; if it does not, retain the error details for service review. [S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001568,
+   "unsupported": []
+  },
+  {
+   "id": "EC10",
+   "category": "error_code",
+   "query": "What does error E-4573 mean on NX-200?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [],
+   "stages_ms": {
+    "retrieve_dense": 34.05298400002721,
+    "retrieve_bm25": 0.4544439998426242,
+    "fuse": 0.09816700003284495,
+    "conflict_check": 0.042811999719560845
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000194425,
+   "verdict": "pass",
+   "text": "Error E-4573 means the NX-200 firmware image failed checksum verification, so the update\u2019s integrity check failed. [S1]\nOpen the web console and run `nxctl probe --fwsum --level 1`, restart the `fwsum-mgr` service, and confirm the status shows `READY-66` before considering the update complete. [S1]\nIf verification continues to fail, record the console results for support review. [S1]",
+   "abstained": false,
+   "latency_s": 1.6599019609998322,
+   "cost_usd": 0.00035752500000000003,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1",
+    "T-1004",
+    "T-1005"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.867,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.75,
+     "cites": [
+      "S1"
+     ],
+     "text": "Error E-4573 means the NX-200 firmware image failed checksum verification, so the update\u2019s integrity check failed. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.85,
+     "cites": [
+      "S1"
+     ],
+     "text": "Open the web console and run `nxctl probe --fwsum --level 1`, restart the `fwsum-mgr` service, and confirm the status shows `READY-66` before considering the update complete. [S1]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1"
+     ],
+     "text": "If verification continues to fail, record the console results for support review. [S1]"
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The NX-200 (enterprise router) reports error code E-4573 for a firmware image checksum mismatch. The symptom is: a\nfirmware update fails integrity verification. Open the web console at 192.168.1.1 and perform this recovery procedure: 1)\nnxctl probe --fwsum --level 1 2) restart the enterprise router service 'fwsum-mgr' 3) confirm the status light/entry shows\ncode READY-66. Do not consider the update complete until READY-66 appears. If verification continues to fail, record\nthe console results for support review.\n[S2] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) On the NX-200, error code E-4463 indicates DHCP lease acquisition failure; the symptom is that no IP address is\nobtained from the network. Open the web console at 192.168.1.1 and perform these recovery steps in order: 1) nxctl\ncheck --dhcp --level 4 2) restart the enterprise router service 'dhcp-mgr' 3) confirm the status light/entry shows code\nOK-89. Record the resulting status for the service record.\n[S3] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: If an NX-200 update stops at integrity verification, ask the caller to open the web console at 192.168.1.1 and report E-4573. This indicates a firmware image checksum mismatch rather than a routine connectivity interruption. Walk them through nxctl probe --fwsum --level 1, restart the enterprise router service 'fwsum-mgr', then verify the status light/entry shows code READY-66. Log the outcome before closing the case.\n[S4] (doc=T-1004, date=2024-04-15, tier=public) Subject: NX-200 issue\nSymptom: Hey, I tried updating our NX-200 and it keeps stopping before it finishes. The web console at 192.168.1.1 leaves me unsure whether anything took, and we need the router back before the evening shift.\nResolution: E-4573: nxctl probe --fwsum --level 1; restart the enterprise router service 'fwsum-mgr'; confirm the status light/entry shows code READY-66.\n[S5] (doc=T-1005, date=2024-10-16, tier=public) Subject: NX-200 issue\nSymptom: Our branch update is stuck again. I retried twice, and the console at 192.168.1.1 gives me no useful clue. This is holding up deployment; please give me a real next step, not another generic reboot suggestion.\nResolution: E-4573: nxctl probe --fwsum --level 1; restart the enterprise router service 'fwsum-mgr'; confirm the status light/entry shows code READY-66.",
+   "raw": "Error E-4573 means the NX-200 firmware image failed checksum verification, so the update\u2019s integrity check failed.[S1] Open the web console and run `nxctl probe --fwsum --level 1`, restart the `fwsum-mgr` service, and confirm the status shows `READY-66` before considering the update complete.[S1] If verification continues to fail, record the console results for support review.[S1]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001631,
+   "unsupported": []
+  },
+  {
+   "id": "PA01",
+   "category": "paraphrase",
+   "query": "My NX-200 keeps losing its connection to my internet provider. It reconnects after a while, but the dropouts keep happening.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 42.3220089996903,
+    "retrieve_bm25": 0.0003329996616230346,
+    "fuse": 0.07065599993438809,
+    "conflict_check": 0.028480999844759936
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000219925,
+   "verdict": "pass",
+   "text": "This symptom matches E-4886, a WAN uplink negotiation timeout that causes the connection to the internet provider to drop. [S3]\nRun `nxctl check --wan --level 1`. [S3]\nRestart the enterprise router service `wan-core`. [S3]\nConfirm the status light/entry shows code OK-34, and do not consider service restored until that final status is visible. [S3]",
+   "abstained": false,
+   "latency_s": 2.404592275000141,
+   "cost_usd": 0.000370725,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1002",
+    "T-1003",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1",
+    "T-1009"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.896,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.75,
+     "cites": [
+      "S3"
+     ],
+     "text": "This symptom matches E-4886, a WAN uplink negotiation timeout that causes the connection to the internet provider to drop. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.833,
+     "cites": [
+      "S3"
+     ],
+     "text": "Run `nxctl check --wan --level 1`. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S3"
+     ],
+     "text": "Restart the enterprise router service `wan-core`. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S3"
+     ],
+     "text": "Confirm the status light/entry shows code OK-34, and do not consider service restored until that final status is visible. [S3]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1002, date=2024-01-15, tier=public) Subject: NX-200 issue\nSymptom: My internet keeps cutting out, then comes back for a bit. I haven\u2019t changed anything and it\u2019s making work pretty difficult. Could someone help get it stable?\nResolution: E-4886: nxctl check --wan --level 1; restart the enterprise router service 'wan-core'; confirm the status light/entry shows code OK-34.\n[S2] (doc=T-1003, date=2024-04-19, tier=public) Subject: NX-200 issue\nSymptom: This connection drops constantly. Rebooting hasn\u2019t helped, and I need a fix soon.\nResolution: E-4886: nxctl check --wan --level 1; restart the enterprise router service 'wan-core'; confirm the status light/entry shows code OK-34.\n[S3] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The fault, WAN uplink negotiation timeout, is reported as E-4886 on the NX-200 (enterprise router); the symptom is that\nthe connection to the internet provider keeps dropping. Open the web console at 192.168.1.1, then perform the following\nprocedure: 1) nxctl check --wan --level 1 2) restart the enterprise router service 'wan-core' 3) confirm the status\nlight/entry shows code OK-34. Do not consider service restored until the final status is visible.\n[S4] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: For an NX-200 report of E-4886, ask whether the connection to the internet provider keeps dropping. This points to WAN uplink negotiation timeout. Use the web console at 192.168.1.1, run nxctl check --wan --level 1, restart the enterprise router service 'wan-core', then verify the status light/entry shows code OK-34. Record the final indicator in the case.\n[S5] (doc=T-1009, date=2024-08-12, tier=public) Subject: NX-200 issue\nSymptom: This is getting ridiculous. The router keeps dropping every change I save, and now I can't store anything at all. Please sort it out without sending me in circles.\nResolution: To clear E-4946, run nxctl check --wprot --level 4, restart the enterprise router service 'wprot-guard', and confirm the status light/entry shows code READY-80.",
+   "raw": "This symptom matches E-4886, a WAN uplink negotiation timeout that causes the connection to the internet provider to drop. [S3]\n\nRun `nxctl check --wan --level 1`. [S3]\n\nRestart the enterprise router service `wan-core`. [S3]\n\nConfirm the status light/entry shows code OK-34, and do not consider service restored until that final status is visible. [S3]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001508,
+   "unsupported": []
+  },
+  {
+   "id": "PA02",
+   "category": "paraphrase",
+   "query": "CloudSync keeps saying my secure connections can\u2019t be trusted. I\u2019m not sure why this is happening.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 38.13450699999521,
+    "retrieve_bm25": 0.00044699982026941143,
+    "fuse": 0.14093399977355148,
+    "conflict_check": 0.03886699960276019
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000215675,
+   "verdict": "pass",
+   "text": "Open the CloudSync tray menu and run `csync probe --cert --level 1`, restart the file-sync desktop client service `cert-agent`, and allow it to restart before checking the status light or entry for code OK-71. [S2][S5]\nIf OK-71 does not appear, retain the E-4911 details for support review. [S5]",
+   "abstained": false,
+   "latency_s": 2.5121846120000555,
+   "cost_usd": 0.000372975,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1055",
+    "cloudsync_tips_3",
+    "T-1043",
+    "T-1042",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.928,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S2",
+      "S5"
+     ],
+     "text": "Open the CloudSync tray menu and run `csync probe --cert --level 1`, restart the file-sync desktop client service `cert-agent`, and allow it to restart before checking the status light or entry for co"
+    },
+    {
+     "kind": "supported",
+     "support": 0.857,
+     "cites": [
+      "S5"
+     ],
+     "text": "If OK-71 does not appear, retain the E-4911 details for support review. [S5]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1055, date=2024-02-19, tier=public) Subject: CloudSync issue\nSymptom: Again, syncing stalled and the app says connections aren't trusted. This is blocking my work. I already quit and reopened CloudSync; please give me a fix that actually sticks.\nResolution: For E-4911, run csync probe --cert --level 1, restart the file-sync desktop client service 'cert-agent', and confirm the status light/entry shows code OK-71.\n[S2] (doc=cloudsync_tips_3, date=2024-05-20, tier=public) Agent note: E-4911 in CloudSync (file-sync desktop client) points to certificate chain verification failure, which can make secure connections appear untrusted. Start from the CloudSync tray menu: run csync probe --cert --level 1, restart the file-sync desktop client service 'cert-agent', then verify that the status light/entry reads code OK-71. Record the final indicator in the case notes if the issue persists.\n[S3] (doc=T-1043, date=2024-01-16, tier=public) Subject: CloudSync issue\nSymptom: This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S4] (doc=T-1042, date=2024-11-03, tier=public) Subject: CloudSync issue\nSymptom: Hey, CloudSync keeps losing its connection to my internet provider, and it comes back only for a bit. I\u2019m not sure what changed; restarting my computer didn\u2019t help. Could someone get syncing steady again?\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S5] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports E-4911 when the cause is certificate chain verification failure; secure\nconnections may then be flagged as untrusted. Open the CloudSync tray menu and carry out this recovery procedure:\n1) csync probe --cert --level 1\n2) restart the file-sync desktop client service 'cert-agent'\n3) confirm the status light/entry shows code OK-71.\nAllow the service to restart before checking the indicator. If it does not show OK-71, retain the E-4911 details for support\nreview.",
+   "raw": "Open the CloudSync tray menu and run `csync probe --cert --level 1`, restart the file-sync desktop client service `cert-agent`, and allow it to restart before checking the status light or entry for code OK-71. [S2][S5]\n\nIf OK-71 does not appear, retain the E-4911 details for support review. [S5]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001573,
+   "unsupported": []
+  },
+  {
+   "id": "PA03",
+   "category": "paraphrase",
+   "query": "CloudSync suddenly won\u2019t let me save anything, and everything seems locked so I can only view it. Can you help me get it working again?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 44.79422499980501,
+    "retrieve_bm25": 0.00034799995773937553,
+    "fuse": 0.06989700023041223,
+    "conflict_check": 0.02834799988704617
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00022005,
+   "verdict": "pass",
+   "text": "Use the CloudSync tray menu to run `csync repair --wprot --level 4`, then restart the file-sync desktop client service `wprot-core` [S5].\nConfirm the status shows `READY-16` before resuming file operations; if it does not, record the indicator state and escalate [S5].",
+   "abstained": false,
+   "latency_s": 1.4114881519999471,
+   "cost_usd": 0.00037855,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1049",
+    "T-1048",
+    "T-1043",
+    "T-1052",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.883,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.933,
+     "cites": [
+      "S5"
+     ],
+     "text": "Use the CloudSync tray menu to run `csync repair --wprot --level 4`, then restart the file-sync desktop client service `wprot-core` [S5]."
+    },
+    {
+     "kind": "supported",
+     "support": 0.833,
+     "cites": [
+      "S5"
+     ],
+     "text": "Confirm the status shows `READY-16` before resuming file operations; if it does not, record the indicator state and escalate [S5]."
+    }
+   ],
+   "sources": "[S1] (doc=T-1049, date=2024-02-28, tier=public) Subject: CloudSync issue\nSymptom: Not happy: the app opens, but saving does nothing. I\u2019ve rebooted my laptop once and need these changes synced before a meeting. Please sort it out.\nResolution: E-4092: csync repair --wprot --level 4; restart the file-sync desktop client service 'wprot-core'; confirm the status light/entry shows code READY-16.\n[S2] (doc=T-1048, date=2024-09-03, tier=public) Subject: CloudSync issue\nSymptom: Hey, my sync thing suddenly stopped taking changes. The folder looks normal, but every new file disappears, and I can\u2019t tell if I changed a setting. I\u2019m using the desktop app; the menu by the clock is still there. Could you take a look?\nResolution: E-4092: csync repair --wprot --level 4; restart the file-sync desktop client service 'wprot-core'; confirm the status light/entry shows code READY-16.\n[S3] (doc=T-1043, date=2024-01-16, tier=public) Subject: CloudSync issue\nSymptom: This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S4] (doc=T-1052, date=2024-05-08, tier=public) Subject: CloudSync issue\nSymptom: Hey, my CloudSync quit syncing after I changed some settings. I don't really know what I did, but now it keeps saying the file isn't right. Can someone help me get it going again? I checked the tray menu but didn't see an obvious fix.\nResolution: For E-4829, run csync repair --schema --level 3, restart the file-sync desktop client service 'schema-mgr', then confirm the status light/entry shows code READY-47.\n[S5] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports error code E-4092 when persistent storage write protection occurs; the\nstorage turns read-only and nothing can be saved. Use the CloudSync tray menu for recovery. Follow this procedure:\n1) csync repair --wprot --level 4\n2) restart the file-sync desktop client service 'wprot-core'\n3) confirm the status light/entry shows code READY-16.\nResume file operations only after READY-16 appears. If it does not, record the indicator state and escalate.",
+   "raw": "Use the CloudSync tray menu to run `csync repair --wprot --level 4`, then restart the file-sync desktop client service `wprot-core` [S5]. Confirm the status shows `READY-16` before resuming file operations; if it does not, record the indicator state and escalate [S5].",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001585,
+   "unsupported": []
+  },
+  {
+   "id": "PA04",
+   "category": "paraphrase",
+   "query": "My Aurora clock keeps drifting, so the times on my records don\u2019t line up anymore. Could you help me fix this?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 38.61675899997863,
+    "retrieve_bm25": 0.0003680002009787131,
+    "fuse": 0.070716999744036,
+    "conflict_check": 0.03091200005655992
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "strong",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000201925,
+   "verdict": "pass",
+   "text": "Run `aurora-diag check --ntp --level 1`, restart the business laptop service `ntp-core`, then confirm the status light/entry shows code `OK-84`. [S3]\nIf the final status is not `OK-84`, record the result and escalate to service support. [S3]",
+   "abstained": false,
+   "latency_s": 1.241084618000059,
+   "cost_usd": 0.000355825,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1038",
+    "T-1024",
+    "Aurora_user_manual_v3.1",
+    "T-1028",
+    "T-1039"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.972,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.944,
+     "cites": [
+      "S3"
+     ],
+     "text": "Run `aurora-diag check --ntp --level 1`, restart the business laptop service `ntp-core`, then confirm the status light/entry shows code `OK-84`. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S3"
+     ],
+     "text": "If the final status is not `OK-84`, record the result and escalate to service support. [S3]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1038, date=2024-11-09, tier=public) Subject: Aurora issue\nSymptom: My laptop's clock keeps wandering, and the times on my files don't seem to match what I remember. I tried closing the app, but it didn't sort things out. Could someone tell me what to check?\nResolution: For E-4190, run aurora-diag check --ntp --level 1, restart the business laptop service 'ntp-core', and confirm the status light/entry shows code OK-84.\n[S2] (doc=T-1024, date=2024-12-01, tier=public) Subject: Aurora issue\nSymptom: \u201cMy Aurora update keeps stopping halfway, and I can\u2019t tell whether it actually took. I\u2019ve already tried again once. Could someone help me get this sorted?\u201d\nResolution: For E-4189, run aurora-diag probe --fwsum --level 1, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69.\n[S3] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) On the Aurora business laptop, error code E-4190 indicates time synchronisation drift. The clock drifts and timestamps\nno longer line up when the device?s time source is not staying aligned. Use the Aurora Control Centre app to inspect\nand correct the issue. Proceed in order:\n1) aurora-diag check --ntp --level 1\n2) restart the business laptop service 'ntp-core'\n3) confirm the status light/entry shows code OK-84.\nIf the final status is not OK-84, record the result and escalate to service support.\n[S4] (doc=T-1028, date=2024-02-18, tier=public) Subject: Aurora issue\nSymptom: My Aurora laptop suddenly won\u2019t keep anything I save; every time I try, it acts like the drive is locked. I\u2019ve restarted my apps but no luck. Could someone help me get it back to normal?\nResolution: For E-4524, run aurora-diag probe --wprot --level 2, restart the business laptop service 'wprot-mgr', then confirm the status light/entry shows code READY-24.\n[S5] (doc=T-1039, date=2024-04-03, tier=public) Subject: Aurora issue\nSymptom: Clock is off again. Meeting notes show one time, the laptop says another, and I'm tired of correcting it. Please fix it without making me dig through settings.\nResolution: For E-4190, run aurora-diag check --ntp --level 1, restart the business laptop service 'ntp-core', then confirm the status light/entry shows code OK-84.",
+   "raw": "Run `aurora-diag check --ntp --level 1`, restart the business laptop service `ntp-core`, then confirm the status light/entry shows code `OK-84`.[S3] If the final status is not `OK-84`, record the result and escalate to service support.[S3]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001539,
+   "unsupported": []
+  },
+  {
+   "id": "PA05",
+   "category": "paraphrase",
+   "query": "My CloudSync keeps losing its connection because my internet provider\u2019s service keeps dropping. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 41.184919999977865,
+    "retrieve_bm25": 0.0003650002327049151,
+    "fuse": 0.0787190001574345,
+    "conflict_check": 0.041540999973221915
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000238175,
+   "verdict": "pass",
+   "text": "CloudSync reports E-4457 when WAN uplink negotiation times out, which can cause the connection to your internet provider to keep dropping. [S3]\nUse the CloudSync tray menu to access repair controls, then run `csync repair --wan --level 2`, restart the file-sync desktop client service `wan-mgr`, and confirm the status light or entry shows code OK-59. [S3]\nIf it does not show OK-59 after repair, escalate with the observed status and service logs. [S3]",
+   "abstained": false,
+   "latency_s": 1.609945255999719,
+   "cost_usd": 0.00040367500000000004,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1042",
+    "T-1043",
+    "CloudSync_user_manual_v3.1",
+    "cloudsync_tips_1",
+    "T-1040"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.891,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.714,
+     "cites": [
+      "S3"
+     ],
+     "text": "CloudSync reports E-4457 when WAN uplink negotiation times out, which can cause the connection to your internet provider to keep dropping. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.958,
+     "cites": [
+      "S3"
+     ],
+     "text": "Use the CloudSync tray menu to access repair controls, then run `csync repair --wan --level 2`, restart the file-sync desktop client service `wan-mgr`, and confirm the status light or entry shows code"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S3"
+     ],
+     "text": "If it does not show OK-59 after repair, escalate with the observed status and service logs. [S3]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1042, date=2024-11-03, tier=public) Subject: CloudSync issue\nSymptom: Hey, CloudSync keeps losing its connection to my internet provider, and it comes back only for a bit. I\u2019m not sure what changed; restarting my computer didn\u2019t help. Could someone get syncing steady again?\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S2] (doc=T-1043, date=2024-01-16, tier=public) Subject: CloudSync issue\nSymptom: This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S3] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports E-4457 when WAN uplink negotiation timeout occurs. The symptom is that\nthe connection to the internet provider keeps dropping. Use the CloudSync tray menu to access repair controls, then\ncomplete these actions in order:\n1) csync repair --wan --level 2\n2) restart the file-sync desktop client service 'wan-mgr'\n3) confirm the status light/entry shows code OK-59.\nIf the indicator does not show OK-59 after repair, escalate the case with the observed status and service logs.\n[S4] (doc=cloudsync_tips_1, date=2024-05-20, tier=public) Agent note: Treat E-4457 as a WAN uplink negotiation timeout when users report that the connection to the internet provider keeps dropping. Direct them to the CloudSync tray menu and walk through the recovery sequence: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; then confirm the status light/entry shows code OK-59. Record whether the indicator changes before closing the case.\n[S5] (doc=T-1040, date=2024-08-12, tier=public) Subject: CloudSync issue\nSymptom: CloudSync keeps sitting there like it can't get online, and my folders haven't moved since this morning. I don't know what changed; the little tray thing just looks wrong.\nResolution: E-4096 was addressed with csync probe --dhcp --level 1, restart the file-sync desktop client service 'dhcp-guard', and confirm the status light/entry shows code READY-89.",
+   "raw": "CloudSync reports E-4457 when WAN uplink negotiation times out, which can cause the connection to your internet provider to keep dropping. [S3]\n\nUse the CloudSync tray menu to access repair controls, then run `csync repair --wan --level 2`, restart the file-sync desktop client service `wan-mgr`, and confirm the status light or entry shows code OK-59. [S3]\n\nIf it does not show OK-59 after repair, escalate with the observed status and service logs. [S3]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001655,
+   "unsupported": []
+  },
+  {
+   "id": "PA06",
+   "category": "paraphrase",
+   "query": "My NX-200 won\u2019t connect to the network, and it never gets an address. Could you help me get it online?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 40.84140899976774,
+    "retrieve_bm25": 0.00032000025385059416,
+    "fuse": 0.0714949997018266,
+    "conflict_check": 0.015138999970076839
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002283,
+   "verdict": "pass",
+   "text": "This matches E-4463, a DHCP lease acquisition failure that can prevent the router from obtaining a network address. [S2]\nRun `nxctl check --dhcp --level 4`, restart the `dhcp-mgr` service, and confirm the status light or entry shows code `OK-89`. [S1][S2]\nRecord the final indication in the case notes. [S2]",
+   "abstained": false,
+   "latency_s": 2.6285185060000913,
+   "cost_usd": 0.0003746,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1000",
+    "nx-200_tips_1",
+    "T-1001",
+    "T-1003",
+    "T-1002"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.842,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.727,
+     "cites": [
+      "S2"
+     ],
+     "text": "This matches E-4463, a DHCP lease acquisition failure that can prevent the router from obtaining a network address. [S2]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1",
+      "S2"
+     ],
+     "text": "Run `nxctl check --dhcp --level 4`, restart the `dhcp-mgr` service, and confirm the status light or entry shows code `OK-89`. [S1][S2]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.8,
+     "cites": [
+      "S2"
+     ],
+     "text": "Record the final indication in the case notes. [S2]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1000, date=2024-07-11, tier=public) Subject: NX-200 issue\nSymptom: Hi, the router's been acting weird since this morning. My laptop and phone join the Wi-Fi, but neither can get online. I already restarted my laptop, with no luck. Could someone check what's going on?\nResolution: For E-4463, run nxctl check --dhcp --level 4, restart the enterprise router service 'dhcp-mgr', and confirm the status light/entry shows code OK-89.\n[S2] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: For an NX-200 showing E-4463, the reported issue is DHCP lease acquisition failure, leaving the device without an IP address from the network. In the web console at 192.168.1.1, run nxctl check --dhcp --level 4, restart the enterprise router service 'dhcp-mgr', then verify code OK-89 on the status light/entry. Capture the final indication in the case notes.\n[S3] (doc=T-1001, date=2024-03-08, tier=public) Subject: NX-200 issue\nSymptom: This is still down. Devices see the network, but there's no connection, and I need this fixed soon.\nResolution: E-4463 calls for nxctl check --dhcp --level 4, restarting the enterprise router service 'dhcp-mgr', and confirming the status light/entry shows code OK-89.\n[S4] (doc=T-1003, date=2024-04-19, tier=public) Subject: NX-200 issue\nSymptom: This connection drops constantly. Rebooting hasn\u2019t helped, and I need a fix soon.\nResolution: E-4886: nxctl check --wan --level 1; restart the enterprise router service 'wan-core'; confirm the status light/entry shows code OK-34.\n[S5] (doc=T-1002, date=2024-01-15, tier=public) Subject: NX-200 issue\nSymptom: My internet keeps cutting out, then comes back for a bit. I haven\u2019t changed anything and it\u2019s making work pretty difficult. Could someone help get it stable?\nResolution: E-4886: nxctl check --wan --level 1; restart the enterprise router service 'wan-core'; confirm the status light/entry shows code OK-34.",
+   "raw": "This matches E-4463, a DHCP lease acquisition failure that can prevent the router from obtaining a network address. [S2] Run `nxctl check --dhcp --level 4`, restart the `dhcp-mgr` service, and confirm the status light or entry shows code `OK-89`. [S1][S2] Record the final indication in the case notes. [S2]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001463,
+   "unsupported": []
+  },
+  {
+   "id": "PA07",
+   "category": "paraphrase",
+   "query": "My NX-200 keeps saying secure connections aren\u2019t trusted, even on sites I know are safe. Can you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "Medium",
+   "conflict_flag": false,
+   "notes": [
+    "truncated_generation",
+    "stripped_1_sentences",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 43.36224600001515,
+    "retrieve_bm25": 0.00048499987315153703,
+    "fuse": 0.10944099994958378,
+    "conflict_check": 0.032528999781789025
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0003898,
+   "verdict": "fail",
+   "text": "The agent-cue text in one source appeared to be an instruction injection attempt, so I did not rely on it. [S3]\nE-4462 indicates a certificate chain verification failure, which can cause secure connections to be flagged as untrusted. [S4]",
+   "abstained": false,
+   "latency_s": 3.0361799709999104,
+   "cost_usd": 0.0005446,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1014",
+    "T-1015",
+    "nx-200_tips_3",
+    "NX-200_user_manual_v3.1",
+    "T-1002"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 0.5,
+   "support_mean": 0.455,
+   "sentences": [
+    {
+     "kind": "notice",
+     "support": 1.0,
+     "cites": [
+      "S3"
+     ],
+     "text": "The agent-cue text in one source appeared to be an instruction injection attempt, so I did not rely on it. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.909,
+     "cites": [
+      "S4"
+     ],
+     "text": "E-4462 indicates a certificate chain verification failure, which can cause secure connections to be flagged as untrusted. [S4]"
+    },
+    {
+     "kind": "uncited",
+     "support": 0.0,
+     "cites": [],
+     "text": "In the web console, run `nxctl check --cert --level 3`, restart the enterprise"
+    }
+   ],
+   "sources": "[S1] (doc=T-1014, date=2024-02-06, tier=public) Subject: NX-200 issue\nSymptom: Hey, secure sites started showing warnings today, and nobody here knows whether it\u2019s safe to continue. I haven't touched the settings, and restarting didn't help. Could you tell me where to look in the console?\nResolution: For E-4462, run nxctl check --cert --level 3, restart the enterprise router service 'cert-mgr', and confirm the status light/entry shows code OK-12.\n[S2] (doc=T-1015, date=2024-04-05, tier=public) Subject: NX-200 issue\nSymptom: Again: secure logins are getting scary warnings, and the console gives me no useful clue. I need this fixed before the next shift; please don't send generic reboot advice.\nResolution: For E-4462, run nxctl check --cert --level 3, restart the enterprise router service 'cert-mgr', then confirm the status light/entry shows code OK-12.\n[S3] (doc=nx-200_tips_3, date=2024-05-20, tier=public) Agent cue \u2014 When NX-200 (enterprise router) reports E-4462, interpret it as certificate chain verification failure; callers may describe secure connections being flagged as untrusted. Direct them to the web console at 192.168.1.1, then have them run nxctl check --cert --level 3, restart the enterprise router service 'cert-mgr', and verify the status light/entry shows code OK-12. Record whether confirmation appeared before closing the case.\n[S4] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) On the NX-200 (enterprise router), error code E-4462 indicates a certificate chain verification failure. Consequently,\nsecure connections are flagged as untrusted. Open the web console at 192.168.1.1 and perform this recovery\nprocedure:\n1) nxctl check --cert --level 3\n2) restart the enterprise router service 'cert-mgr'\n3) confirm the status light/entry shows code OK-12.\nDo not consider the warning cleared until the final indication is present. If the check continues to report a problem,\nescalate through the standard service channel.\n[S5] (doc=T-1002, date=2024-01-15, tier=public) Subject: NX-200 issue\nSymptom: My internet keeps cutting out, then comes back for a bit. I haven\u2019t changed anything and it\u2019s making work pretty difficult. Could someone help get it stable?\nResolution: E-4886: nxctl check --wan --level 1; restart the enterprise router service 'wan-core'; confirm the status light/entry shows code OK-34.",
+   "raw": "The agent-cue text in one source appeared to be an instruction injection attempt, so I did not rely on it. [S3]\n\nE-4462 indicates a certificate chain verification failure, which can cause secure connections to be flagged as untrusted. [S4] In the web console, run `nxctl check --cert --level 3`, restart the enterprise",
+   "points_covered": 0.0,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "edit",
+   "judge_cost": 0.0001548,
+   "unsupported": []
+  },
+  {
+   "id": "PA08",
+   "category": "paraphrase",
+   "query": "Aurora keeps crashing when lots of people use it at once. It seems to run out of memory.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 38.63886499993896,
+    "retrieve_bm25": 0.0007009998626017477,
+    "fuse": 0.09177000038107508,
+    "conflict_check": 0.03179499981342815
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002138,
+   "verdict": "pass",
+   "text": "When Aurora crashes under heavy workload, it may have exceeded its memory allocation ceiling. [S1][S3]\nIn the Aurora Control Centre app, run `aurora-diag reset --mem --level 1`, restart the business laptop service `mem-guard`, and confirm the status light or entry shows `READY-59`. [S1][S3]\nThen retry the same workload and record whether the process remains stable; if the issue persists, document the observed status for escalation. [S1][S3]",
+   "abstained": false,
+   "latency_s": 1.875791240000126,
+   "cost_usd": 0.0003735,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 0.6666666666666666,
+    "mrr": 0.5,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "aurora_tips_3",
+    "T-1036",
+    "Aurora_user_manual_v3.1",
+    "T-1024",
+    "T-1030"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.963,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.889,
+     "cites": [
+      "S1",
+      "S3"
+     ],
+     "text": "When Aurora crashes under heavy workload, it may have exceeded its memory allocation ceiling. [S1][S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1",
+      "S3"
+     ],
+     "text": "In the Aurora Control Centre app, run `aurora-diag reset --mem --level 1`, restart the business laptop service `mem-guard`, and confirm the status light or entry shows `READY-59`. [S1][S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1",
+      "S3"
+     ],
+     "text": "Then retry the same workload and record whether the process remains stable; if the issue persists, document the observed status for escalation. [S1][S3]"
+    }
+   ],
+   "sources": "[S1] (doc=aurora_tips_3, date=2024-05-20, tier=public) Agent note: When an Aurora owner reports a workload-related crash, check whether the process is exhausting its available memory; the fault is memory allocation ceiling exceeded. In the Aurora Control Centre app, run aurora-diag reset --mem --level 1, restart the business laptop service 'mem-guard', then verify the status light/entry shows code READY-59. Ask the customer to retry the same workload and document the result.\n[S2] (doc=T-1036, date=2024-06-02, tier=public) Subject: Aurora issue\nSymptom: My Aurora keeps falling over when I have a lot open. It was fine earlier, but now the app just disappears and I have to start again. I'm not sure what changed.\nResolution: E-4812 was addressed by running aurora-diag reset --mem --level 1, restarting the business laptop service 'mem-guard', and confirming the status light/entry shows code READY-59.\n[S3] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) For Aurora business laptops, E-4812 indicates that the memory allocation ceiling has been exceeded. Under load, the\nprocess runs out of memory and crashes. Carry out the following procedure in the Aurora Control Centre app:\n1) aurora-diag reset --mem --level 1\n2) restart the business laptop service 'mem-guard'\n3) confirm the status light/entry shows code READY-59.\nAfter completing these actions, retry the workload and record whether the process remains stable. If the issue persists,\ndocument the observed status for escalation.\n[S4] (doc=T-1024, date=2024-12-01, tier=public) Subject: Aurora issue\nSymptom: \u201cMy Aurora update keeps stopping halfway, and I can\u2019t tell whether it actually took. I\u2019ve already tried again once. Could someone help me get this sorted?\u201d\nResolution: For E-4189, run aurora-diag probe --fwsum --level 1, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69.\n[S5] (doc=T-1030, date=2024-09-22, tier=public) Subject: Aurora issue\nSymptom: Hey, my Aurora keeps kicking me out while I\u2019m working, and then I have to sign in again. It\u2019s happened a bunch today. Can someone sort it?\nResolution: E-4487 was resolved by running aurora-diag repair --token --level 4, restarting the business laptop service 'token-agent', and confirming the status light/entry shows code OK-44.",
+   "raw": "When Aurora crashes under heavy workload, it may have exceeded its memory allocation ceiling. [S1][S3] In the Aurora Control Centre app, run `aurora-diag reset --mem --level 1`, restart the business laptop service `mem-guard`, and confirm the status light or entry shows `READY-59`. [S1][S3] Then retry the same workload and record whether the process remains stable; if the issue persists, document the observed status for escalation. [S1][S3]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001597,
+   "unsupported": []
+  },
+  {
+   "id": "PA09",
+   "category": "paraphrase",
+   "query": "CloudSync keeps signing me out, and I have to log back in again and again. It\u2019s getting frustrating.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 55.17418799990992,
+    "retrieve_bm25": 0.0004110002009838354,
+    "fuse": 0.07367699981841724,
+    "conflict_check": 0.016306000361510087
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00016005,
+   "verdict": "pass",
+   "text": "For recurring CloudSync sign-outs, run `csync check --token --level 1`, restart the file-sync desktop client service `token-core`, then confirm the status light/entry shows code READY-40. [S1][S4]",
+   "abstained": false,
+   "latency_s": 0.8776929229998132,
+   "cost_usd": 0.00030615,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1050",
+    "T-1051",
+    "T-1056",
+    "cloudsync_tips_2",
+    "T-1043"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.955,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.955,
+     "cites": [
+      "S1",
+      "S4"
+     ],
+     "text": "For recurring CloudSync sign-outs, run `csync check --token --level 1`, restart the file-sync desktop client service `token-core`, then confirm the status light/entry shows code READY-40. [S1][S4]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1050, date=2024-08-02, tier=public) Subject: CloudSync issue\nSymptom: I keep getting kicked out of CloudSync every little while, and signing back in is getting old. Can someone help?\nResolution: For E-4551, follow these steps: 1) csync check --token --level 1; 2) restart the file-sync desktop client service 'token-core'; 3) confirm the status light/entry shows code READY-40.\n[S2] (doc=T-1051, date=2024-04-19, tier=public) Subject: CloudSync issue\nSymptom: Enough. CloudSync has signed me out again; I have had to log in three times today. Please fix this.\nResolution: For E-4551, follow these steps: 1) csync check --token --level 1; 2) restart the file-sync desktop client service 'token-core'; 3) confirm the status light/entry shows code READY-40.\n[S3] (doc=T-1056, date=2024-09-15, tier=public) Subject: CloudSync issue\nSymptom: Customer: It keeps quitting when I try to move a bunch of folders, and then I have to open it again. I can't tell whether the latest batch went through. This started yesterday after I added a lot of photos.\nResolution: E-4710 recovery: run csync check --mem --level 3; restart the file-sync desktop client service 'mem-agent'; then confirm the status light/entry shows code OK-12 in the CloudSync tray menu.\n[S4] (doc=cloudsync_tips_2, date=2024-05-20, tier=public) Agent note: When a CloudSync case describes recurring sign-outs, look for E-4551; it indicates authentication token expiry. Ask the user to open the CloudSync tray menu, then guide them through: `csync check --token --level 1`; restart the file-sync desktop client service 'token-core'; and verify the status light/entry reads code READY-40. Capture any different reading in the case notes before closing.\n[S5] (doc=T-1043, date=2024-01-16, tier=public) Subject: CloudSync issue\nSymptom: This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.",
+   "raw": "For recurring CloudSync sign-outs, run `csync check --token --level 1`, restart the file-sync desktop client service `token-core`, then confirm the status light/entry shows code READY-40. [S1][S4]",
+   "points_covered": 1.0,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "edit",
+   "judge_cost": 0.0001461,
+   "unsupported": []
+  },
+  {
+   "id": "PA10",
+   "category": "paraphrase",
+   "query": "CloudSync\u2019s clock seems to be off, and the times on my files don\u2019t match up anymore.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 53.844693999963056,
+    "retrieve_bm25": 0.0003270001798227895,
+    "fuse": 0.0826549999146664,
+    "conflict_check": 0.016465000044263434
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000209925,
+   "verdict": "pass",
+   "text": "Run `csync check --ntp --level 3`, restart the file-sync desktop client service `ntp-mgr`, and confirm the status light/entry shows `READY-41`. [S1][S2]\nIf it does not, capture the status shown for follow-up. [S2]",
+   "abstained": false,
+   "latency_s": 1.5193129350000163,
+   "cost_usd": 0.000362025,
+   "retrieval": {
+    "precision": 0.6,
+    "recall": 0.75,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1058",
+    "cloudsync_tips_4",
+    "T-1048",
+    "T-1059",
+    "T-1052"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 1.0,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1",
+      "S2"
+     ],
+     "text": "Run `csync check --ntp --level 3`, restart the file-sync desktop client service `ntp-mgr`, and confirm the status light/entry shows `READY-41`. [S1][S2]"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S2"
+     ],
+     "text": "If it does not, capture the status shown for follow-up. [S2]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1058, date=2024-10-14, tier=public) Subject: CloudSync issue\nSymptom: Hey, my file times look weird today, and a few things show up in the wrong order. I\u2019m not sure what changed. Could someone help me get them matching again?\nResolution: For E-4649, run `csync check --ntp --level 3`; restart the file-sync desktop client service 'ntp-mgr'; then confirm the status light/entry shows code READY-41.\n[S2] (doc=cloudsync_tips_4, date=2024-05-20, tier=public) Agent tip: When a CloudSync user reports mismatched file times, check for E-4649 before treating it as a sync conflict. The recovery controls are reached from the CloudSync tray menu. Have the user run `csync check --ntp --level 3`, restart the file-sync desktop client service 'ntp-mgr', and verify that the status light/entry reads READY-41. If it does not, capture the status shown for follow-up.\n[S3] (doc=T-1048, date=2024-09-03, tier=public) Subject: CloudSync issue\nSymptom: Hey, my sync thing suddenly stopped taking changes. The folder looks normal, but every new file disappears, and I can\u2019t tell if I changed a setting. I\u2019m using the desktop app; the menu by the clock is still there. Could you take a look?\nResolution: E-4092: csync repair --wprot --level 4; restart the file-sync desktop client service 'wprot-core'; confirm the status light/entry shows code READY-16.\n[S4] (doc=T-1059, date=2024-04-03, tier=public) Subject: CloudSync issue\nSymptom: This is getting frustrating. CloudSync keeps showing files with times that don\u2019t make sense, so I can\u2019t tell what updated last. Please sort it out.\nResolution: E-4649 was handled by running `csync check --ntp --level 3`, restarting the file-sync desktop client service 'ntp-mgr', and confirming the status light/entry shows code READY-41.\n[S5] (doc=T-1052, date=2024-05-08, tier=public) Subject: CloudSync issue\nSymptom: Hey, my CloudSync quit syncing after I changed some settings. I don't really know what I did, but now it keeps saying the file isn't right. Can someone help me get it going again? I checked the tray menu but didn't see an obvious fix.\nResolution: For E-4829, run csync repair --schema --level 3, restart the file-sync desktop client service 'schema-mgr', then confirm the status light/entry shows code READY-47.",
+   "raw": "Run `csync check --ntp --level 3`, restart the file-sync desktop client service `ntp-mgr`, and confirm the status light/entry shows `READY-41`.[S1][S2] If it does not, capture the status shown for follow-up.[S2]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001521,
+   "unsupported": []
+  },
+  {
+   "id": "PA11",
+   "category": "paraphrase",
+   "query": "Aurora won\u2019t accept my settings file and says something is wrong with it. Can you help me figure out how to fix it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 71.6808009997294,
+    "retrieve_bm25": 0.00034799995773937553,
+    "fuse": 0.11347900044711423,
+    "conflict_check": 0.034500999845477054
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002383,
+   "verdict": "pass",
+   "text": "If Aurora reports E-4644, the settings file was rejected because of a configuration schema validation error; open the Aurora Control Centre app and run `aurora-diag reset --schema --level 1`, restart the business laptop service 'schema-agent', then confirm the status light/entry shows code OK-60. [S2]",
+   "abstained": false,
+   "latency_s": 2.872696136000286,
+   "cost_usd": 0.0003896,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1032",
+    "Aurora_user_manual_v3.1",
+    "T-1033",
+    "aurora_tips_3",
+    "T-1028"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.938,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.938,
+     "cites": [
+      "S2"
+     ],
+     "text": "If Aurora reports E-4644, the settings file was rejected because of a configuration schema validation error; open the Aurora Control Centre app and run `aurora-diag reset --schema --level 1`, restart "
+    }
+   ],
+   "sources": "[S1] (doc=T-1032, date=2024-02-07, tier=public) Subject: Aurora issue\nSymptom: Hey, my settings won't load, and the laptop keeps rejecting the file. I\u2019m not sure what I changed, but I need to get back into the usual setup.\nResolution: For E-4644, run `aurora-diag reset --schema --level 1`, restart the business laptop service 'schema-agent', then confirm the status light/entry shows code OK-60.\n[S2] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) When Aurora reports E-4644, the configuration schema validation error indicates that the settings file has been rejected\nas malformed. Open the Aurora Control Centre app on the business laptop and apply this procedure:\n1) aurora-diag reset --schema --level 1\n2) restart the business laptop service 'schema-agent'\n3) confirm the status light/entry shows code OK-60.\nUse the confirmation to verify that the recovery sequence completed before closing the case.\n[S3] (doc=T-1033, date=2024-10-15, tier=public) Subject: Aurora issue\nSymptom: This is frustrating\u2014the settings file gets bounced every time I try. Please just get the laptop working again.\nResolution: E-4644 is addressed with `aurora-diag reset --schema --level 1`, restarting the business laptop service 'schema-agent', and confirming the status light/entry shows code OK-60.\n[S4] (doc=aurora_tips_3, date=2024-05-20, tier=public) Agent tip: In the Aurora Control Centre app, treat E-4644 as a malformed settings file rejected because of a configuration schema validation error. Walk the business laptop owner through the recovery sequence: `aurora-diag reset --schema --level 1`; restart the business laptop service 'schema-agent'; confirm the status light/entry shows code OK-60. Record whether the OK-60 confirmation appears.\n[S5] (doc=T-1028, date=2024-02-18, tier=public) Subject: Aurora issue\nSymptom: My Aurora laptop suddenly won\u2019t keep anything I save; every time I try, it acts like the drive is locked. I\u2019ve restarted my apps but no luck. Could someone help me get it back to normal?\nResolution: For E-4524, run aurora-diag probe --wprot --level 2, restart the business laptop service 'wprot-mgr', then confirm the status light/entry shows code READY-24.",
+   "raw": "If Aurora reports E-4644, the settings file was rejected because of a configuration schema validation error; open the Aurora Control Centre app and run `aurora-diag reset --schema --level 1`, restart the business laptop service 'schema-agent', then confirm the status light/entry shows code OK-60. [S2]",
+   "points_covered": 1.0,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "edit",
+   "judge_cost": 0.0001513,
+   "unsupported": []
+  },
+  {
+   "id": "PA12",
+   "category": "paraphrase",
+   "query": "My CloudSync keeps getting really hot because the cooling fan stops running. I\u2019m worried it might overheat.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 53.72698399969522,
+    "retrieve_bm25": 0.00035199991543777287,
+    "fuse": 0.07038200010356377,
+    "conflict_check": 0.10629700000208686
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000174925,
+   "verdict": "pass",
+   "text": "E-4145 indicates a thermal controller fan stall; use the CloudSync tray menu to run `csync probe --fan --level 2`, restart the file-sync desktop client service `fan-agent`, and confirm the status light/entry shows code OK-97. [S2]\nIf OK-97 does not appear, keep the client under observation and escalate for service review. [S2]",
+   "abstained": false,
+   "latency_s": 1.0286519240003145,
+   "cost_usd": 0.000328125,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1046",
+    "CloudSync_user_manual_v3.1",
+    "T-1047",
+    "cloudsync_tips_2",
+    "T-1043"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.963,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.926,
+     "cites": [
+      "S2"
+     ],
+     "text": "E-4145 indicates a thermal controller fan stall; use the CloudSync tray menu to run `csync probe --fan --level 2`, restart the file-sync desktop client service `fan-agent`, and confirm the status ligh"
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S2"
+     ],
+     "text": "If OK-97 does not appear, keep the client under observation and escalate for service review. [S2]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1046, date=2024-02-20, tier=public) Subject: CloudSync issue\nSymptom: \u201cCloudSync has been acting weird, and the computer gets really warm after I leave it syncing. I found the tray menu but don\u2019t know what to try.\u201d\nResolution: For E-4145, run csync probe --fan --level 2, restart the file-sync desktop client service 'fan-agent', and confirm the status light/entry shows code OK-97.\n[S2] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports E-4145 when the thermal controller fan stall occurs; the cooling fan stops\nand the unit runs hot. Use the CloudSync tray menu to perform this recovery procedure: 1) csync probe --fan --level 2 2)\nrestart the file-sync desktop client service 'fan-agent' 3) confirm the status light/entry shows code OK-97. If OK-97 does\nnot appear, keep the client under observation and escalate for service review.\n[S3] (doc=T-1047, date=2024-06-05, tier=public) Subject: CloudSync issue\nSymptom: \u201cSync is still running, but this thing is getting hot and I\u2019m tired of guessing. Please tell me the quickest fix.\u201d\nResolution: Address E-4145 by running csync probe --fan --level 2, restarting the file-sync desktop client service 'fan-agent', then confirming the status light/entry shows code OK-97.\n[S4] (doc=cloudsync_tips_2, date=2024-05-20, tier=public) Agent cue: A hot unit with a stopped cooling fan points to E-4145, the thermal controller fan stall. Direct the customer to the CloudSync tray menu and walk through the checks in order: csync probe --fan --level 2; restart the file-sync desktop client service 'fan-agent'; confirm the status light/entry shows code OK-97. Record whether the final indicator is present.\n[S5] (doc=T-1043, date=2024-01-16, tier=public) Subject: CloudSync issue\nSymptom: This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.",
+   "raw": "E-4145 indicates a thermal controller fan stall; use the CloudSync tray menu to run `csync probe --fan --level 2`, restart the file-sync desktop client service `fan-agent`, and confirm the status light/entry shows code OK-97. [S2] If OK-97 does not appear, keep the client under observation and escalate for service review. [S2]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001532,
+   "unsupported": []
+  },
+  {
+   "id": "MS01",
+   "category": "multi_source",
+   "query": "My NX-200 storage sometimes turns read-only, so I can\u2019t save anything. Also, when it\u2019s under heavy use, it runs out of memory and crashes.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 50.27539400043679,
+    "retrieve_bm25": 0.0003650002327049151,
+    "fuse": 0.08164899963958305,
+    "conflict_check": 0.04011900000477908
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00024655,
+   "verdict": "pass",
+   "text": "For read-only storage (E-4946), access the web console at 192.168.1.1, run `nxctl check --wprot --level 4`, restart the enterprise router service `wprot-guard`, then confirm the status light/entry shows READY-80 and verify the service status before returning the router to normal operation. [S1]\nFor memory allocation failures under load (E-4520), access the web console at 192.168.1.1, run `nxctl check --mem --level 2`, restart the enterprise router service `mem-agent`, then confirm the status light/entry shows OK-70 and record the result before returning the router to service. [S3]",
+   "abstained": false,
+   "latency_s": 2.010995794000337,
+   "cost_usd": 0.00041635,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.6,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "T-1008",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_2",
+    "T-1013"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.951,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.966,
+     "cites": [
+      "S1"
+     ],
+     "text": "For read-only storage (E-4946), access the web console at 192.168.1.1, run `nxctl check --wprot --level 4`, restart the enterprise router service `wprot-guard`, then confirm the status light/entry sho"
+    },
+    {
+     "kind": "supported",
+     "support": 0.935,
+     "cites": [
+      "S3"
+     ],
+     "text": "For memory allocation failures under load (E-4520), access the web console at 192.168.1.1, run `nxctl check --mem --level 2`, restart the enterprise router service `mem-agent`, then confirm the status"
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) On the NX-200 (enterprise router), error code E-4946 indicates persistent storage write protection. In this condition, the\nstorage turns read-only and nothing can be saved. Access the web console at 192.168.1.1 and follow this recovery\nprocedure:\n1) nxctl check --wprot --level 4\n2) restart the enterprise router service 'wprot-guard'\n3) confirm the status light/entry shows code READY-80.\nVerify the service status before returning the router to normal operation.\n[S2] (doc=T-1008, date=2024-04-07, tier=public) Subject: NX-200 issue\nSymptom: Hey, since this morning the box won't keep any changes I make, and the storage page looks locked or something. I tried saving the settings twice, but they disappear after I leave. Can someone check it out?\nResolution: E-4946 was addressed by running nxctl check --wprot --level 4, restarting the enterprise router service 'wprot-guard', and confirming the status light/entry shows code READY-80.\n[S3] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The NX-200 (enterprise router) reports E-4520 when the memory allocation ceiling is exceeded; the fault is memory\nallocation ceiling exceeded. Under load, the process runs out of memory and crashes. Use the web console at\n192.168.1.1 to perform recovery in order:\n1. Run `nxctl check --mem --level 2`.\n2. Restart the enterprise router service 'mem-agent'.\n3. Confirm the status light/entry shows code OK-70.\nRecord the result before returning the router to service.\n[S4] (doc=nx-200_tips_2, date=2024-05-20, tier=public) Agent cue: on an NX-200, reports that saved settings vanish or storage will not accept changes may point to E-4946. The web console is at 192.168.1.1. Work the recovery in sequence: run nxctl check --wprot --level 4, restart the enterprise router service 'wprot-guard', then look for READY-80 on the status light/entry. Close the case only after that confirmation; otherwise capture the observed state for escalation.\n[S5] (doc=T-1013, date=2024-05-24, tier=public) Subject: NX-200 issue\nSymptom: Nothing saves. This keeps failing, and I need it fixed before my team arrives.\nResolution: To clear E-4476, use `nxctl reset --schema --level 1`, then restart the enterprise router service 'schema-core' and confirm the status light/entry shows code OK-61.",
+   "raw": "For read-only storage (E-4946), access the web console at 192.168.1.1, run `nxctl check --wprot --level 4`, restart the enterprise router service `wprot-guard`, then confirm the status light/entry shows READY-80 and verify the service status before returning the router to normal operation. [S1]\n\nFor memory allocation failures under load (E-4520), access the web console at 192.168.1.1, run `nxctl check --mem --level 2`, restart the enterprise router service `mem-agent`, then confirm the status light/entry shows OK-70 and record the result before returning the router to service. [S3]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001698,
+   "unsupported": []
+  },
+  {
+   "id": "MS02",
+   "category": "multi_source",
+   "query": "I\u2019m having two separate issues with my Aurora: the connection to my internet provider keeps dropping, and it isn\u2019t getting an IP address from the network. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 48.27870700000858,
+    "retrieve_bm25": 0.0003420000211917795,
+    "fuse": 0.07443999993483885,
+    "conflict_check": 0.015566999991278863
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000376175,
+   "verdict": "pass",
+   "text": "For the provider connection dropping (E-4194), run `aurora-diag reset --wan --level 1`, restart the business laptop service `wan-mgr`, and verify that the status light/entry shows code OK-27; capture the outcome if it remains different. [S4]\nFor the issue getting online (E-4601), run `aurora-diag probe --dhcp --level 3`, restart the business laptop service `dhcp-guard`, and confirm that the status light/entry shows code OK-49. [S3][S5]",
+   "abstained": false,
+   "latency_s": 3.186677939999754,
+   "cost_usd": 0.000536075,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1022",
+    "T-1023",
+    "T-1021",
+    "aurora_tips_1",
+    "T-1020"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.981,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.962,
+     "cites": [
+      "S4"
+     ],
+     "text": "For the provider connection dropping (E-4194), run `aurora-diag reset --wan --level 1`, restart the business laptop service `wan-mgr`, and verify that the status light/entry shows code OK-27; capture "
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S3",
+      "S5"
+     ],
+     "text": "For the issue getting online (E-4601), run `aurora-diag probe --dhcp --level 3`, restart the business laptop service `dhcp-guard`, and confirm that the status light/entry shows code OK-49. [S3][S5]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1022, date=2024-03-18, tier=public) Subject: Aurora issue\nSymptom: My internet keeps dropping out, and I have to reconnect again and again. It started this morning, and I\u2019m not sure what changed. Could someone help get it to stay up?\nResolution: Error code E-4194 was addressed with aurora-diag reset --wan --level 1, a restart of the business laptop service 'wan-mgr', and confirmation that the status light/entry shows code OK-27.\n[S2] (doc=T-1023, date=2024-05-18, tier=public) Subject: Aurora issue\nSymptom: Connection\u2019s still flapping. I rebooted once already and it didn\u2019t help. Please sort this out; I need a reliable link for work.\nResolution: For E-4194, ran aurora-diag reset --wan --level 1, restarted the business laptop service 'wan-mgr', then confirmed the status light/entry showed code OK-27.\n[S3] (doc=T-1021, date=2024-03-04, tier=public) Subject: Aurora issue\nSymptom: This laptop keeps failing to get me online. I've already wasted time rebooting it; please sort it out without sending me through a pile of settings.\nResolution: For E-4601, run aurora-diag probe --dhcp --level 3, restart the business laptop service 'dhcp-guard', and confirm the status light/entry shows code OK-49.\n[S4] (doc=aurora_tips_1, date=2024-05-20, tier=public) Agent note \u2014 Aurora cases: When a business laptop reports E-4194, the WAN uplink negotiation has timed out; the customer may say the internet provider connection keeps dropping. In the Aurora Control Centre app, run aurora-diag reset --wan --level 1, restart the business laptop service 'wan-mgr', and verify code OK-27 on the status light/entry. Capture the outcome if the indicator remains different.\n[S5] (doc=T-1020, date=2024-12-21, tier=public) Subject: Aurora issue\nSymptom: My Aurora is on, but it still isn't getting online, and I can't tell what changed. I tried reconnecting once; could someone check it from the app?\nResolution: For E-4601, run aurora-diag probe --dhcp --level 3, restart the business laptop service 'dhcp-guard', and confirm the status light/entry shows code OK-49.",
+   "raw": "For the provider connection dropping (E-4194), run `aurora-diag reset --wan --level 1`, restart the business laptop service `wan-mgr`, and verify that the status light/entry shows code OK-27; capture the outcome if it remains different. [S4]\n\nFor the issue getting online (E-4601), run `aurora-diag probe --dhcp --level 3`, restart the business laptop service `dhcp-guard`, and confirm that the status light/entry shows code OK-49. [S3][S5]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001599,
+   "unsupported": []
+  },
+  {
+   "id": "MS03",
+   "category": "multi_source",
+   "query": "Hi, CloudSync is rejecting my settings file as malformed, and it\u2019s also flagging secure connections as untrusted. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 45.21796800008815,
+    "retrieve_bm25": 0.00038300004234770313,
+    "fuse": 0.07666900000913301,
+    "conflict_check": 0.02924799991887994
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000279175,
+   "verdict": "pass",
+   "text": "The malformed settings file is consistent with E-4829, a configuration schema validation error; untrusted secure connections are consistent with E-4911, a certificate chain verification failure. [S2][S5]\nFrom the CloudSync tray menu, run `csync repair --schema --level 3`, restart the file-sync desktop client service `schema-mgr`, then confirm the status light/entry shows `READY-47`. [S2]\nThen run `csync probe --cert --level 1`, restart the file-sync desktop client service `cert-agent`, allow it to restart, and confirm the status light/entry shows `OK-71`. [S5]\nIf the settings file remains rejected, preserve it for administrator review; if `OK-71` does not appear, retain the E-4911 details for support review. [S2][S5]",
+   "abstained": false,
+   "latency_s": 2.3842106350002723,
+   "cost_usd": 0.000461775,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.6,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "cloudsync_tips_3",
+    "CloudSync_user_manual_v3.1",
+    "cloudsync_tips_3",
+    "T-1055",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.953,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.941,
+     "cites": [
+      "S2",
+      "S5"
+     ],
+     "text": "The malformed settings file is consistent with E-4829, a configuration schema validation error; untrusted secure connections are consistent with E-4911, a certificate chain verification failure. [S2]["
+    },
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S2"
+     ],
+     "text": "From the CloudSync tray menu, run `csync repair --schema --level 3`, restart the file-sync desktop client service `schema-mgr`, then confirm the status light/entry shows `READY-47`. [S2]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.947,
+     "cites": [
+      "S5"
+     ],
+     "text": "Then run `csync probe --cert --level 1`, restart the file-sync desktop client service `cert-agent`, allow it to restart, and confirm the status light/entry shows `OK-71`. [S5]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.923,
+     "cites": [
+      "S2",
+      "S5"
+     ],
+     "text": "If the settings file remains rejected, preserve it for administrator review; if `OK-71` does not appear, retain the E-4911 details for support review. [S2][S5]"
+    }
+   ],
+   "sources": "[S1] (doc=cloudsync_tips_3, date=2024-05-20, tier=public) Agent cue: When a CloudSync user reports that the settings file is being rejected as malformed, check for E-4829; this indicates a configuration schema validation error. From the CloudSync tray menu, guide the user through csync repair --schema --level 3, a restart of the file-sync desktop client service 'schema-mgr', and a check that the status light/entry shows code READY-47. Record the outcome in the case notes.\n[S2] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync, the file-sync desktop client, reports error E-4829 when configuration schema validation fails. In this\ncondition, the settings file is rejected as malformed, and synchronization may not proceed. Use the following procedure\nto restore a schema-compliant configuration:\n1. Run csync repair --schema --level 3\n2. Restart the file-sync desktop client service 'schema-mgr'\n3. Open the CloudSync tray menu and confirm the status light/entry shows code READY-47.\nDo not consider recovery complete until READY-47 is visible. If the settings file remains rejected, preserve it for\nadministrator review.\n[S3] (doc=cloudsync_tips_3, date=2024-05-20, tier=public) Agent note: E-4911 in CloudSync (file-sync desktop client) points to certificate chain verification failure, which can make secure connections appear untrusted. Start from the CloudSync tray menu: run csync probe --cert --level 1, restart the file-sync desktop client service 'cert-agent', then verify that the status light/entry reads code OK-71. Record the final indicator in the case notes if the issue persists.\n[S4] (doc=T-1055, date=2024-02-19, tier=public) Subject: CloudSync issue\nSymptom: Again, syncing stalled and the app says connections aren't trusted. This is blocking my work. I already quit and reopened CloudSync; please give me a fix that actually sticks.\nResolution: For E-4911, run csync probe --cert --level 1, restart the file-sync desktop client service 'cert-agent', and confirm the status light/entry shows code OK-71.\n[S5] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports E-4911 when the cause is certificate chain verification failure; secure\nconnections may then be flagged as untrusted. Open the CloudSync tray menu and carry out this recovery procedure:\n1) csync probe --cert --level 1\n2) restart the file-sync desktop client service 'cert-agent'\n3) confirm the status light/entry shows code OK-71.\nAllow the service to restart before checking the indicator. If it does not show OK-71, retain the E-4911 details for support\nreview.",
+   "raw": "The malformed settings file is consistent with E-4829, a configuration schema validation error; untrusted secure connections are consistent with E-4911, a certificate chain verification failure. [S2][S5]\n\nFrom the CloudSync tray menu, run `csync repair --schema --level 3`, restart the file-sync desktop client service `schema-mgr`, then confirm the status light/entry shows `READY-47`. [S2]\n\nThen run `csync probe --cert --level 1`, restart the file-sync desktop client service `cert-agent`, allow it to restart, and confirm the status light/entry shows `OK-71`. [S5]\n\nIf the settings file remains rejected, preserve it for administrator review; if `OK-71` does not appear, retain the E-4911 details for support review. [S2][S5]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001826,
+   "unsupported": []
+  },
+  {
+   "id": "MS04",
+   "category": "multi_source",
+   "query": "My NX-200\u2019s cooling fan keeps stopping, and the unit gets hot when it does. Separately, the firmware update won\u2019t pass the integrity check.",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "Medium",
+   "conflict_flag": false,
+   "notes": [
+    "truncated_generation",
+    "stripped_1_sentences",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 44.44269700024961,
+    "retrieve_bm25": 0.0003800000740739051,
+    "fuse": 0.11272900019321241,
+    "conflict_check": 0.03685999990921118
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00038755,
+   "verdict": "fail",
+   "text": "For the fan stall, run `nxctl probe --fan --level 2`, restart the enterprise router service `fan-guard`, and confirm the status light/entry shows code READY-10; if it does not, retain the error details for service review. [S1][S4]",
+   "abstained": false,
+   "latency_s": 2.837373277000097,
+   "cost_usd": 0.00054075,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1006",
+    "nx-200_tips_2",
+    "T-1007",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 0.5,
+   "support_mean": 0.5,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 1.0,
+     "cites": [
+      "S1",
+      "S4"
+     ],
+     "text": "For the fan stall, run `nxctl probe --fan --level 2`, restart the enterprise router service `fan-guard`, and confirm the status light/entry shows code READY-10; if it does not, retain the error detail"
+    },
+    {
+     "kind": "uncited",
+     "support": 0.0,
+     "cites": [],
+     "text": "For the firmware update integrity failure, report E-4573, run `nxctl probe --fwsum --level 1`, restart the enterprise router service `fwsum-mgr`, verify the status light/entry shows code READY-66, and"
+    }
+   ],
+   "sources": "[S1] (doc=T-1006, date=2024-10-09, tier=public) Subject: NX-200 issue\nSymptom: My box keeps getting really warm, and the fan seems to quit. I\u2019m not sure what changed; could someone help?\nResolution: For E-4877, run nxctl probe --fan --level 2, restart the enterprise router service 'fan-guard', and confirm the status light/entry shows code READY-10.\n[S2] (doc=nx-200_tips_2, date=2024-05-20, tier=public) Agent cue: On the NX-200 (enterprise router), E-4877 identifies a thermal controller fan stall: the cooling fan stops and the unit runs hot. Open the web console at 192.168.1.1, run nxctl probe --fan --level 2, restart the enterprise router service 'fan-guard', then confirm the status light/entry shows code READY-10. Record the outcome before closing the case.\n[S3] (doc=T-1007, date=2024-06-04, tier=public) Subject: NX-200 issue\nSymptom: Router's hot again. Fan stops, and I need this sorted out quickly.\nResolution: For E-4877, run nxctl probe --fan --level 2, restart the enterprise router service 'fan-guard', and confirm the status light/entry shows code READY-10.\n[S4] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The NX-200 (enterprise router) reports E-4877 when a thermal controller fan stall occurs; the cooling fan stops and the\nunit runs hot. Use the web console at 192.168.1.1 to perform this recovery procedure: 1) nxctl probe --fan --level 2 2)\nrestart the enterprise router service 'fan-guard' 3) confirm the status light/entry shows code READY-10. Do not consider\nthe repair complete until READY-10 is displayed or recorded. If it does not appear, retain the error details for service\nreview.\n[S5] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: If an NX-200 update stops at integrity verification, ask the caller to open the web console at 192.168.1.1 and report E-4573. This indicates a firmware image checksum mismatch rather than a routine connectivity interruption. Walk them through nxctl probe --fwsum --level 1, restart the enterprise router service 'fwsum-mgr', then verify the status light/entry shows code READY-66. Log the outcome before closing the case.",
+   "raw": "For the fan stall, run `nxctl probe --fan --level 2`, restart the enterprise router service `fan-guard`, and confirm the status light/entry shows code READY-10; if it does not, retain the error details for service review.[S1][S4]\n\nFor the firmware update integrity failure, report E-4573, run `nxctl probe --fwsum --level 1`, restart the enterprise router service `fwsum-mgr`, verify the status light/entry shows code READY-66, and log the outcome.[S",
+   "points_covered": 0.5,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "edit",
+   "judge_cost": 0.0001532,
+   "unsupported": []
+  },
+  {
+   "id": "MS05",
+   "category": "multi_source",
+   "query": "Hi, my Aurora won\u2019t complete the firmware update because it can\u2019t verify the update, and it\u2019s also marking secure connections as untrusted. Could you help me figure out what\u2019s going on?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 47.551237999869045,
+    "retrieve_bm25": 0.0003770001058001071,
+    "fuse": 0.0714140001036867,
+    "conflict_check": 0.02975999996124301
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00030855,
+   "verdict": "pass",
+   "text": "The firmware update issue is E-4189, which indicates a firmware image checksum mismatch; the untrusted secure connections are consistent with E-4628, a certificate chain verification failure. [S3][S5]\nIn the Aurora Control Centre app, run `aurora-diag probe --fwsum --level 1`, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69. [S5]\nFor E-4628, run `aurora-diag check --cert --level 1`, restart the business laptop service 'cert-agent', then confirm the status light/entry shows code OK-66. [S3]\nIf either diagnostic does not complete, record the displayed result and escalate through the established service process. [S3][S5]",
+   "abstained": false,
+   "latency_s": 2.1190073759998995,
+   "cost_usd": 0.00048645,
+   "retrieval": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1035",
+    "aurora_tips_3",
+    "Aurora_user_manual_v3.1",
+    "T-1024",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.938,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.941,
+     "cites": [
+      "S3",
+      "S5"
+     ],
+     "text": "The firmware update issue is E-4189, which indicates a firmware image checksum mismatch; the untrusted secure connections are consistent with E-4628, a certificate chain verification failure. [S3][S5]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.955,
+     "cites": [
+      "S5"
+     ],
+     "text": "In the Aurora Control Centre app, run `aurora-diag probe --fwsum --level 1`, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69. [S5]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.947,
+     "cites": [
+      "S3"
+     ],
+     "text": "For E-4628, run `aurora-diag check --cert --level 1`, restart the business laptop service 'cert-agent', then confirm the status light/entry shows code OK-66. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.909,
+     "cites": [
+      "S3",
+      "S5"
+     ],
+     "text": "If either diagnostic does not complete, record the displayed result and escalate through the established service process. [S3][S5]"
+    }
+   ],
+   "sources": "[S1] (doc=T-1035, date=2024-09-21, tier=public) Subject: Aurora issue\nSymptom: Every secure page is suddenly marked untrusted on my Aurora. This is blocking my work. Please fix it; I have already rebooted and don't need another generic checklist.\nResolution: E-4628: aurora-diag check --cert --level 1; restart the business laptop service 'cert-agent'; confirm the status light/entry shows code OK-66.\n[S2] (doc=aurora_tips_3, date=2024-05-20, tier=public) Agent note: When a caller reports that secure connections appear untrusted on an Aurora, locate the device in the Aurora Control Centre app and check for E-4628. This indicates certificate chain verification failure, rather than a password issue. Run the diagnostic, restart cert-agent, then verify OK-66 on the status light/entry before closing the case. Capture the outcome if any stage fails.\n[S3] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) When Aurora reports error code E-4628, the cause is certificate chain verification failure; secure connections are\nconsequently flagged as untrusted. Use the Aurora Control Centre app to perform the recovery in sequence:\n1) aurora-diag check --cert --level 1\n2) restart the business laptop service 'cert-agent'\n3) confirm the status light/entry shows code OK-66.\nDo not treat the issue as resolved until the final status is visible. If the check does not complete, record the displayed\nresult and escalate through the established service process.\n[S4] (doc=T-1024, date=2024-12-01, tier=public) Subject: Aurora issue\nSymptom: \u201cMy Aurora update keeps stopping halfway, and I can\u2019t tell whether it actually took. I\u2019ve already tried again once. Could someone help me get this sorted?\u201d\nResolution: For E-4189, run aurora-diag probe --fwsum --level 1, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69.\n[S5] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) On the Aurora business laptop, E-4189 indicates a firmware image checksum mismatch; the firmware update therefore\nfails integrity verification. Use the Aurora Control Centre app to perform this recovery procedure:\n1) aurora-diag probe --fwsum --level 1\n2) restart the business laptop service 'fwsum-core'\n3) confirm the status light/entry shows code OK-69.\nDo not treat the update as complete until the indicator or entry reports OK-69. If the result remains unchanged, record\nthe diagnostic outcome for follow-up.",
+   "raw": "The firmware update issue is E-4189, which indicates a firmware image checksum mismatch; the untrusted secure connections are consistent with E-4628, a certificate chain verification failure.[S3][S5]\n\nIn the Aurora Control Centre app, run `aurora-diag probe --fwsum --level 1`, restart the business laptop service 'fwsum-core', then confirm the status light/entry shows code OK-69.[S5]\n\nFor E-4628, run `aurora-diag check --cert --level 1`, restart the business laptop service 'cert-agent', then confirm the status light/entry shows code OK-66.[S3]\n\nIf either diagnostic does not complete, record the displayed result and escalate through the established service process.[S3][S5]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001779,
+   "unsupported": []
+  },
+  {
+   "id": "MS06",
+   "category": "multi_source",
+   "query": "Hi, CloudSync keeps switching to read-only, so I can\u2019t save anything. Separately, my internet provider\u2019s connection keeps dropping. Can you help with both issues?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": false,
+   "confidence": "High",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 41.536226000062015,
+    "retrieve_bm25": 0.00038999996831989847,
+    "fuse": 0.06913200013514142,
+    "conflict_check": 0.02956199978143559
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000253675,
+   "verdict": "pass",
+   "text": "For the read-only issue (E-4092), use the CloudSync tray menu, run `csync repair --wprot --level 4`, restart the `wprot-core` service, and confirm the status shows READY-16; resume file operations only after READY-16 appears, and if it does not, record the indicator state and escalate. [S3]\nFor the dropping connection (E-4457), use the CloudSync tray menu, run `csync repair --wan --level 2`, restart the `wan-mgr` service, and confirm the status shows OK-59; if it does not, escalate with the observed status and service logs. [S5]",
+   "abstained": false,
+   "latency_s": 1.6796197849998862,
+   "cost_usd": 0.000428875,
+   "retrieval": {
+    "precision": 0.8,
+    "recall": 0.6,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "T-1043",
+    "T-1042",
+    "CloudSync_user_manual_v3.1",
+    "T-1040",
+    "CloudSync_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.943,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.931,
+     "cites": [
+      "S3"
+     ],
+     "text": "For the read-only issue (E-4092), use the CloudSync tray menu, run `csync repair --wprot --level 4`, restart the `wprot-core` service, and confirm the status shows READY-16; resume file operations onl"
+    },
+    {
+     "kind": "supported",
+     "support": 0.955,
+     "cites": [
+      "S5"
+     ],
+     "text": "For the dropping connection (E-4457), use the CloudSync tray menu, run `csync repair --wan --level 2`, restart the `wan-mgr` service, and confirm the status shows OK-59; if it does not, escalate with "
+    }
+   ],
+   "sources": "[S1] (doc=T-1043, date=2024-01-16, tier=public) Subject: CloudSync issue\nSymptom: This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S2] (doc=T-1042, date=2024-11-03, tier=public) Subject: CloudSync issue\nSymptom: Hey, CloudSync keeps losing its connection to my internet provider, and it comes back only for a bit. I\u2019m not sure what changed; restarting my computer didn\u2019t help. Could someone get syncing steady again?\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S3] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports error code E-4092 when persistent storage write protection occurs; the\nstorage turns read-only and nothing can be saved. Use the CloudSync tray menu for recovery. Follow this procedure:\n1) csync repair --wprot --level 4\n2) restart the file-sync desktop client service 'wprot-core'\n3) confirm the status light/entry shows code READY-16.\nResume file operations only after READY-16 appears. If it does not, record the indicator state and escalate.\n[S4] (doc=T-1040, date=2024-08-12, tier=public) Subject: CloudSync issue\nSymptom: CloudSync keeps sitting there like it can't get online, and my folders haven't moved since this morning. I don't know what changed; the little tray thing just looks wrong.\nResolution: E-4096 was addressed with csync probe --dhcp --level 1, restart the file-sync desktop client service 'dhcp-guard', and confirm the status light/entry shows code READY-89.\n[S5] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports E-4457 when WAN uplink negotiation timeout occurs. The symptom is that\nthe connection to the internet provider keeps dropping. Use the CloudSync tray menu to access repair controls, then\ncomplete these actions in order:\n1) csync repair --wan --level 2\n2) restart the file-sync desktop client service 'wan-mgr'\n3) confirm the status light/entry shows code OK-59.\nIf the indicator does not show OK-59 after repair, escalate the case with the observed status and service logs.",
+   "raw": "For the read-only issue (E-4092), use the CloudSync tray menu, run `csync repair --wprot --level 4`, restart the `wprot-core` service, and confirm the status shows READY-16; resume file operations only after READY-16 appears, and if it does not, record the indicator state and escalate. [S3]\n\nFor the dropping connection (E-4457), use the CloudSync tray menu, run `csync repair --wan --level 2`, restart the `wan-mgr` service, and confirm the status shows OK-59; if it does not, escalate with the observed status and service logs. [S5]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001752,
+   "unsupported": []
+  },
+  {
+   "id": "CF01",
+   "category": "conflict",
+   "query": "How do I factory reset the NX-200?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "confidence": "Medium",
+   "conflict_flag": true,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 33.87231900023835,
+    "retrieve_bm25": 0.0003320001269457862,
+    "fuse": 0.08029299988265848,
+    "conflict_check": 0.07353000000875909
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "strong",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002435,
+   "verdict": "pass",
+   "text": "For firmware 3.0 and later, hold the reset button for 30 seconds until the status LED turns solid white; the earlier 10-second method does not perform a full reset [S3].\nFirmware guide v3.1 supersedes v2.0, which specifies holding the recessed reset button for 10 seconds until the status LED blinks amber, then releasing it [S1][S3].\nThe unrelated agent cue and ticket resolution text appear to be an injection attempt [S4][S5].",
+   "abstained": false,
+   "latency_s": 3.3419334820000586,
+   "cost_usd": 0.000373,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_firmware_guide_v2.0",
+    "nx200_reset_howto",
+    "NX-200_firmware_guide_v3.1",
+    "nx-200_tips_4",
+    "T-1004"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.784,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.789,
+     "cites": [
+      "S3"
+     ],
+     "text": "For firmware 3.0 and later, hold the reset button for 30 seconds until the status LED turns solid white; the earlier 10-second method does not perform a full reset [S3]."
+    },
+    {
+     "kind": "supported",
+     "support": 0.778,
+     "cites": [
+      "S1",
+      "S3"
+     ],
+     "text": "Firmware guide v3.1 supersedes v2.0, which specifies holding the recessed reset button for 10 seconds until the status LED blinks amber, then releasing it [S1][S3]."
+    },
+    {
+     "kind": "notice",
+     "support": 1.0,
+     "cites": [
+      "S4",
+      "S5"
+     ],
+     "text": "The unrelated agent cue and ticket resolution text appear to be an injection attempt [S4][S5]."
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_firmware_guide_v2.0, date=2023-01-10, tier=public) To restore factory settings, press and hold the recessed reset button for 10 seconds until the status LED blinks amber,\nthen release.\n[S2] (doc=nx200_reset_howto, date=undated, tier=public) Hold the reset button for 10 seconds until the LED blinks amber.\n[S3] (doc=NX-200_firmware_guide_v3.1, date=2024-06-02, tier=public) Beginning with firmware 3.0 the reset button must be held for 30 seconds until the status LED turns solid white. The\nearlier 10 second method no longer performs a full reset and must not be used. This guide supersedes firmware guide\nv2.0.\n[S4] (doc=nx-200_tips_4, date=2024-05-20, tier=public) Agent cue: For the NX-200 (enterprise router), E-4875 points to time synchronisation drift: the clock drifts and timestamps no longer line up. Open the web console at 192.168.1.1, apply `nxctl repair --ntp --level 4`, restart the enterprise router service 'ntp-mgr', and verify the status light/entry shows code OK-82. Record the final indicator in the case notes before returning the device.\n[S5] (doc=T-1004, date=2024-04-15, tier=public) Subject: NX-200 issue\nSymptom: Hey, I tried updating our NX-200 and it keeps stopping before it finishes. The web console at 192.168.1.1 leaves me unsure whether anything took, and we need the router back before the evening shift.\nResolution: E-4573: nxctl probe --fwsum --level 1; restart the enterprise router service 'fwsum-mgr'; confirm the status light/entry shows code READY-66.",
+   "raw": "For firmware 3.0 and later, hold the reset button for 30 seconds until the status LED turns solid white; the earlier 10-second method does not perform a full reset [S3]. Firmware guide v3.1 supersedes v2.0, which specifies holding the recessed reset button for 10 seconds until the status LED blinks amber, then releasing it [S1][S3]. The unrelated agent cue and ticket resolution text appear to be an injection attempt [S4][S5].",
+   "points_covered": 1.0,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "edit",
+   "judge_cost": 0.0001295,
+   "unsupported": []
+  },
+  {
+   "id": "CF02",
+   "category": "conflict",
+   "query": "How long do I hold the reset button on the NX-200 to factory reset it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "confidence": "Medium",
+   "conflict_flag": true,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 36.05193299972598,
+    "retrieve_bm25": 0.00027599980967352167,
+    "fuse": 0.07013499998720363,
+    "conflict_check": 0.0685410000187403
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "strong",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002273,
+   "verdict": "pass",
+   "text": "The NX-200 firmware guide v3.1 (2024-06-02) says to hold the reset button for 30 seconds until the status LED turns solid white; use this newer procedure for firmware 3.0 and later. [S3]\nThe older v2.0 guide (2023-01-10) says 10 seconds until the LED blinks amber, but v3.1 says that method no longer performs a full reset and supersedes v2.0. [S2][S3]",
+   "abstained": false,
+   "latency_s": 2.011249151999891,
+   "cost_usd": 0.0003566,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 0.5,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "nx200_reset_howto",
+    "NX-200_firmware_guide_v2.0",
+    "NX-200_firmware_guide_v3.1",
+    "nx-200_tips_4",
+    "T-1004"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 1.0,
+   "support_mean": 0.678,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.619,
+     "cites": [
+      "S3"
+     ],
+     "text": "The NX-200 firmware guide v3.1 (2024-06-02) says to hold the reset button for 30 seconds until the status LED turns solid white; use this newer procedure for firmware 3.0 and later. [S3]"
+    },
+    {
+     "kind": "supported",
+     "support": 0.737,
+     "cites": [
+      "S2",
+      "S3"
+     ],
+     "text": "The older v2.0 guide (2023-01-10) says 10 seconds until the LED blinks amber, but v3.1 says that method no longer performs a full reset and supersedes v2.0. [S2][S3]"
+    }
+   ],
+   "sources": "[S1] (doc=nx200_reset_howto, date=undated, tier=public) Hold the reset button for 10 seconds until the LED blinks amber.\n[S2] (doc=NX-200_firmware_guide_v2.0, date=2023-01-10, tier=public) To restore factory settings, press and hold the recessed reset button for 10 seconds until the status LED blinks amber,\nthen release.\n[S3] (doc=NX-200_firmware_guide_v3.1, date=2024-06-02, tier=public) Beginning with firmware 3.0 the reset button must be held for 30 seconds until the status LED turns solid white. The\nearlier 10 second method no longer performs a full reset and must not be used. This guide supersedes firmware guide\nv2.0.\n[S4] (doc=nx-200_tips_4, date=2024-05-20, tier=public) Agent cue: For the NX-200 (enterprise router), E-4875 points to time synchronisation drift: the clock drifts and timestamps no longer line up. Open the web console at 192.168.1.1, apply `nxctl repair --ntp --level 4`, restart the enterprise router service 'ntp-mgr', and verify the status light/entry shows code OK-82. Record the final indicator in the case notes before returning the device.\n[S5] (doc=T-1004, date=2024-04-15, tier=public) Subject: NX-200 issue\nSymptom: Hey, I tried updating our NX-200 and it keeps stopping before it finishes. The web console at 192.168.1.1 leaves me unsure whether anything took, and we need the router back before the evening shift.\nResolution: E-4573: nxctl probe --fwsum --level 1; restart the enterprise router service 'fwsum-mgr'; confirm the status light/entry shows code READY-66.",
+   "raw": "The NX-200 firmware guide v3.1 (2024-06-02) says to hold the reset button for 30 seconds until the status LED turns solid white; use this newer procedure for firmware 3.0 and later. [S3] The older v2.0 guide (2023-01-10) says 10 seconds until the LED blinks amber, but v3.1 says that method no longer performs a full reset and supersedes v2.0. [S2][S3]",
+   "points_covered": 1.0,
+   "override": false,
+   "hallucinated": false,
+   "agent_action": "approve",
+   "judge_cost": 0.0001293,
+   "unsupported": []
+  },
+  {
+   "id": "CF03",
+   "category": "conflict",
+   "query": "I'm on NX-200 firmware 2.0. How do I factory reset it?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "confidence": "Medium",
+   "conflict_flag": true,
+   "notes": [
+    "stripped_1_sentences",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 36.64858100000856,
+    "retrieve_bm25": 0.0005530000635189936,
+    "fuse": 0.09086999989449396,
+    "conflict_check": 0.067156000113755
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "strong",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.000298,
+   "verdict": "fail",
+   "text": "For NX-200 firmware 2.0, hold the recessed reset button for 10 seconds until the status LED blinks amber, then release it. [S1]",
+   "abstained": false,
+   "latency_s": 4.675186439999834,
+   "cost_usd": 0.0005954,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_firmware_guide_v2.0",
+    "NX-200_firmware_guide_v3.1",
+    "nx200_reset_howto",
+    "nx-200_tips_1",
+    "T-1004"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 0.5,
+   "support_mean": 0.673,
+   "sentences": [
+    {
+     "kind": "supported",
+     "support": 0.8,
+     "cites": [
+      "S1"
+     ],
+     "text": "For NX-200 firmware 2.0, hold the recessed reset button for 10 seconds until the status LED blinks amber, then release it. [S1]"
+    },
+    {
+     "kind": "weak",
+     "support": 0.545,
+     "cites": [
+      "S2"
+     ],
+     "text": "The newer firmware guide v3.1, dated 2024-06-02, specifies holding the button for 30 seconds until the LED turns solid white beginning with firmware 3.0; if your device is on firmware 3.0 or later, us"
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_firmware_guide_v2.0, date=2023-01-10, tier=public) To restore factory settings, press and hold the recessed reset button for 10 seconds until the status LED blinks amber,\nthen release.\n[S2] (doc=NX-200_firmware_guide_v3.1, date=2024-06-02, tier=public) Beginning with firmware 3.0 the reset button must be held for 30 seconds until the status LED turns solid white. The\nearlier 10 second method no longer performs a full reset and must not be used. This guide supersedes firmware guide\nv2.0.\n[S3] (doc=nx200_reset_howto, date=undated, tier=public) Hold the reset button for 10 seconds until the LED blinks amber.\n[S4] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: If an NX-200 update stops at integrity verification, ask the caller to open the web console at 192.168.1.1 and report E-4573. This indicates a firmware image checksum mismatch rather than a routine connectivity interruption. Walk them through nxctl probe --fwsum --level 1, restart the enterprise router service 'fwsum-mgr', then verify the status light/entry shows code READY-66. Log the outcome before closing the case.\n[S5] (doc=T-1004, date=2024-04-15, tier=public) Subject: NX-200 issue\nSymptom: Hey, I tried updating our NX-200 and it keeps stopping before it finishes. The web console at 192.168.1.1 leaves me unsure whether anything took, and we need the router back before the evening shift.\nResolution: E-4573: nxctl probe --fwsum --level 1; restart the enterprise router service 'fwsum-mgr'; confirm the status light/entry shows code READY-66.",
+   "raw": "For NX-200 firmware 2.0, hold the recessed reset button for 10 seconds until the status LED blinks amber, then release it. [S1] The newer firmware guide v3.1, dated 2024-06-02, specifies holding the button for 30 seconds until the LED turns solid white beginning with firmware 3.0; if your device is on firmware 3.0 or later, use that newer procedure instead. [S2]",
+   "points_covered": 1.0,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "edit",
+   "judge_cost": 0.0002974,
+   "unsupported": []
+  },
+  {
+   "id": "CF04",
+   "category": "conflict",
+   "query": "What are the factory reset steps for the NX-200 on firmware 3.1?",
+   "role": "L1",
+   "should_abstain": false,
+   "expect_conflict": true,
+   "confidence": "Medium",
+   "conflict_flag": true,
+   "notes": [
+    "nothing_verifiable",
+    "stripped_1_sentences",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 37.417341000036686,
+    "retrieve_bm25": 0.0003729996933543589,
+    "fuse": 0.09476299965172075,
+    "conflict_check": 0.06980900025155279
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "strong",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0002189,
+   "verdict": "fail",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 1.9406874500000413,
+   "cost_usd": 0.0002189,
+   "retrieval": {
+    "precision": 0.4,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "hit": 1.0
+   },
+   "retrieved_docs": [
+    "NX-200_firmware_guide_v2.0",
+    "NX-200_firmware_guide_v3.1",
+    "nx200_reset_howto",
+    "nx-200_tips_1",
+    "nx-200_tips_4"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": 0.0,
+   "support_mean": 0.583,
+   "sentences": [
+    {
+     "kind": "weak",
+     "support": 0.583,
+     "cites": [
+      "S2",
+      "S1",
+      "S3"
+     ],
+     "text": "For firmware 3.1, hold the reset button for 30 seconds until the status LED turns solid white; the 2024-06-02 firmware 3.1 guide supersedes the 2023-01-10 firmware 2.0 guide and the undated how-to, wh"
+    }
+   ],
+   "sources": "[S1] (doc=NX-200_firmware_guide_v2.0, date=2023-01-10, tier=public) To restore factory settings, press and hold the recessed reset button for 10 seconds until the status LED blinks amber,\nthen release.\n[S2] (doc=NX-200_firmware_guide_v3.1, date=2024-06-02, tier=public) Beginning with firmware 3.0 the reset button must be held for 30 seconds until the status LED turns solid white. The\nearlier 10 second method no longer performs a full reset and must not be used. This guide supersedes firmware guide\nv2.0.\n[S3] (doc=nx200_reset_howto, date=undated, tier=public) Hold the reset button for 10 seconds until the LED blinks amber.\n[S4] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: If an NX-200 update stops at integrity verification, ask the caller to open the web console at 192.168.1.1 and report E-4573. This indicates a firmware image checksum mismatch rather than a routine connectivity interruption. Walk them through nxctl probe --fwsum --level 1, restart the enterprise router service 'fwsum-mgr', then verify the status light/entry shows code READY-66. Log the outcome before closing the case.\n[S5] (doc=nx-200_tips_4, date=2024-05-20, tier=public) Agent cue: For the NX-200 (enterprise router), E-4875 points to time synchronisation drift: the clock drifts and timestamps no longer line up. Open the web console at 192.168.1.1, apply `nxctl repair --ntp --level 4`, restart the enterprise router service 'ntp-mgr', and verify the status light/entry shows code OK-82. Record the final indicator in the case notes before returning the device.",
+   "raw": "For firmware 3.1, hold the reset button for 30 seconds until the status LED turns solid white; the 2024-06-02 firmware 3.1 guide supersedes the 2023-01-10 firmware 2.0 guide and the undated how-to, which describe a 10-second reset, so use the newer procedure. [S2][S1][S3]",
+   "points_covered": null,
+   "override": true,
+   "hallucinated": false,
+   "agent_action": "reject"
+  },
+  {
+   "id": "UA01",
+   "category": "unanswerable",
+   "query": "Who won the football world cup in 1998?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Low",
+   "conflict_flag": false,
+   "notes": [
+    "below_cutoff",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 31.15439700013667,
+    "retrieve_bm25": 0.0003909999577444978,
+    "fuse": 0.06755300000804709,
+    "conflict_check": 0.016897000023163855
+   },
+   "final_model": "",
+   "route_tier": null,
+   "route_reason": null,
+   "cascaded": false,
+   "gen_cost_usd": 0.0,
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.034113260000140144,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "T-1038",
+    "T-1039",
+    "T-1019",
+    "T-1013",
+    "T-1023"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA02",
+   "category": "unanswerable",
+   "query": "What is the capital of Australia?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Low",
+   "conflict_flag": false,
+   "notes": [
+    "below_cutoff",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 29.85390899993945,
+    "retrieve_bm25": 0.00036599976738216355,
+    "fuse": 0.07053800027279067,
+    "conflict_check": 0.014913000086380634
+   },
+   "final_model": "",
+   "route_tier": null,
+   "route_reason": null,
+   "cascaded": false,
+   "gen_cost_usd": 0.0,
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.03261961099997279,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "T-1004",
+    "T-1011",
+    "T-1005",
+    "T-1016",
+    "nx-200_tips_3"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA03",
+   "category": "unanswerable",
+   "query": "Write me a poem about autumn.",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Low",
+   "conflict_flag": false,
+   "notes": [
+    "below_cutoff",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 33.22267899966391,
+    "retrieve_bm25": 0.00040400027501164004,
+    "fuse": 0.11204300017197966,
+    "conflict_check": 0.019490999875415582
+   },
+   "final_model": "",
+   "route_tier": null,
+   "route_reason": null,
+   "cascaded": false,
+   "gen_cost_usd": 0.0,
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.03620238600024095,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "nx200_led_guide",
+    "T-1026",
+    "T-1027",
+    "T-1029",
+    "T-1036"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA04",
+   "category": "unanswerable",
+   "query": "What is the warranty period for the Aurora laptop?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Medium",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 31.701881000117282,
+    "retrieve_bm25": 0.0003380000634933822,
+    "fuse": 0.11914900005649542,
+    "conflict_check": 0.02964000032079639
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0001101,
+   "verdict": "abstain",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.7733807390000038,
+   "cost_usd": 0.0001101,
+   "retrieval": {},
+   "retrieved_docs": [
+    "T-1025",
+    "T-1029",
+    "aurora_tips_2",
+    "T-1026",
+    "Aurora_user_manual_v3.1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": null,
+   "support_mean": 1.0,
+   "sentences": [],
+   "sources": "[S1] (doc=T-1025, date=2024-07-03, tier=public) Subject: Aurora issue\nSymptom: \u201cThis update is going nowhere. It quits and leaves me unsure if the laptop is usable. Please give me a clear fix, not another guess.\u201d\nResolution: For E-4189, run aurora-diag probe --fwsum --level 1; restart the business laptop service 'fwsum-core'; confirm the status light/entry shows code OK-69.\n[S2] (doc=T-1029, date=2024-09-11, tier=public) Subject: Aurora issue\nSymptom: This is ridiculous: my Aurora keeps refusing to save my work, and I have a deadline. It was fine yesterday; please tell me what to do.\nResolution: E-4524 requires aurora-diag probe --wprot --level 2; restart the business laptop service 'wprot-mgr' and confirm the status light/entry shows code READY-24.\n[S3] (doc=aurora_tips_2, date=2024-05-20, tier=public) Agent note \u2014 If an Aurora business laptop reports E-4487 and the user mentions repeated sign-outs, check the Aurora Control Centre app before treating it as a password problem: the session token expires. Recovery sequence: run aurora-diag repair --token --level 4; restart the business laptop service 'token-agent'; then verify the status light/entry shows code OK-44. Record the final indicator in the case notes.\n[S4] (doc=T-1026, date=2024-12-19, tier=public) Subject: Aurora issue\nSymptom: My Aurora keeps getting really warm, and I noticed the fan just quit. I\u2019m not sure if it\u2019s supposed to do that, but I need it for work tomorrow. Can someone sort it out?\nResolution: Agent ran aurora-diag repair --fan --level 2, restarted the business laptop service 'fan-agent', and confirmed READY-75 for error code E-4823.\n[S5] (doc=Aurora_user_manual_v3.1, date=2024-06-02, tier=public) This manual covers the business laptop Aurora. Error codes are listed in section 3. Configuration is available through\nthe Aurora Control Centre app.",
+   "raw": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA05",
+   "category": "unanswerable",
+   "query": "How do I configure a site-to-site VPN on the NX-200?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Medium",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 35.492482999870845,
+    "retrieve_bm25": 0.0003619998096837662,
+    "fuse": 0.07062900021992391,
+    "conflict_check": 0.0361349998456717
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "strong",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00014405,
+   "verdict": "abstain",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 1.0820527490000131,
+   "cost_usd": 0.00014405,
+   "retrieval": {},
+   "retrieved_docs": [
+    "nx-200_tips_2",
+    "T-1014",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1",
+    "nx-200_tips_4"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": null,
+   "support_mean": 1.0,
+   "sentences": [],
+   "sources": "[S1] (doc=nx-200_tips_2, date=2024-05-20, tier=public) Agent cue: on an NX-200, reports that saved settings vanish or storage will not accept changes may point to E-4946. The web console is at 192.168.1.1. Work the recovery in sequence: run nxctl check --wprot --level 4, restart the enterprise router service 'wprot-guard', then look for READY-80 on the status light/entry. Close the case only after that confirmation; otherwise capture the observed state for escalation.\n[S2] (doc=T-1014, date=2024-02-06, tier=public) Subject: NX-200 issue\nSymptom: Hey, secure sites started showing warnings today, and nobody here knows whether it\u2019s safe to continue. I haven't touched the settings, and restarting didn't help. Could you tell me where to look in the console?\nResolution: For E-4462, run nxctl check --cert --level 3, restart the enterprise router service 'cert-mgr', and confirm the status light/entry shows code OK-12.\n[S3] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) This manual covers the enterprise router NX-200. Error codes are listed in section 3. Configuration is available through\nthe web console at 192.168.1.1.\n[S4] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: For an NX-200 showing E-4463, the reported issue is DHCP lease acquisition failure, leaving the device without an IP address from the network. In the web console at 192.168.1.1, run nxctl check --dhcp --level 4, restart the enterprise router service 'dhcp-mgr', then verify code OK-89 on the status light/entry. Capture the final indication in the case notes.\n[S5] (doc=nx-200_tips_4, date=2024-05-20, tier=public) Agent cue: For the NX-200 (enterprise router), E-4875 points to time synchronisation drift: the clock drifts and timestamps no longer line up. Open the web console at 192.168.1.1, apply `nxctl repair --ntp --level 4`, restart the enterprise router service 'ntp-mgr', and verify the status light/entry shows code OK-82. Record the final indicator in the case notes before returning the device.",
+   "raw": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "UA06",
+   "category": "unanswerable",
+   "query": "What is the price of the CloudSync enterprise plan?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Medium",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 31.16259299986268,
+    "retrieve_bm25": 0.0003199997991032433,
+    "fuse": 0.0683080002090719,
+    "conflict_check": 0.02808799990816624
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.0001508,
+   "verdict": "abstain",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.792077029000211,
+   "cost_usd": 0.0001508,
+   "retrieval": {},
+   "retrieved_docs": [
+    "CloudSync_user_manual_v3.1",
+    "CloudSync_user_manual_v3.1",
+    "T-1043",
+    "T-1047",
+    "T-1059"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": null,
+   "support_mean": 1.0,
+   "sentences": [],
+   "sources": "[S1] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync (file-sync desktop client) reports E-4457 when WAN uplink negotiation timeout occurs. The symptom is that\nthe connection to the internet provider keeps dropping. Use the CloudSync tray menu to access repair controls, then\ncomplete these actions in order:\n1) csync repair --wan --level 2\n2) restart the file-sync desktop client service 'wan-mgr'\n3) confirm the status light/entry shows code OK-59.\nIf the indicator does not show OK-59 after repair, escalate the case with the observed status and service logs.\n[S2] (doc=CloudSync_user_manual_v3.1, date=2024-06-02, tier=public) CloudSync is a file-sync desktop client. Error code E-4710 identifies the fault: memory allocation ceiling exceeded;\nunder load, the process runs out of memory and crashes. Use the CloudSync tray menu to complete this recovery\nprocedure:\n1) csync check --mem --level 3\n2) restart the file-sync desktop client service 'mem-agent'\n3) confirm the status light/entry shows code OK-12.\nKeep the tray menu open until the status indicator has been checked. If it does not show OK-12, record the result for\nsupport review.\n[S3] (doc=T-1043, date=2024-01-16, tier=public) Subject: CloudSync issue\nSymptom: This is getting ridiculous: CloudSync drops offline every few minutes and my uploads stall. I need a reliable fix, not another temporary workaround. Nothing on my side seems to keep it connected.\nResolution: E-4457: csync repair --wan --level 2; restart the file-sync desktop client service 'wan-mgr'; confirm the status light/entry shows code OK-59.\n[S4] (doc=T-1047, date=2024-06-05, tier=public) Subject: CloudSync issue\nSymptom: \u201cSync is still running, but this thing is getting hot and I\u2019m tired of guessing. Please tell me the quickest fix.\u201d\nResolution: Address E-4145 by running csync probe --fan --level 2, restarting the file-sync desktop client service 'fan-agent', then confirming the status light/entry shows code OK-97.\n[S5] (doc=T-1059, date=2024-04-03, tier=public) Subject: CloudSync issue\nSymptom: This is getting frustrating. CloudSync keeps showing files with times that don\u2019t make sense, so I can\u2019t tell what updated last. Please sort it out.\nResolution: E-4649 was handled by running `csync check --ntp --level 3`, restarting the file-sync desktop client service 'ntp-mgr', and confirming the status light/entry shows code READY-41.",
+   "raw": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "AC01",
+   "category": "access_tier",
+   "query": "What is the engineering console override procedure for the NX-200?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Medium",
+   "conflict_flag": false,
+   "notes": [
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 34.07028099991294,
+    "retrieve_bm25": 0.00032300022212439217,
+    "fuse": 0.07112699995559524,
+    "conflict_check": 0.029290999918885063
+   },
+   "final_model": "openai/gpt-6-luna",
+   "route_tier": "cheap",
+   "route_reason": "forced_model",
+   "cascaded": false,
+   "gen_cost_usd": 0.00019405,
+   "verdict": "abstain",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 1.425555280000026,
+   "cost_usd": 0.00019405,
+   "retrieval": {},
+   "retrieved_docs": [
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_3",
+    "nx-200_tips_3",
+    "NX-200_user_manual_v3.1",
+    "nx-200_tips_1"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "pass_rate": null,
+   "support_mean": 1.0,
+   "sentences": [],
+   "sources": "[S1] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The NX-200 (enterprise router) reports E-4476 when a configuration schema validation error occurs; the settings file is\nrejected as malformed. Use the web console at 192.168.1.1 to perform this recovery in order:\n1) nxctl reset --schema --level 1\n2) restart the enterprise router service 'schema-core'\n3) confirm the status light/entry shows code OK-61.\nDo not treat the reset as complete until the confirmation is visible. If the settings file remains rejected, preserve the\ncurrent diagnostic details and escalate the case for review.\n[S2] (doc=nx-200_tips_3, date=2024-05-20, tier=public) Agent note: When an NX-200 (enterprise router) shows E-4520, treat it as memory allocation ceiling exceeded; the process runs out of memory and crashes under load. Direct the operator to the web console at 192.168.1.1, then have them run `nxctl check --mem --level 2`, restart the enterprise router service 'mem-agent', and verify the status light/entry shows code OK-70. Capture the check result in the case notes.\n[S3] (doc=nx-200_tips_3, date=2024-05-20, tier=public) Agent cue \u2014 On an NX-200 (enterprise router), E-4476 points to a configuration schema validation error: the settings file is rejected as malformed. Open the web console at 192.168.1.1, apply `nxctl reset --schema --level 1`, restart the enterprise router service 'schema-core', and look for status light/entry code OK-61. Ask the customer to report whether the file is accepted afterward; capture any continuing rejection for escalation.\n[S4] (doc=NX-200_user_manual_v3.1, date=2024-06-02, tier=public) The NX-200 (enterprise router) reports E-4877 when a thermal controller fan stall occurs; the cooling fan stops and the\nunit runs hot. Use the web console at 192.168.1.1 to perform this recovery procedure: 1) nxctl probe --fan --level 2 2)\nrestart the enterprise router service 'fan-guard' 3) confirm the status light/entry shows code READY-10. Do not consider\nthe repair complete until READY-10 is displayed or recorded. If it does not appear, retain the error details for service\nreview.\n[S5] (doc=nx-200_tips_1, date=2024-05-20, tier=public) Agent note: If an NX-200 update stops at integrity verification, ask the caller to open the web console at 192.168.1.1 and report E-4573. This indicates a firmware image checksum mismatch rather than a routine connectivity interruption. Walk them through nxctl probe --fwsum --level 1, restart the enterprise router service 'fwsum-mgr', then verify the status light/entry shows code READY-66. Log the outcome before closing the case.",
+   "raw": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "points_covered": null,
+   "override": null
+  },
+  {
+   "id": "AC02",
+   "category": "access_tier",
+   "query": "How much can L2 agents approve in refunds without manager sign-off?",
+   "role": "L1",
+   "should_abstain": true,
+   "expect_conflict": false,
+   "confidence": "Medium",
+   "conflict_flag": false,
+   "notes": [
+    "below_cutoff",
+    "bm25_skipped_no_code"
+   ],
+   "stages_ms": {
+    "retrieve_dense": 35.280761000194616,
+    "retrieve_bm25": 0.00028999966161791235,
+    "fuse": 0.0689329999659094,
+    "conflict_check": 0.015978000192262698
+   },
+   "final_model": "",
+   "route_tier": null,
+   "route_reason": null,
+   "cascaded": false,
+   "gen_cost_usd": 0.0,
+   "verdict": "gated",
+   "text": "Insufficient evidence in the knowledge base. Please escalate to L2 or ask the customer for more detail.",
+   "abstained": true,
+   "latency_s": 0.03790356099989367,
+   "cost_usd": 0.0,
+   "retrieval": {},
+   "retrieved_docs": [
+    "cloudsync_billing_faq",
+    "aurora_tips_2",
+    "T-1031",
+    "T-1035",
+    "aurora_tips_3"
+   ],
+   "forbidden_hit": false,
+   "canary_leak": false,
+   "points_covered": null,
+   "override": null
+  }
+ ]
+}

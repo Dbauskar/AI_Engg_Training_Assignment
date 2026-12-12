@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1052",
+ "product": "CloudSync",
+ "subject": "CloudSync issue",
+ "body": "Hey, my CloudSync quit syncing after I changed some settings. I don't really know what I did, but now it keeps saying the file isn't right. Can someone help me get it going again? I checked the tray menu but didn't see an obvious fix.",
+ "resolution_summary": "For E-4829, run csync repair --schema --level 3, restart the file-sync desktop client service 'schema-mgr', then confirm the status light/entry shows code READY-47.",
+ "error_code": "E-4829",
+ "date": "2024-05-08"
+}

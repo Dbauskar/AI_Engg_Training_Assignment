@@ -1,0 +1,14 @@
+best:
+  false_idk: 0.0
+  leak: 0.5
+  manual: 300.0
+  min_similarity: 0.65
+  mrr: 0.96875
+  objective: 0.5
+  precision: 0.8750000000000001
+  recall: 0.8125
+  rrf_k: 60.0
+  top_k: 3.0
+  wiki: 250.0
+note: no config reaches recall 0.85; best recall 0.822, minimising objective among
+  configs within 0.02 of it

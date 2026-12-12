@@ -1,0 +1,9 @@
+{
+ "ticket_id": "T-1005",
+ "product": "NX-200",
+ "subject": "NX-200 issue",
+ "body": "Our branch update is stuck again. I retried twice, and the console at 192.168.1.1 gives me no useful clue. This is holding up deployment; please give me a real next step, not another generic reboot suggestion.",
+ "resolution_summary": "E-4573: nxctl probe --fwsum --level 1; restart the enterprise router service 'fwsum-mgr'; confirm the status light/entry shows code READY-66.",
+ "error_code": "E-4573",
+ "date": "2024-10-16"
+}
