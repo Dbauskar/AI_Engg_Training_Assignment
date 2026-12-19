@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.key
+.pytest_cache/
+state/signoffs.jsonl
+traces/

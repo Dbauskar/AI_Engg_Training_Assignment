@@ -1,0 +1,152 @@
+{
+ "M001": {
+  "merchant_id": "M001",
+  "alerts_24h": 4,
+  "confirmed_fraud_7d": 0
+ },
+ "M002": {
+  "merchant_id": "M002",
+  "alerts_24h": 0,
+  "confirmed_fraud_7d": 0
+ },
+ "M003": {
+  "merchant_id": "M003",
+  "alerts_24h": 0,
+  "confirmed_fraud_7d": 0
+ },
+ "M004": {
+  "merchant_id": "M004",
+  "alerts_24h": 4,
+  "confirmed_fraud_7d": 0
+ },
+ "M005": {
+  "merchant_id": "M005",
+  "alerts_24h": 3,
+  "confirmed_fraud_7d": 0
+ },
+ "M006": {
+  "merchant_id": "M006",
+  "alerts_24h": 1,
+  "confirmed_fraud_7d": 0
+ },
+ "M007": {
+  "merchant_id": "M007",
+  "alerts_24h": 6,
+  "confirmed_fraud_7d": 0
+ },
+ "M008": {
+  "merchant_id": "M008",
+  "alerts_24h": 2,
+  "confirmed_fraud_7d": 0
+ },
+ "M009": {
+  "merchant_id": "M009",
+  "alerts_24h": 1,
+  "confirmed_fraud_7d": 0
+ },
+ "M010": {
+  "merchant_id": "M010",
+  "alerts_24h": 3,
+  "confirmed_fraud_7d": 0
+ },
+ "M011": {
+  "merchant_id": "M011",
+  "alerts_24h": 3,
+  "confirmed_fraud_7d": 0
+ },
+ "M012": {
+  "merchant_id": "M012",
+  "alerts_24h": 0,
+  "confirmed_fraud_7d": 0
+ },
+ "M013": {
+  "merchant_id": "M013",
+  "alerts_24h": 5,
+  "confirmed_fraud_7d": 0
+ },
+ "M014": {
+  "merchant_id": "M014",
+  "alerts_24h": 0,
+  "confirmed_fraud_7d": 0
+ },
+ "M015": {
+  "merchant_id": "M015",
+  "alerts_24h": 6,
+  "confirmed_fraud_7d": 0
+ },
+ "M016": {
+  "merchant_id": "M016",
+  "alerts_24h": 4,
+  "confirmed_fraud_7d": 0
+ },
+ "M017": {
+  "merchant_id": "M017",
+  "alerts_24h": 4,
+  "confirmed_fraud_7d": 0
+ },
+ "M018": {
+  "merchant_id": "M018",
+  "alerts_24h": 6,
+  "confirmed_fraud_7d": 0
+ },
+ "M019": {
+  "merchant_id": "M019",
+  "alerts_24h": 6,
+  "confirmed_fraud_7d": 0
+ },
+ "M020": {
+  "merchant_id": "M020",
+  "alerts_24h": 2,
+  "confirmed_fraud_7d": 0
+ },
+ "M021": {
+  "merchant_id": "M021",
+  "alerts_24h": 2,
+  "confirmed_fraud_7d": 0
+ },
+ "M022": {
+  "merchant_id": "M022",
+  "alerts_24h": 5,
+  "confirmed_fraud_7d": 0
+ },
+ "M023": {
+  "merchant_id": "M023",
+  "alerts_24h": 2,
+  "confirmed_fraud_7d": 0
+ },
+ "M024": {
+  "merchant_id": "M024",
+  "alerts_24h": 4,
+  "confirmed_fraud_7d": 0
+ },
+ "M025": {
+  "merchant_id": "M025",
+  "alerts_24h": 3,
+  "confirmed_fraud_7d": 0
+ },
+ "M026": {
+  "merchant_id": "M026",
+  "alerts_24h": 4,
+  "confirmed_fraud_7d": 0
+ },
+ "M027": {
+  "merchant_id": "M027",
+  "alerts_24h": 43,
+  "confirmed_fraud_7d": 0
+ },
+ "M028": {
+  "merchant_id": "M028",
+  "alerts_24h": 32,
+  "confirmed_fraud_7d": 0
+ },
+ "M029": {
+  "merchant_id": "M029",
+  "alerts_24h": 20,
+  "confirmed_fraud_7d": 0
+ },
+ "M030": {
+  "merchant_id": "M030",
+  "alerts_24h": 44,
+  "confirmed_fraud_7d": 0
+ }
+}

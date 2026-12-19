@@ -1,0 +1,7 @@
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"tool": "get_merchant_risk", "error": "get_merchant_risk: failed after retries"}, "t": 1797655773.049907}
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: failed after retries", "stage": "fallback_rules"}, "t": 1797655773.0519667}
+{"kind": "tool_failure", "alert_id": "A0111", "detail": {"error": "get_transaction_history: failed after retries", "stage": "fallback_rules"}, "t": 1797655773.0526524}
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797655773.0531476}
+{"kind": "tool_failure", "alert_id": "A0138", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797655773.0536675}
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797655773.0545146}
+{"kind": "review_cap", "alert_id": "A0048", "detail": {"history": [{"cycle": 1, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}, {"cycle": 2, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}, {"cycle": 3, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}]}, "t": 1797655773.118028}

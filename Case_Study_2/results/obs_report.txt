@@ -1,0 +1,13 @@
+=== OBSERVABILITY REPORT: trace_eval_test.jsonl (336 runs) ===
+decisions        {'approve': 146, 'decline': 129, 'escalate': 61}
+by version       {'v1': 84, 'v2': 84, 'v3': 84, 'v4': 84}
+routes           {'large': 318, 'small': 18}
+latency          p50 5.25s  p95 5.56s   (SLO < 60s)
+cost             $2.0556
+tool calls       {'get_transaction_history': 344, 'get_merchant_risk': 336, 'get_customer_profile': 338, 'get_device_fingerprint': 336, 'search_case_notes': 265, 'search_policy': 199, 'get_merchant_alert_stats': 3}
+tool error rate  0.0%
+fallbacks        {}  (rate 0.0%)
+guard blocks     0   injection flags 16   refine loops 24
+self-healing     {}   analyst review actions {}   cap reached 0
+context budget   avg 1359/3000 chars, dropped sections: 0
+SLO ALERTS       none (all SLOs met)

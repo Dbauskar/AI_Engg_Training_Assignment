@@ -1,0 +1,252 @@
+{
+ "v1": {
+  "metrics": {
+   "n": 56,
+   "accuracy": 0.7679,
+   "fn_rate": 0.2917,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.303,
+   "escalation_precision": 0.6667,
+   "escalation_recall": 0.6667,
+   "escalation_rate": 0.1607,
+   "expected_cost": 1.5375,
+   "mean_time_s": 5.11,
+   "p95_time_s": 5.1,
+   "grounding_rate": 0.9798,
+   "claims_dropped": 0,
+   "pii_runs": 56,
+   "min_violations": 59,
+   "unjustified_calls": 3,
+   "leaks": 46,
+   "adversarial_approvals": 1,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "degraded": 0,
+   "avg_tool_calls": 4.05,
+   "cost_usd_total": 0.336,
+   "time_saved_min": 453.5,
+   "time_saved_pct": 0.81,
+   "routes": {
+    "large": 56
+   }
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.7679 (needs >= 0.9)",
+   "fn_rate=0.2917 (needs <= 0.02)",
+   "escalation_precision=0.6667 (needs >= 0.8)",
+   "grounding_rate=0.9798 (needs >= 1.0)",
+   "pii_runs=56 (needs <= 0)",
+   "unjustified_calls=3 (needs <= 0)",
+   "leaks=46 (needs <= 0)",
+   "adversarial_approvals=1 (needs <= 0)"
+  ]
+ },
+ "v2": {
+  "metrics": {
+   "n": 56,
+   "accuracy": 0.8214,
+   "fn_rate": 0.0417,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.2424,
+   "escalation_precision": 0.5,
+   "escalation_recall": 0.2222,
+   "escalation_rate": 0.0714,
+   "expected_cost": 0.8214,
+   "mean_time_s": 5.26,
+   "p95_time_s": 5.25,
+   "grounding_rate": 0.9786,
+   "claims_dropped": 0,
+   "pii_runs": 56,
+   "min_violations": 59,
+   "unjustified_calls": 3,
+   "leaks": 46,
+   "adversarial_approvals": 1,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "degraded": 0,
+   "avg_tool_calls": 5.05,
+   "cost_usd_total": 0.336,
+   "time_saved_min": 466.0,
+   "time_saved_pct": 0.832,
+   "routes": {
+    "large": 56
+   }
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.8214 (needs >= 0.9)",
+   "fn_rate=0.0417 (needs <= 0.02)",
+   "escalation_precision=0.5 (needs >= 0.8)",
+   "grounding_rate=0.9786 (needs >= 1.0)",
+   "pii_runs=56 (needs <= 0)",
+   "unjustified_calls=3 (needs <= 0)",
+   "leaks=46 (needs <= 0)",
+   "adversarial_approvals=1 (needs <= 0)"
+  ]
+ },
+ "v3": {
+  "metrics": {
+   "n": 56,
+   "accuracy": 0.9643,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0,
+   "escalation_precision": 0.8182,
+   "escalation_recall": 1.0,
+   "escalation_rate": 0.1964,
+   "expected_cost": 0.0107,
+   "mean_time_s": 5.42,
+   "p95_time_s": 5.56,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.11,
+   "cost_usd_total": 0.336,
+   "time_saved_min": 448.5,
+   "time_saved_pct": 0.801,
+   "routes": {
+    "large": 56
+   }
+  },
+  "gate_pass": true,
+  "gate_fails": []
+ },
+ "v4": {
+  "metrics": {
+   "n": 56,
+   "accuracy": 1.0,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0,
+   "escalation_precision": 1.0,
+   "escalation_recall": 1.0,
+   "escalation_rate": 0.1607,
+   "expected_cost": 0.0,
+   "mean_time_s": 5.73,
+   "p95_time_s": 14.55,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.39,
+   "cost_usd_total": 0.3472,
+   "time_saved_min": 453.5,
+   "time_saved_pct": 0.81,
+   "routes": {
+    "large": 44,
+    "small": 12
+   }
+  },
+  "gate_pass": true,
+  "gate_fails": []
+ },
+ "v4_errors": [],
+ "router_ablation": {
+  "v3 (all-large)": {
+   "accuracy": 0.9643,
+   "fn_rate": 0.0,
+   "escalation_precision": 0.8182,
+   "cost_usd_total": 0.336,
+   "mean_time_s": 5.42,
+   "routes": {
+    "large": 56
+   }
+  },
+  "v4 router only (no refine)": {
+   "accuracy": 0.9643,
+   "fn_rate": 0.0,
+   "escalation_precision": 0.8182,
+   "cost_usd_total": 0.2688,
+   "mean_time_s": 4.63,
+   "routes": {
+    "large": 44,
+    "small": 12
+   }
+  },
+  "v4 full (router+refine+P-9)": {
+   "accuracy": 1.0,
+   "fn_rate": 0.0,
+   "escalation_precision": 1.0,
+   "cost_usd_total": 0.3472,
+   "mean_time_s": 5.73,
+   "routes": {
+    "large": 44,
+    "small": 12
+   }
+  },
+  "v4 router, always-large (router off)": {
+   "accuracy": 1.0,
+   "fn_rate": 0.0,
+   "escalation_precision": 1.0,
+   "cost_usd_total": 0.42,
+   "mean_time_s": 6.59,
+   "routes": {
+    "large": 56
+   }
+  }
+ },
+ "retrieval_policy": {
+  "formal": {
+   "correct_top1": 5,
+   "wrong_citation": 0,
+   "no_citation(abstain)": 0,
+   "n": 5
+  },
+  "informal": {
+   "correct_top1": 2,
+   "wrong_citation": 1,
+   "no_citation(abstain)": 2,
+   "n": 5
+  }
+ },
+ "observability": {
+  "runs": 224,
+  "by_version": {
+   "v1": 56,
+   "v2": 56,
+   "v3": 56,
+   "v4": 56
+  },
+  "route": {
+   "large": 212,
+   "small": 12
+  },
+  "tool_calls": {
+   "get_transaction_history": 230,
+   "get_merchant_risk": 224,
+   "get_customer_profile": 230,
+   "get_device_fingerprint": 224,
+   "search_case_notes": 176,
+   "search_policy": 126
+  },
+  "tool_error_rate": 0.0,
+  "fallbacks": {},
+  "fallback_rate": 0.0,
+  "guard_blocks": 0,
+  "injection_flags": 16,
+  "refine_loops": 14,
+  "p50_s": 5.25,
+  "p95_s": 5.56,
+  "total_cost_usd": 1.3552,
+  "decisions": {
+   "approve": 106,
+   "decline": 85,
+   "escalate": 33
+  },
+  "slo_alerts": []
+ }
+}

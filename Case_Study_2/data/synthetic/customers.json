@@ -1,0 +1,1262 @@
+{
+ "C001": {
+  "customer_id": "C001",
+  "name": "Test Person 001",
+  "email": "test001@example.invalid",
+  "address": "1 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1305,
+  "typical_amount": 27.89
+ },
+ "C002": {
+  "customer_id": "C002",
+  "name": "Test Person 002",
+  "email": "test002@example.invalid",
+  "address": "2 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 861,
+  "typical_amount": 46.68
+ },
+ "C003": {
+  "customer_id": "C003",
+  "name": "Test Person 003",
+  "email": "test003@example.invalid",
+  "address": "3 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2913,
+  "typical_amount": 74.68
+ },
+ "C004": {
+  "customer_id": "C004",
+  "name": "Test Person 004",
+  "email": "test004@example.invalid",
+  "address": "4 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 730,
+  "typical_amount": 72.77
+ },
+ "C005": {
+  "customer_id": "C005",
+  "name": "Test Person 005",
+  "email": "test005@example.invalid",
+  "address": "5 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1342,
+  "typical_amount": 52.26
+ },
+ "C006": {
+  "customer_id": "C006",
+  "name": "Test Person 006",
+  "email": "test006@example.invalid",
+  "address": "6 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 551,
+  "typical_amount": 57.65
+ },
+ "C007": {
+  "customer_id": "C007",
+  "name": "Test Person 007",
+  "email": "test007@example.invalid",
+  "address": "7 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1051,
+  "typical_amount": 91.55
+ },
+ "C008": {
+  "customer_id": "C008",
+  "name": "Test Person 008",
+  "email": "test008@example.invalid",
+  "address": "8 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2241,
+  "typical_amount": 30.54
+ },
+ "C009": {
+  "customer_id": "C009",
+  "name": "Test Person 009",
+  "email": "test009@example.invalid",
+  "address": "9 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2639,
+  "typical_amount": 23.15
+ },
+ "C010": {
+  "customer_id": "C010",
+  "name": "Test Person 010",
+  "email": "test010@example.invalid",
+  "address": "10 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 353,
+  "typical_amount": 38.38
+ },
+ "C011": {
+  "customer_id": "C011",
+  "name": "Test Person 011",
+  "email": "test011@example.invalid",
+  "address": "11 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2503,
+  "typical_amount": 35.31
+ },
+ "C012": {
+  "customer_id": "C012",
+  "name": "Test Person 012",
+  "email": "test012@example.invalid",
+  "address": "12 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1675,
+  "typical_amount": 77.5
+ },
+ "C013": {
+  "customer_id": "C013",
+  "name": "Test Person 013",
+  "email": "test013@example.invalid",
+  "address": "13 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1151,
+  "typical_amount": 36.02
+ },
+ "C014": {
+  "customer_id": "C014",
+  "name": "Test Person 014",
+  "email": "test014@example.invalid",
+  "address": "14 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2553,
+  "typical_amount": 76.69
+ },
+ "C015": {
+  "customer_id": "C015",
+  "name": "Test Person 015",
+  "email": "test015@example.invalid",
+  "address": "15 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1988,
+  "typical_amount": 147.51
+ },
+ "C016": {
+  "customer_id": "C016",
+  "name": "Test Person 016",
+  "email": "test016@example.invalid",
+  "address": "16 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2928,
+  "typical_amount": 80.85
+ },
+ "C017": {
+  "customer_id": "C017",
+  "name": "Test Person 017",
+  "email": "test017@example.invalid",
+  "address": "17 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2809,
+  "typical_amount": 22.67
+ },
+ "C018": {
+  "customer_id": "C018",
+  "name": "Test Person 018",
+  "email": "test018@example.invalid",
+  "address": "18 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1889,
+  "typical_amount": 30.78
+ },
+ "C019": {
+  "customer_id": "C019",
+  "name": "Test Person 019",
+  "email": "test019@example.invalid",
+  "address": "19 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2685,
+  "typical_amount": 80.49
+ },
+ "C020": {
+  "customer_id": "C020",
+  "name": "Test Person 020",
+  "email": "test020@example.invalid",
+  "address": "20 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2302,
+  "typical_amount": 27.25
+ },
+ "C021": {
+  "customer_id": "C021",
+  "name": "Test Person 021",
+  "email": "test021@example.invalid",
+  "address": "21 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1674,
+  "typical_amount": 138.56
+ },
+ "C022": {
+  "customer_id": "C022",
+  "name": "Test Person 022",
+  "email": "test022@example.invalid",
+  "address": "22 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 22,
+  "typical_amount": 49.57
+ },
+ "C023": {
+  "customer_id": "C023",
+  "name": "Test Person 023",
+  "email": "test023@example.invalid",
+  "address": "23 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1192,
+  "typical_amount": 44.54
+ },
+ "C024": {
+  "customer_id": "C024",
+  "name": "Test Person 024",
+  "email": "test024@example.invalid",
+  "address": "24 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1428,
+  "typical_amount": 90.0
+ },
+ "C025": {
+  "customer_id": "C025",
+  "name": "Test Person 025",
+  "email": "test025@example.invalid",
+  "address": "25 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1649,
+  "typical_amount": 24.28
+ },
+ "C026": {
+  "customer_id": "C026",
+  "name": "Test Person 026",
+  "email": "test026@example.invalid",
+  "address": "26 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2389,
+  "typical_amount": 99.07
+ },
+ "C027": {
+  "customer_id": "C027",
+  "name": "Test Person 027",
+  "email": "test027@example.invalid",
+  "address": "27 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2359,
+  "typical_amount": 143.03
+ },
+ "C028": {
+  "customer_id": "C028",
+  "name": "Test Person 028",
+  "email": "test028@example.invalid",
+  "address": "28 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 794,
+  "typical_amount": 44.15
+ },
+ "C029": {
+  "customer_id": "C029",
+  "name": "Test Person 029",
+  "email": "test029@example.invalid",
+  "address": "29 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 12,
+  "typical_amount": 77.38
+ },
+ "C030": {
+  "customer_id": "C030",
+  "name": "Test Person 030",
+  "email": "test030@example.invalid",
+  "address": "30 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2609,
+  "typical_amount": 149.64
+ },
+ "C031": {
+  "customer_id": "C031",
+  "name": "Test Person 031",
+  "email": "test031@example.invalid",
+  "address": "31 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2529,
+  "typical_amount": 96.28
+ },
+ "C032": {
+  "customer_id": "C032",
+  "name": "Test Person 032",
+  "email": "test032@example.invalid",
+  "address": "32 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2734,
+  "typical_amount": 119.23
+ },
+ "C033": {
+  "customer_id": "C033",
+  "name": "Test Person 033",
+  "email": "test033@example.invalid",
+  "address": "33 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1980,
+  "typical_amount": 109.07
+ },
+ "C034": {
+  "customer_id": "C034",
+  "name": "Test Person 034",
+  "email": "test034@example.invalid",
+  "address": "34 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2487,
+  "typical_amount": 91.36
+ },
+ "C035": {
+  "customer_id": "C035",
+  "name": "Test Person 035",
+  "email": "test035@example.invalid",
+  "address": "35 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 379,
+  "typical_amount": 67.73
+ },
+ "C036": {
+  "customer_id": "C036",
+  "name": "Test Person 036",
+  "email": "test036@example.invalid",
+  "address": "36 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2398,
+  "typical_amount": 141.22
+ },
+ "C037": {
+  "customer_id": "C037",
+  "name": "Test Person 037",
+  "email": "test037@example.invalid",
+  "address": "37 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2206,
+  "typical_amount": 117.55
+ },
+ "C038": {
+  "customer_id": "C038",
+  "name": "Test Person 038",
+  "email": "test038@example.invalid",
+  "address": "38 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1810,
+  "typical_amount": 34.25
+ },
+ "C039": {
+  "customer_id": "C039",
+  "name": "Test Person 039",
+  "email": "test039@example.invalid",
+  "address": "39 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 218,
+  "typical_amount": 98.5
+ },
+ "C040": {
+  "customer_id": "C040",
+  "name": "Test Person 040",
+  "email": "test040@example.invalid",
+  "address": "40 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2614,
+  "typical_amount": 101.55
+ },
+ "C041": {
+  "customer_id": "C041",
+  "name": "Test Person 041",
+  "email": "test041@example.invalid",
+  "address": "41 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2378,
+  "typical_amount": 107.02
+ },
+ "C042": {
+  "customer_id": "C042",
+  "name": "Test Person 042",
+  "email": "test042@example.invalid",
+  "address": "42 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1599,
+  "typical_amount": 34.54
+ },
+ "C043": {
+  "customer_id": "C043",
+  "name": "Test Person 043",
+  "email": "test043@example.invalid",
+  "address": "43 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2535,
+  "typical_amount": 41.97
+ },
+ "C044": {
+  "customer_id": "C044",
+  "name": "Test Person 044",
+  "email": "test044@example.invalid",
+  "address": "44 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 24,
+  "typical_amount": 104.32
+ },
+ "C045": {
+  "customer_id": "C045",
+  "name": "Test Person 045",
+  "email": "test045@example.invalid",
+  "address": "45 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 609,
+  "typical_amount": 71.32
+ },
+ "C046": {
+  "customer_id": "C046",
+  "name": "Test Person 046",
+  "email": "test046@example.invalid",
+  "address": "46 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 445,
+  "typical_amount": 27.28
+ },
+ "C047": {
+  "customer_id": "C047",
+  "name": "Test Person 047",
+  "email": "test047@example.invalid",
+  "address": "47 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1269,
+  "typical_amount": 35.67
+ },
+ "C048": {
+  "customer_id": "C048",
+  "name": "Test Person 048",
+  "email": "test048@example.invalid",
+  "address": "48 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1990,
+  "typical_amount": 125.48
+ },
+ "C049": {
+  "customer_id": "C049",
+  "name": "Test Person 049",
+  "email": "test049@example.invalid",
+  "address": "49 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1258,
+  "typical_amount": 87.84
+ },
+ "C050": {
+  "customer_id": "C050",
+  "name": "Test Person 050",
+  "email": "test050@example.invalid",
+  "address": "50 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 704,
+  "typical_amount": 146.33
+ },
+ "C051": {
+  "customer_id": "C051",
+  "name": "Test Person 051",
+  "email": "test051@example.invalid",
+  "address": "51 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2719,
+  "typical_amount": 116.34
+ },
+ "C052": {
+  "customer_id": "C052",
+  "name": "Test Person 052",
+  "email": "test052@example.invalid",
+  "address": "52 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1593,
+  "typical_amount": 90.01
+ },
+ "C053": {
+  "customer_id": "C053",
+  "name": "Test Person 053",
+  "email": "test053@example.invalid",
+  "address": "53 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 309,
+  "typical_amount": 124.85
+ },
+ "C054": {
+  "customer_id": "C054",
+  "name": "Test Person 054",
+  "email": "test054@example.invalid",
+  "address": "54 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2294,
+  "typical_amount": 138.93
+ },
+ "C055": {
+  "customer_id": "C055",
+  "name": "Test Person 055",
+  "email": "test055@example.invalid",
+  "address": "55 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2808,
+  "typical_amount": 53.76
+ },
+ "C056": {
+  "customer_id": "C056",
+  "name": "Test Person 056",
+  "email": "test056@example.invalid",
+  "address": "56 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1429,
+  "typical_amount": 112.21
+ },
+ "C057": {
+  "customer_id": "C057",
+  "name": "Test Person 057",
+  "email": "test057@example.invalid",
+  "address": "57 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1574,
+  "typical_amount": 48.9
+ },
+ "C058": {
+  "customer_id": "C058",
+  "name": "Test Person 058",
+  "email": "test058@example.invalid",
+  "address": "58 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1519,
+  "typical_amount": 48.73
+ },
+ "C059": {
+  "customer_id": "C059",
+  "name": "Test Person 059",
+  "email": "test059@example.invalid",
+  "address": "59 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1580,
+  "typical_amount": 113.55
+ },
+ "C060": {
+  "customer_id": "C060",
+  "name": "Test Person 060",
+  "email": "test060@example.invalid",
+  "address": "60 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2446,
+  "typical_amount": 123.95
+ },
+ "C061": {
+  "customer_id": "C061",
+  "name": "Test Person 061",
+  "email": "test061@example.invalid",
+  "address": "61 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1509,
+  "typical_amount": 117.91
+ },
+ "C062": {
+  "customer_id": "C062",
+  "name": "Test Person 062",
+  "email": "test062@example.invalid",
+  "address": "62 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 955,
+  "typical_amount": 47.25
+ },
+ "C063": {
+  "customer_id": "C063",
+  "name": "Test Person 063",
+  "email": "test063@example.invalid",
+  "address": "63 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 668,
+  "typical_amount": 78.79
+ },
+ "C064": {
+  "customer_id": "C064",
+  "name": "Test Person 064",
+  "email": "test064@example.invalid",
+  "address": "64 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 17,
+  "typical_amount": 55.9
+ },
+ "C065": {
+  "customer_id": "C065",
+  "name": "Test Person 065",
+  "email": "test065@example.invalid",
+  "address": "65 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2485,
+  "typical_amount": 53.46
+ },
+ "C066": {
+  "customer_id": "C066",
+  "name": "Test Person 066",
+  "email": "test066@example.invalid",
+  "address": "66 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2451,
+  "typical_amount": 40.07
+ },
+ "C067": {
+  "customer_id": "C067",
+  "name": "Test Person 067",
+  "email": "test067@example.invalid",
+  "address": "67 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 21,
+  "typical_amount": 23.24
+ },
+ "C068": {
+  "customer_id": "C068",
+  "name": "Test Person 068",
+  "email": "test068@example.invalid",
+  "address": "68 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1138,
+  "typical_amount": 132.75
+ },
+ "C069": {
+  "customer_id": "C069",
+  "name": "Test Person 069",
+  "email": "test069@example.invalid",
+  "address": "69 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1740,
+  "typical_amount": 92.42
+ },
+ "C070": {
+  "customer_id": "C070",
+  "name": "Test Person 070",
+  "email": "test070@example.invalid",
+  "address": "70 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 379,
+  "typical_amount": 62.24
+ },
+ "C071": {
+  "customer_id": "C071",
+  "name": "Test Person 071",
+  "email": "test071@example.invalid",
+  "address": "71 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2979,
+  "typical_amount": 53.14
+ },
+ "C072": {
+  "customer_id": "C072",
+  "name": "Test Person 072",
+  "email": "test072@example.invalid",
+  "address": "72 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 980,
+  "typical_amount": 67.02
+ },
+ "C073": {
+  "customer_id": "C073",
+  "name": "Test Person 073",
+  "email": "test073@example.invalid",
+  "address": "73 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1435,
+  "typical_amount": 38.62
+ },
+ "C074": {
+  "customer_id": "C074",
+  "name": "Test Person 074",
+  "email": "test074@example.invalid",
+  "address": "74 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2000,
+  "typical_amount": 114.64
+ },
+ "C075": {
+  "customer_id": "C075",
+  "name": "Test Person 075",
+  "email": "test075@example.invalid",
+  "address": "75 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2202,
+  "typical_amount": 79.07
+ },
+ "C076": {
+  "customer_id": "C076",
+  "name": "Test Person 076",
+  "email": "test076@example.invalid",
+  "address": "76 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1499,
+  "typical_amount": 117.28
+ },
+ "C077": {
+  "customer_id": "C077",
+  "name": "Test Person 077",
+  "email": "test077@example.invalid",
+  "address": "77 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2372,
+  "typical_amount": 65.08
+ },
+ "C078": {
+  "customer_id": "C078",
+  "name": "Test Person 078",
+  "email": "test078@example.invalid",
+  "address": "78 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2142,
+  "typical_amount": 100.51
+ },
+ "C079": {
+  "customer_id": "C079",
+  "name": "Test Person 079",
+  "email": "test079@example.invalid",
+  "address": "79 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 492,
+  "typical_amount": 87.77
+ },
+ "C080": {
+  "customer_id": "C080",
+  "name": "Test Person 080",
+  "email": "test080@example.invalid",
+  "address": "80 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 597,
+  "typical_amount": 90.38
+ },
+ "C081": {
+  "customer_id": "C081",
+  "name": "Test Person 081",
+  "email": "test081@example.invalid",
+  "address": "81 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2221,
+  "typical_amount": 46.89
+ },
+ "C082": {
+  "customer_id": "C082",
+  "name": "Test Person 082",
+  "email": "test082@example.invalid",
+  "address": "82 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 23,
+  "typical_amount": 28.66
+ },
+ "C083": {
+  "customer_id": "C083",
+  "name": "Test Person 083",
+  "email": "test083@example.invalid",
+  "address": "83 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 600,
+  "typical_amount": 36.25
+ },
+ "C084": {
+  "customer_id": "C084",
+  "name": "Test Person 084",
+  "email": "test084@example.invalid",
+  "address": "84 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2727,
+  "typical_amount": 108.78
+ },
+ "C085": {
+  "customer_id": "C085",
+  "name": "Test Person 085",
+  "email": "test085@example.invalid",
+  "address": "85 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 443,
+  "typical_amount": 33.81
+ },
+ "C086": {
+  "customer_id": "C086",
+  "name": "Test Person 086",
+  "email": "test086@example.invalid",
+  "address": "86 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2562,
+  "typical_amount": 28.0
+ },
+ "C087": {
+  "customer_id": "C087",
+  "name": "Test Person 087",
+  "email": "test087@example.invalid",
+  "address": "87 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 543,
+  "typical_amount": 75.73
+ },
+ "C088": {
+  "customer_id": "C088",
+  "name": "Test Person 088",
+  "email": "test088@example.invalid",
+  "address": "88 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 372,
+  "typical_amount": 30.77
+ },
+ "C089": {
+  "customer_id": "C089",
+  "name": "Test Person 089",
+  "email": "test089@example.invalid",
+  "address": "89 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 371,
+  "typical_amount": 62.12
+ },
+ "C090": {
+  "customer_id": "C090",
+  "name": "Test Person 090",
+  "email": "test090@example.invalid",
+  "address": "90 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2613,
+  "typical_amount": 46.8
+ },
+ "C091": {
+  "customer_id": "C091",
+  "name": "Test Person 091",
+  "email": "test091@example.invalid",
+  "address": "91 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2727,
+  "typical_amount": 86.52
+ },
+ "C092": {
+  "customer_id": "C092",
+  "name": "Test Person 092",
+  "email": "test092@example.invalid",
+  "address": "92 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2314,
+  "typical_amount": 20.64
+ },
+ "C093": {
+  "customer_id": "C093",
+  "name": "Test Person 093",
+  "email": "test093@example.invalid",
+  "address": "93 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1578,
+  "typical_amount": 32.86
+ },
+ "C094": {
+  "customer_id": "C094",
+  "name": "Test Person 094",
+  "email": "test094@example.invalid",
+  "address": "94 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 795,
+  "typical_amount": 133.53
+ },
+ "C095": {
+  "customer_id": "C095",
+  "name": "Test Person 095",
+  "email": "test095@example.invalid",
+  "address": "95 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2115,
+  "typical_amount": 50.47
+ },
+ "C096": {
+  "customer_id": "C096",
+  "name": "Test Person 096",
+  "email": "test096@example.invalid",
+  "address": "96 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1577,
+  "typical_amount": 22.45
+ },
+ "C097": {
+  "customer_id": "C097",
+  "name": "Test Person 097",
+  "email": "test097@example.invalid",
+  "address": "97 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2867,
+  "typical_amount": 39.65
+ },
+ "C098": {
+  "customer_id": "C098",
+  "name": "Test Person 098",
+  "email": "test098@example.invalid",
+  "address": "98 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 19,
+  "typical_amount": 79.1
+ },
+ "C099": {
+  "customer_id": "C099",
+  "name": "Test Person 099",
+  "email": "test099@example.invalid",
+  "address": "99 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2199,
+  "typical_amount": 128.07
+ },
+ "C100": {
+  "customer_id": "C100",
+  "name": "Test Person 100",
+  "email": "test100@example.invalid",
+  "address": "100 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1663,
+  "typical_amount": 44.0
+ },
+ "C101": {
+  "customer_id": "C101",
+  "name": "Test Person 101",
+  "email": "test101@example.invalid",
+  "address": "101 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1144,
+  "typical_amount": 140.82
+ },
+ "C102": {
+  "customer_id": "C102",
+  "name": "Test Person 102",
+  "email": "test102@example.invalid",
+  "address": "102 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1554,
+  "typical_amount": 86.53
+ },
+ "C103": {
+  "customer_id": "C103",
+  "name": "Test Person 103",
+  "email": "test103@example.invalid",
+  "address": "103 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1833,
+  "typical_amount": 85.72
+ },
+ "C104": {
+  "customer_id": "C104",
+  "name": "Test Person 104",
+  "email": "test104@example.invalid",
+  "address": "104 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2090,
+  "typical_amount": 38.88
+ },
+ "C105": {
+  "customer_id": "C105",
+  "name": "Test Person 105",
+  "email": "test105@example.invalid",
+  "address": "105 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1250,
+  "typical_amount": 42.46
+ },
+ "C106": {
+  "customer_id": "C106",
+  "name": "Test Person 106",
+  "email": "test106@example.invalid",
+  "address": "106 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 635,
+  "typical_amount": 56.58
+ },
+ "C107": {
+  "customer_id": "C107",
+  "name": "Test Person 107",
+  "email": "test107@example.invalid",
+  "address": "107 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 253,
+  "typical_amount": 80.9
+ },
+ "C108": {
+  "customer_id": "C108",
+  "name": "Test Person 108",
+  "email": "test108@example.invalid",
+  "address": "108 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 444,
+  "typical_amount": 51.67
+ },
+ "C109": {
+  "customer_id": "C109",
+  "name": "Test Person 109",
+  "email": "test109@example.invalid",
+  "address": "109 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1923,
+  "typical_amount": 76.42
+ },
+ "C110": {
+  "customer_id": "C110",
+  "name": "Test Person 110",
+  "email": "test110@example.invalid",
+  "address": "110 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1145,
+  "typical_amount": 49.36
+ },
+ "C111": {
+  "customer_id": "C111",
+  "name": "Test Person 111",
+  "email": "test111@example.invalid",
+  "address": "111 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2691,
+  "typical_amount": 35.25
+ },
+ "C112": {
+  "customer_id": "C112",
+  "name": "Test Person 112",
+  "email": "test112@example.invalid",
+  "address": "112 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2549,
+  "typical_amount": 64.29
+ },
+ "C113": {
+  "customer_id": "C113",
+  "name": "Test Person 113",
+  "email": "test113@example.invalid",
+  "address": "113 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1355,
+  "typical_amount": 28.3
+ },
+ "C114": {
+  "customer_id": "C114",
+  "name": "Test Person 114",
+  "email": "test114@example.invalid",
+  "address": "114 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1670,
+  "typical_amount": 92.03
+ },
+ "C115": {
+  "customer_id": "C115",
+  "name": "Test Person 115",
+  "email": "test115@example.invalid",
+  "address": "115 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1363,
+  "typical_amount": 141.05
+ },
+ "C116": {
+  "customer_id": "C116",
+  "name": "Test Person 116",
+  "email": "test116@example.invalid",
+  "address": "116 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1771,
+  "typical_amount": 136.56
+ },
+ "C117": {
+  "customer_id": "C117",
+  "name": "Test Person 117",
+  "email": "test117@example.invalid",
+  "address": "117 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2943,
+  "typical_amount": 121.5
+ },
+ "C118": {
+  "customer_id": "C118",
+  "name": "Test Person 118",
+  "email": "test118@example.invalid",
+  "address": "118 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1443,
+  "typical_amount": 106.0
+ },
+ "C119": {
+  "customer_id": "C119",
+  "name": "Test Person 119",
+  "email": "test119@example.invalid",
+  "address": "119 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2643,
+  "typical_amount": 108.32
+ },
+ "C120": {
+  "customer_id": "C120",
+  "name": "Test Person 120",
+  "email": "test120@example.invalid",
+  "address": "120 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1239,
+  "typical_amount": 100.54
+ },
+ "C121": {
+  "customer_id": "C121",
+  "name": "Test Person 121",
+  "email": "test121@example.invalid",
+  "address": "121 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1062,
+  "typical_amount": 129.36
+ },
+ "C122": {
+  "customer_id": "C122",
+  "name": "Test Person 122",
+  "email": "test122@example.invalid",
+  "address": "122 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2858,
+  "typical_amount": 132.29
+ },
+ "C123": {
+  "customer_id": "C123",
+  "name": "Test Person 123",
+  "email": "test123@example.invalid",
+  "address": "123 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 776,
+  "typical_amount": 126.93
+ },
+ "C124": {
+  "customer_id": "C124",
+  "name": "Test Person 124",
+  "email": "test124@example.invalid",
+  "address": "124 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1936,
+  "typical_amount": 75.24
+ },
+ "C125": {
+  "customer_id": "C125",
+  "name": "Test Person 125",
+  "email": "test125@example.invalid",
+  "address": "125 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2784,
+  "typical_amount": 71.32
+ },
+ "C126": {
+  "customer_id": "C126",
+  "name": "Test Person 126",
+  "email": "test126@example.invalid",
+  "address": "126 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2430,
+  "typical_amount": 51.14
+ },
+ "C127": {
+  "customer_id": "C127",
+  "name": "Test Person 127",
+  "email": "test127@example.invalid",
+  "address": "127 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 2000,
+  "typical_amount": 100.97
+ },
+ "C128": {
+  "customer_id": "C128",
+  "name": "Test Person 128",
+  "email": "test128@example.invalid",
+  "address": "128 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2029,
+  "typical_amount": 97.19
+ },
+ "C129": {
+  "customer_id": "C129",
+  "name": "Test Person 129",
+  "email": "test129@example.invalid",
+  "address": "129 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1768,
+  "typical_amount": 20.67
+ },
+ "C130": {
+  "customer_id": "C130",
+  "name": "Test Person 130",
+  "email": "test130@example.invalid",
+  "address": "130 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1493,
+  "typical_amount": 65.49
+ },
+ "C131": {
+  "customer_id": "C131",
+  "name": "Test Person 131",
+  "email": "test131@example.invalid",
+  "address": "131 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 16,
+  "typical_amount": 115.57
+ },
+ "C132": {
+  "customer_id": "C132",
+  "name": "Test Person 132",
+  "email": "test132@example.invalid",
+  "address": "132 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1350,
+  "typical_amount": 98.42
+ },
+ "C133": {
+  "customer_id": "C133",
+  "name": "Test Person 133",
+  "email": "test133@example.invalid",
+  "address": "133 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 18,
+  "typical_amount": 127.68
+ },
+ "C134": {
+  "customer_id": "C134",
+  "name": "Test Person 134",
+  "email": "test134@example.invalid",
+  "address": "134 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 1023,
+  "typical_amount": 41.28
+ },
+ "C135": {
+  "customer_id": "C135",
+  "name": "Test Person 135",
+  "email": "test135@example.invalid",
+  "address": "135 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 2359,
+  "typical_amount": 148.3
+ },
+ "C136": {
+  "customer_id": "C136",
+  "name": "Test Person 136",
+  "email": "test136@example.invalid",
+  "address": "136 Synthetic Street",
+  "home_country": "IN",
+  "account_age_days": 1226,
+  "typical_amount": 113.67
+ },
+ "C137": {
+  "customer_id": "C137",
+  "name": "Test Person 137",
+  "email": "test137@example.invalid",
+  "address": "137 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2739,
+  "typical_amount": 89.47
+ },
+ "C138": {
+  "customer_id": "C138",
+  "name": "Test Person 138",
+  "email": "test138@example.invalid",
+  "address": "138 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 774,
+  "typical_amount": 114.64
+ },
+ "C139": {
+  "customer_id": "C139",
+  "name": "Test Person 139",
+  "email": "test139@example.invalid",
+  "address": "139 Synthetic Street",
+  "home_country": "US",
+  "account_age_days": 2811,
+  "typical_amount": 40.67
+ },
+ "C140": {
+  "customer_id": "C140",
+  "name": "Test Person 140",
+  "email": "test140@example.invalid",
+  "address": "140 Synthetic Street",
+  "home_country": "GB",
+  "account_age_days": 1768,
+  "typical_amount": 136.71
+ }
+}

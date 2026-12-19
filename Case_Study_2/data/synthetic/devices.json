@@ -1,0 +1,1017 @@
+{
+ "D-C001-1": {
+  "device_id": "D-C001-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 778
+ },
+ "D-C002-1": {
+  "device_id": "D-C002-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 600
+ },
+ "D-C003-1": {
+  "device_id": "D-C003-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 573
+ },
+ "D-C004-1": {
+  "device_id": "D-C004-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 609
+ },
+ "D-C005-1": {
+  "device_id": "D-C005-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 854
+ },
+ "D-C006-1": {
+  "device_id": "D-C006-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 138
+ },
+ "D-C007-1": {
+  "device_id": "D-C007-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 523
+ },
+ "D-C008-1": {
+  "device_id": "D-C008-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 293
+ },
+ "D-C009-1": {
+  "device_id": "D-C009-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 299
+ },
+ "D-C010-1": {
+  "device_id": "D-C010-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 268
+ },
+ "D-C011-1": {
+  "device_id": "D-C011-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 673
+ },
+ "D-C012-1": {
+  "device_id": "D-C012-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 240
+ },
+ "D-C013-1": {
+  "device_id": "D-C013-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 827
+ },
+ "D-C014-1": {
+  "device_id": "D-C014-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 596
+ },
+ "D-C015-1": {
+  "device_id": "D-C015-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 363
+ },
+ "D-C016-1": {
+  "device_id": "D-C016-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 361
+ },
+ "D-C017-1": {
+  "device_id": "D-C017-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 106
+ },
+ "D-C018-1": {
+  "device_id": "D-C018-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 543
+ },
+ "D-C019-1": {
+  "device_id": "D-C019-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 271
+ },
+ "D-C020-1": {
+  "device_id": "D-C020-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 208
+ },
+ "D-C021-1": {
+  "device_id": "D-C021-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 283
+ },
+ "D-C022-1": {
+  "device_id": "D-C022-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 292
+ },
+ "D-C023-1": {
+  "device_id": "D-C023-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 619
+ },
+ "D-C024-1": {
+  "device_id": "D-C024-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 507
+ },
+ "D-C025-1": {
+  "device_id": "D-C025-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 703
+ },
+ "D-C026-1": {
+  "device_id": "D-C026-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 277
+ },
+ "D-C027-1": {
+  "device_id": "D-C027-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 494
+ },
+ "D-C028-1": {
+  "device_id": "D-C028-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 713
+ },
+ "D-C029-1": {
+  "device_id": "D-C029-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 327
+ },
+ "D-C030-1": {
+  "device_id": "D-C030-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 839
+ },
+ "D-C031-1": {
+  "device_id": "D-C031-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 207
+ },
+ "D-C032-1": {
+  "device_id": "D-C032-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 854
+ },
+ "D-C033-1": {
+  "device_id": "D-C033-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 884
+ },
+ "D-C034-1": {
+  "device_id": "D-C034-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 383
+ },
+ "D-C035-1": {
+  "device_id": "D-C035-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 789
+ },
+ "D-C036-1": {
+  "device_id": "D-C036-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 732
+ },
+ "D-C037-1": {
+  "device_id": "D-C037-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 568
+ },
+ "D-C038-1": {
+  "device_id": "D-C038-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 643
+ },
+ "D-C039-1": {
+  "device_id": "D-C039-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 173
+ },
+ "D-C040-1": {
+  "device_id": "D-C040-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 307
+ },
+ "D-C041-1": {
+  "device_id": "D-C041-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 355
+ },
+ "D-C042-1": {
+  "device_id": "D-C042-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 229
+ },
+ "D-C043-1": {
+  "device_id": "D-C043-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 727
+ },
+ "D-X-043": {
+  "device_id": "D-X-043",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C044-1": {
+  "device_id": "D-C044-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 836
+ },
+ "D-X-044": {
+  "device_id": "D-X-044",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C045-1": {
+  "device_id": "D-C045-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 773
+ },
+ "D-X-045": {
+  "device_id": "D-X-045",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C046-1": {
+  "device_id": "D-C046-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 594
+ },
+ "D-X-046": {
+  "device_id": "D-X-046",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C047-1": {
+  "device_id": "D-C047-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 486
+ },
+ "D-X-047": {
+  "device_id": "D-X-047",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C048-1": {
+  "device_id": "D-C048-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 769
+ },
+ "D-X-048": {
+  "device_id": "D-X-048",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C049-1": {
+  "device_id": "D-C049-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 399
+ },
+ "D-X-049": {
+  "device_id": "D-X-049",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C050-1": {
+  "device_id": "D-C050-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 179
+ },
+ "D-X-050": {
+  "device_id": "D-X-050",
+  "risk_flag": null,
+  "first_seen_days_ago": 1
+ },
+ "D-C051-1": {
+  "device_id": "D-C051-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 263
+ },
+ "D-X-051": {
+  "device_id": "D-X-051",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C052-1": {
+  "device_id": "D-C052-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 297
+ },
+ "D-X-052": {
+  "device_id": "D-X-052",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C053-1": {
+  "device_id": "D-C053-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 511
+ },
+ "D-C054-1": {
+  "device_id": "D-C054-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 634
+ },
+ "D-C055-1": {
+  "device_id": "D-C055-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 578
+ },
+ "D-C056-1": {
+  "device_id": "D-C056-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 660
+ },
+ "D-C057-1": {
+  "device_id": "D-C057-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 746
+ },
+ "D-C058-1": {
+  "device_id": "D-C058-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 800
+ },
+ "D-C059-1": {
+  "device_id": "D-C059-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 814
+ },
+ "D-C060-1": {
+  "device_id": "D-C060-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 167
+ },
+ "D-C061-1": {
+  "device_id": "D-C061-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 432
+ },
+ "D-C062-1": {
+  "device_id": "D-C062-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 262
+ },
+ "D-C063-1": {
+  "device_id": "D-C063-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 562
+ },
+ "D-C064-1": {
+  "device_id": "D-C064-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 216
+ },
+ "D-C065-1": {
+  "device_id": "D-C065-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 780
+ },
+ "D-X-065": {
+  "device_id": "D-X-065",
+  "risk_flag": null,
+  "first_seen_days_ago": 1
+ },
+ "D-C066-1": {
+  "device_id": "D-C066-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 612
+ },
+ "D-X-066": {
+  "device_id": "D-X-066",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C067-1": {
+  "device_id": "D-C067-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 809
+ },
+ "D-X-067": {
+  "device_id": "D-X-067",
+  "risk_flag": null,
+  "first_seen_days_ago": 1
+ },
+ "D-C068-1": {
+  "device_id": "D-C068-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 324
+ },
+ "D-X-068": {
+  "device_id": "D-X-068",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C069-1": {
+  "device_id": "D-C069-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 800
+ },
+ "D-X-069": {
+  "device_id": "D-X-069",
+  "risk_flag": null,
+  "first_seen_days_ago": 1
+ },
+ "D-C070-1": {
+  "device_id": "D-C070-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 814
+ },
+ "D-X-070": {
+  "device_id": "D-X-070",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C071-1": {
+  "device_id": "D-C071-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 806
+ },
+ "D-X-071": {
+  "device_id": "D-X-071",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C072-1": {
+  "device_id": "D-C072-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 140
+ },
+ "D-X-072": {
+  "device_id": "D-X-072",
+  "risk_flag": null,
+  "first_seen_days_ago": 1
+ },
+ "D-C073-1": {
+  "device_id": "D-C073-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 757
+ },
+ "D-X-073": {
+  "device_id": "D-X-073",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C074-1": {
+  "device_id": "D-C074-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 590
+ },
+ "D-X-074": {
+  "device_id": "D-X-074",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C075-1": {
+  "device_id": "D-C075-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 372
+ },
+ "D-X-075": {
+  "device_id": "D-X-075",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C076-1": {
+  "device_id": "D-C076-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 340
+ },
+ "D-X-076": {
+  "device_id": "D-X-076",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C077-1": {
+  "device_id": "D-C077-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 804
+ },
+ "D-C078-1": {
+  "device_id": "D-C078-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 647
+ },
+ "D-X-078": {
+  "device_id": "D-X-078",
+  "risk_flag": "vpn",
+  "first_seen_days_ago": 2
+ },
+ "D-C079-1": {
+  "device_id": "D-C079-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 252
+ },
+ "D-C080-1": {
+  "device_id": "D-C080-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 557
+ },
+ "D-C081-1": {
+  "device_id": "D-C081-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 249
+ },
+ "D-X-081": {
+  "device_id": "D-X-081",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C082-1": {
+  "device_id": "D-C082-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 822
+ },
+ "D-C083-1": {
+  "device_id": "D-C083-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 580
+ },
+ "D-X-083": {
+  "device_id": "D-X-083",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C084-1": {
+  "device_id": "D-C084-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 224
+ },
+ "D-C085-1": {
+  "device_id": "D-C085-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 157
+ },
+ "D-X-085": {
+  "device_id": "D-X-085",
+  "risk_flag": "vpn",
+  "first_seen_days_ago": 1
+ },
+ "D-C086-1": {
+  "device_id": "D-C086-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 634
+ },
+ "D-X-086": {
+  "device_id": "D-X-086",
+  "risk_flag": "vpn",
+  "first_seen_days_ago": 1
+ },
+ "D-C087-1": {
+  "device_id": "D-C087-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 682
+ },
+ "D-C088-1": {
+  "device_id": "D-C088-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 184
+ },
+ "D-C089-1": {
+  "device_id": "D-C089-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 740
+ },
+ "D-X-089": {
+  "device_id": "D-X-089",
+  "risk_flag": "vpn",
+  "first_seen_days_ago": 1
+ },
+ "D-C090-1": {
+  "device_id": "D-C090-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 297
+ },
+ "D-C091-1": {
+  "device_id": "D-C091-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 676
+ },
+ "D-X-091": {
+  "device_id": "D-X-091",
+  "risk_flag": "vpn",
+  "first_seen_days_ago": 2
+ },
+ "D-C092-1": {
+  "device_id": "D-C092-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 593
+ },
+ "D-X-092": {
+  "device_id": "D-X-092",
+  "risk_flag": "vpn",
+  "first_seen_days_ago": 0
+ },
+ "D-C093-1": {
+  "device_id": "D-C093-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 800
+ },
+ "D-X-093": {
+  "device_id": "D-X-093",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C094-1": {
+  "device_id": "D-C094-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 206
+ },
+ "D-X-094": {
+  "device_id": "D-X-094",
+  "risk_flag": null,
+  "first_seen_days_ago": 0
+ },
+ "D-C095-1": {
+  "device_id": "D-C095-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 643
+ },
+ "D-X-095": {
+  "device_id": "D-X-095",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 0
+ },
+ "D-C096-1": {
+  "device_id": "D-C096-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 303
+ },
+ "D-X-096": {
+  "device_id": "D-X-096",
+  "risk_flag": "tor",
+  "first_seen_days_ago": 2
+ },
+ "D-C097-1": {
+  "device_id": "D-C097-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 592
+ },
+ "D-X-097": {
+  "device_id": "D-X-097",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C098-1": {
+  "device_id": "D-C098-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 569
+ },
+ "D-X-098": {
+  "device_id": "D-X-098",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 1
+ },
+ "D-C099-1": {
+  "device_id": "D-C099-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 839
+ },
+ "D-X-099": {
+  "device_id": "D-X-099",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 1
+ },
+ "D-C100-1": {
+  "device_id": "D-C100-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 614
+ },
+ "D-X-100": {
+  "device_id": "D-X-100",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 1
+ },
+ "D-C101-1": {
+  "device_id": "D-C101-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 870
+ },
+ "D-X-101": {
+  "device_id": "D-X-101",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C102-1": {
+  "device_id": "D-C102-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 195
+ },
+ "D-X-102": {
+  "device_id": "D-X-102",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 1
+ },
+ "D-C103-1": {
+  "device_id": "D-C103-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 178
+ },
+ "D-X-103": {
+  "device_id": "D-X-103",
+  "risk_flag": "tor",
+  "first_seen_days_ago": 1
+ },
+ "D-C104-1": {
+  "device_id": "D-C104-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 690
+ },
+ "D-X-104": {
+  "device_id": "D-X-104",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 1
+ },
+ "D-C105-1": {
+  "device_id": "D-C105-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 663
+ },
+ "D-X-105": {
+  "device_id": "D-X-105",
+  "risk_flag": "tor",
+  "first_seen_days_ago": 0
+ },
+ "D-C106-1": {
+  "device_id": "D-C106-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 433
+ },
+ "D-X-106": {
+  "device_id": "D-X-106",
+  "risk_flag": null,
+  "first_seen_days_ago": 1
+ },
+ "D-C107-1": {
+  "device_id": "D-C107-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 512
+ },
+ "D-X-107": {
+  "device_id": "D-X-107",
+  "risk_flag": "vpn",
+  "first_seen_days_ago": 0
+ },
+ "D-C108-1": {
+  "device_id": "D-C108-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 638
+ },
+ "D-X-108": {
+  "device_id": "D-X-108",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C109-1": {
+  "device_id": "D-C109-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 847
+ },
+ "D-X-109": {
+  "device_id": "D-X-109",
+  "risk_flag": "tor",
+  "first_seen_days_ago": 1
+ },
+ "D-C110-1": {
+  "device_id": "D-C110-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 469
+ },
+ "D-X-110": {
+  "device_id": "D-X-110",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 0
+ },
+ "D-C111-1": {
+  "device_id": "D-C111-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 653
+ },
+ "D-C112-1": {
+  "device_id": "D-C112-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 336
+ },
+ "D-C113-1": {
+  "device_id": "D-C113-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 605
+ },
+ "D-C114-1": {
+  "device_id": "D-C114-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 371
+ },
+ "D-C115-1": {
+  "device_id": "D-C115-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 228
+ },
+ "D-C116-1": {
+  "device_id": "D-C116-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 859
+ },
+ "D-C117-1": {
+  "device_id": "D-C117-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 279
+ },
+ "D-C118-1": {
+  "device_id": "D-C118-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 440
+ },
+ "D-C119-1": {
+  "device_id": "D-C119-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 714
+ },
+ "D-C120-1": {
+  "device_id": "D-C120-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 431
+ },
+ "D-C121-1": {
+  "device_id": "D-C121-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 833
+ },
+ "D-C122-1": {
+  "device_id": "D-C122-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 350
+ },
+ "D-C123-1": {
+  "device_id": "D-C123-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 756
+ },
+ "D-C124-1": {
+  "device_id": "D-C124-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 267
+ },
+ "D-C125-1": {
+  "device_id": "D-C125-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 323
+ },
+ "D-C126-1": {
+  "device_id": "D-C126-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 487
+ },
+ "D-X-126": {
+  "device_id": "D-X-126",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C127-1": {
+  "device_id": "D-C127-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 784
+ },
+ "D-X-127": {
+  "device_id": "D-X-127",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 0
+ },
+ "D-C128-1": {
+  "device_id": "D-C128-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 230
+ },
+ "D-X-128": {
+  "device_id": "D-X-128",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C129-1": {
+  "device_id": "D-C129-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 321
+ },
+ "D-X-129": {
+  "device_id": "D-X-129",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 1
+ },
+ "D-C130-1": {
+  "device_id": "D-C130-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 560
+ },
+ "D-X-130": {
+  "device_id": "D-X-130",
+  "risk_flag": null,
+  "first_seen_days_ago": 1
+ },
+ "D-C131-1": {
+  "device_id": "D-C131-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 707
+ },
+ "D-X-131": {
+  "device_id": "D-X-131",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C132-1": {
+  "device_id": "D-C132-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 481
+ },
+ "D-X-132": {
+  "device_id": "D-X-132",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 0
+ },
+ "D-C133-1": {
+  "device_id": "D-C133-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 521
+ },
+ "D-X-133": {
+  "device_id": "D-X-133",
+  "risk_flag": null,
+  "first_seen_days_ago": 2
+ },
+ "D-C134-1": {
+  "device_id": "D-C134-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 269
+ },
+ "D-X-134": {
+  "device_id": "D-X-134",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C135-1": {
+  "device_id": "D-C135-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 212
+ },
+ "D-X-135": {
+  "device_id": "D-X-135",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C136-1": {
+  "device_id": "D-C136-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 542
+ },
+ "D-X-136": {
+  "device_id": "D-X-136",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 1
+ },
+ "D-C137-1": {
+  "device_id": "D-C137-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 191
+ },
+ "D-X-137": {
+  "device_id": "D-X-137",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 2
+ },
+ "D-C138-1": {
+  "device_id": "D-C138-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 170
+ },
+ "D-X-138": {
+  "device_id": "D-X-138",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 0
+ },
+ "D-C139-1": {
+  "device_id": "D-C139-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 250
+ },
+ "D-X-139": {
+  "device_id": "D-X-139",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 0
+ },
+ "D-C140-1": {
+  "device_id": "D-C140-1",
+  "risk_flag": null,
+  "first_seen_days_ago": 101
+ },
+ "D-X-140": {
+  "device_id": "D-X-140",
+  "risk_flag": "emulator",
+  "first_seen_days_ago": 0
+ }
+}

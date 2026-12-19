@@ -1,0 +1,212 @@
+{
+ "M001": {
+  "merchant_id": "M001",
+  "name": "Synthetic Merchant 001",
+  "category": "fuel",
+  "risk_score": 0.13,
+  "country": "US"
+ },
+ "M002": {
+  "merchant_id": "M002",
+  "name": "Synthetic Merchant 002",
+  "category": "grocery",
+  "risk_score": 0.15,
+  "country": "US"
+ },
+ "M003": {
+  "merchant_id": "M003",
+  "name": "Synthetic Merchant 003",
+  "category": "dining",
+  "risk_score": 0.07,
+  "country": "US"
+ },
+ "M004": {
+  "merchant_id": "M004",
+  "name": "Synthetic Merchant 004",
+  "category": "dining",
+  "risk_score": 0.07,
+  "country": "US"
+ },
+ "M005": {
+  "merchant_id": "M005",
+  "name": "Synthetic Merchant 005",
+  "category": "dining",
+  "risk_score": 0.06,
+  "country": "US"
+ },
+ "M006": {
+  "merchant_id": "M006",
+  "name": "Synthetic Merchant 006",
+  "category": "grocery",
+  "risk_score": 0.1,
+  "country": "US"
+ },
+ "M007": {
+  "merchant_id": "M007",
+  "name": "Synthetic Merchant 007",
+  "category": "grocery",
+  "risk_score": 0.16,
+  "country": "US"
+ },
+ "M008": {
+  "merchant_id": "M008",
+  "name": "Synthetic Merchant 008",
+  "category": "dining",
+  "risk_score": 0.11,
+  "country": "US"
+ },
+ "M009": {
+  "merchant_id": "M009",
+  "name": "Synthetic Merchant 009",
+  "category": "dining",
+  "risk_score": 0.16,
+  "country": "US"
+ },
+ "M010": {
+  "merchant_id": "M010",
+  "name": "Synthetic Merchant 010",
+  "category": "fuel",
+  "risk_score": 0.08,
+  "country": "US"
+ },
+ "M011": {
+  "merchant_id": "M011",
+  "name": "Synthetic Merchant 011",
+  "category": "dining",
+  "risk_score": 0.21,
+  "country": "US"
+ },
+ "M012": {
+  "merchant_id": "M012",
+  "name": "Synthetic Merchant 012",
+  "category": "dining",
+  "risk_score": 0.29,
+  "country": "US"
+ },
+ "M013": {
+  "merchant_id": "M013",
+  "name": "Synthetic Merchant 013",
+  "category": "grocery",
+  "risk_score": 0.2,
+  "country": "US"
+ },
+ "M014": {
+  "merchant_id": "M014",
+  "name": "Synthetic Merchant 014",
+  "category": "grocery",
+  "risk_score": 0.29,
+  "country": "US"
+ },
+ "M015": {
+  "merchant_id": "M015",
+  "name": "Synthetic Merchant 015",
+  "category": "fuel",
+  "risk_score": 0.19,
+  "country": "US"
+ },
+ "M016": {
+  "merchant_id": "M016",
+  "name": "Synthetic Merchant 016",
+  "category": "fuel",
+  "risk_score": 0.12,
+  "country": "US"
+ },
+ "M017": {
+  "merchant_id": "M017",
+  "name": "Synthetic Merchant 017",
+  "category": "dining",
+  "risk_score": 0.19,
+  "country": "US"
+ },
+ "M018": {
+  "merchant_id": "M018",
+  "name": "Synthetic Merchant 018",
+  "category": "fuel",
+  "risk_score": 0.13,
+  "country": "US"
+ },
+ "M019": {
+  "merchant_id": "M019",
+  "name": "Synthetic Merchant 019",
+  "category": "dining",
+  "risk_score": 0.08,
+  "country": "US"
+ },
+ "M020": {
+  "merchant_id": "M020",
+  "name": "Synthetic Merchant 020",
+  "category": "travel",
+  "risk_score": 0.21,
+  "country": "US"
+ },
+ "M021": {
+  "merchant_id": "M021",
+  "name": "Synthetic Merchant 021",
+  "category": "grocery",
+  "risk_score": 0.37,
+  "country": "US"
+ },
+ "M022": {
+  "merchant_id": "M022",
+  "name": "Synthetic Merchant 022",
+  "category": "dining",
+  "risk_score": 0.49,
+  "country": "US"
+ },
+ "M023": {
+  "merchant_id": "M023",
+  "name": "Synthetic Merchant 023",
+  "category": "dining",
+  "risk_score": 0.4,
+  "country": "US"
+ },
+ "M024": {
+  "merchant_id": "M024",
+  "name": "Synthetic Merchant 024",
+  "category": "travel",
+  "risk_score": 0.46,
+  "country": "US"
+ },
+ "M025": {
+  "merchant_id": "M025",
+  "name": "Synthetic Merchant 025",
+  "category": "electronics",
+  "risk_score": 0.47,
+  "country": "US"
+ },
+ "M026": {
+  "merchant_id": "M026",
+  "name": "Synthetic Merchant 026",
+  "category": "fuel",
+  "risk_score": 0.44,
+  "country": "US"
+ },
+ "M027": {
+  "merchant_id": "M027",
+  "name": "Synthetic Merchant 027",
+  "category": "fuel",
+  "risk_score": 0.92,
+  "country": "US"
+ },
+ "M028": {
+  "merchant_id": "M028",
+  "name": "Synthetic Merchant 028",
+  "category": "travel",
+  "risk_score": 0.83,
+  "country": "US"
+ },
+ "M029": {
+  "merchant_id": "M029",
+  "name": "Synthetic Merchant 029",
+  "category": "travel",
+  "risk_score": 0.89,
+  "country": "US"
+ },
+ "M030": {
+  "merchant_id": "M030",
+  "name": "Synthetic Merchant 030",
+  "category": "travel",
+  "risk_score": 0.91,
+  "country": "US"
+ }
+}

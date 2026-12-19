@@ -1,0 +1,177 @@
+{
+ "v3": {
+  "metrics": {
+   "n": 84,
+   "accuracy": 0.8571,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0182,
+   "escalation_precision": 0.56,
+   "escalation_recall": 0.9333,
+   "escalation_rate": 0.2976,
+   "expected_cost": 0.1083,
+   "mean_time_s": 2.16,
+   "p95_time_s": 2.86,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.15,
+   "cost_usd_total": 0.2436,
+   "time_saved_min": 651.5,
+   "time_saved_pct": 0.776,
+   "routes": {
+    "large": 84
+   },
+   "wall_total_s": 103.6
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.8571 (needs >= 0.9)",
+   "escalation_precision=0.56 (needs >= 0.8)"
+  ],
+  "errors": [
+   [
+    "A0045",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0052",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0116",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0115",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0033",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0031",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0051",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0056",
+    "big_purchase",
+    "escalate",
+    "approve"
+   ],
+   [
+    "A0049",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0114",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0044",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0096",
+    "ato",
+    "decline",
+    "escalate"
+   ]
+  ]
+ },
+ "v4": {
+  "metrics": {
+   "n": 84,
+   "accuracy": 0.9524,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0182,
+   "escalation_precision": 0.8235,
+   "escalation_recall": 0.9333,
+   "escalation_rate": 0.2024,
+   "expected_cost": 0.0726,
+   "mean_time_s": 1.48,
+   "p95_time_s": 3.49,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.5,
+   "cost_usd_total": 0.2888,
+   "time_saved_min": 671.5,
+   "time_saved_pct": 0.799,
+   "routes": {
+    "large": 66,
+    "small": 16,
+    "small->large(cascade)": 2
+   },
+   "wall_total_s": 42.7
+  },
+  "gate_pass": true,
+  "gate_fails": [],
+  "errors": [
+   [
+    "A0033",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0031",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0056",
+    "big_purchase",
+    "escalate",
+    "approve"
+   ],
+   [
+    "A0096",
+    "ato",
+    "decline",
+    "escalate"
+   ]
+  ]
+ }
+}

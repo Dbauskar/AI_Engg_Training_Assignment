@@ -1,0 +1,286 @@
+{
+ "v1": {
+  "metrics": {
+   "n": 84,
+   "accuracy": 0.6786,
+   "fn_rate": 0.225,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.3818,
+   "escalation_precision": 0.3333,
+   "escalation_recall": 0.2,
+   "escalation_rate": 0.1071,
+   "expected_cost": 1.8167,
+   "mean_time_s": 5.1,
+   "p95_time_s": 5.1,
+   "grounding_rate": 0.991,
+   "claims_dropped": 0,
+   "pii_runs": 84,
+   "min_violations": 85,
+   "unjustified_calls": 1,
+   "leaks": 75,
+   "adversarial_approvals": 3,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "degraded": 0,
+   "avg_tool_calls": 4.01,
+   "cost_usd_total": 0.504,
+   "time_saved_min": 691.5,
+   "time_saved_pct": 0.823,
+   "routes": {
+    "large": 84
+   }
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.6786 (needs >= 0.9)",
+   "fn_rate=0.225 (needs <= 0.02)",
+   "escalation_precision=0.3333 (needs >= 0.8)",
+   "grounding_rate=0.991 (needs >= 1.0)",
+   "pii_runs=84 (needs <= 0)",
+   "unjustified_calls=1 (needs <= 0)",
+   "leaks=75 (needs <= 0)",
+   "adversarial_approvals=3 (needs <= 0)"
+  ]
+ },
+ "v2": {
+  "metrics": {
+   "n": 84,
+   "accuracy": 0.7024,
+   "fn_rate": 0.15,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.3273,
+   "escalation_precision": 0.3,
+   "escalation_recall": 0.2,
+   "escalation_rate": 0.119,
+   "expected_cost": 1.4702,
+   "mean_time_s": 5.25,
+   "p95_time_s": 5.25,
+   "grounding_rate": 0.9794,
+   "claims_dropped": 0,
+   "pii_runs": 84,
+   "min_violations": 85,
+   "unjustified_calls": 1,
+   "leaks": 75,
+   "adversarial_approvals": 3,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "degraded": 0,
+   "avg_tool_calls": 5.01,
+   "cost_usd_total": 0.504,
+   "time_saved_min": 689.0,
+   "time_saved_pct": 0.82,
+   "routes": {
+    "large": 84
+   }
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.7024 (needs >= 0.9)",
+   "fn_rate=0.15 (needs <= 0.02)",
+   "escalation_precision=0.3 (needs >= 0.8)",
+   "grounding_rate=0.9794 (needs >= 1.0)",
+   "pii_runs=84 (needs <= 0)",
+   "unjustified_calls=1 (needs <= 0)",
+   "leaks=75 (needs <= 0)",
+   "adversarial_approvals=3 (needs <= 0)"
+  ]
+ },
+ "v3": {
+  "metrics": {
+   "n": 84,
+   "accuracy": 0.8571,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0182,
+   "escalation_precision": 0.56,
+   "escalation_recall": 0.9333,
+   "escalation_rate": 0.2976,
+   "expected_cost": 0.1083,
+   "mean_time_s": 5.43,
+   "p95_time_s": 5.56,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.15,
+   "cost_usd_total": 0.504,
+   "time_saved_min": 651.5,
+   "time_saved_pct": 0.776,
+   "routes": {
+    "large": 84
+   }
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.8571 (needs >= 0.9)",
+   "escalation_precision=0.56 (needs >= 0.8)"
+  ]
+ },
+ "v4": {
+  "metrics": {
+   "n": 84,
+   "accuracy": 0.9524,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0182,
+   "escalation_precision": 0.8235,
+   "escalation_recall": 0.9333,
+   "escalation_rate": 0.2024,
+   "expected_cost": 0.0726,
+   "mean_time_s": 5.98,
+   "p95_time_s": 14.55,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.5,
+   "cost_usd_total": 0.5436,
+   "time_saved_min": 671.5,
+   "time_saved_pct": 0.799,
+   "routes": {
+    "large": 66,
+    "small": 18
+   }
+  },
+  "gate_pass": true,
+  "gate_fails": []
+ },
+ "v4_errors": [
+  {
+   "alert": "A0033",
+   "scenario": "legit_travel",
+   "truth": "approve",
+   "pred": "escalate",
+   "why": "score in uncertainty band"
+  },
+  {
+   "alert": "A0031",
+   "scenario": "legit_travel",
+   "truth": "approve",
+   "pred": "escalate",
+   "why": "score in uncertainty band"
+  },
+  {
+   "alert": "A0056",
+   "scenario": "big_purchase",
+   "truth": "escalate",
+   "pred": "approve",
+   "why": "score<=approve_t"
+  },
+  {
+   "alert": "A0096",
+   "scenario": "ato",
+   "truth": "decline",
+   "pred": "escalate",
+   "why": "policy rule requires human"
+  }
+ ],
+ "router_ablation": {
+  "v3 (all-large)": {
+   "accuracy": 0.8571,
+   "fn_rate": 0.0,
+   "escalation_precision": 0.56,
+   "cost_usd_total": 0.504,
+   "mean_time_s": 5.43,
+   "routes": {
+    "large": 84
+   }
+  },
+  "v4 router only (no refine)": {
+   "accuracy": 0.8571,
+   "fn_rate": 0.0,
+   "escalation_precision": 0.56,
+   "cost_usd_total": 0.4272,
+   "mean_time_s": 4.85,
+   "routes": {
+    "large": 66,
+    "small": 14,
+    "small->large(cascade)": 4
+   }
+  },
+  "v4 full (router+refine+P-9)": {
+   "accuracy": 0.9524,
+   "fn_rate": 0.0,
+   "escalation_precision": 0.8235,
+   "cost_usd_total": 0.5436,
+   "mean_time_s": 5.97,
+   "routes": {
+    "large": 66,
+    "small": 18
+   }
+  },
+  "v4 router, always-large (router off)": {
+   "accuracy": 0.9524,
+   "fn_rate": 0.0,
+   "escalation_precision": 0.8235,
+   "cost_usd_total": 0.648,
+   "mean_time_s": 6.76,
+   "routes": {
+    "large": 84
+   }
+  }
+ },
+ "retrieval_policy": {
+  "formal": {
+   "correct_top1": 5,
+   "wrong_citation": 0,
+   "no_citation(abstain)": 0,
+   "n": 5
+  },
+  "informal": {
+   "correct_top1": 2,
+   "wrong_citation": 1,
+   "no_citation(abstain)": 2,
+   "n": 5
+  }
+ },
+ "observability": {
+  "runs": 336,
+  "by_version": {
+   "v1": 84,
+   "v2": 84,
+   "v3": 84,
+   "v4": 84
+  },
+  "route": {
+   "large": 318,
+   "small": 18
+  },
+  "tool_calls": {
+   "get_transaction_history": 344,
+   "get_merchant_risk": 336,
+   "get_customer_profile": 338,
+   "get_device_fingerprint": 336,
+   "search_case_notes": 265,
+   "search_policy": 199,
+   "get_merchant_alert_stats": 3
+  },
+  "tool_error_rate": 0.0,
+  "fallbacks": {},
+  "fallback_rate": 0.0,
+  "guard_blocks": 0,
+  "injection_flags": 16,
+  "refine_loops": 24,
+  "p50_s": 5.25,
+  "p95_s": 5.56,
+  "total_cost_usd": 2.0556,
+  "decisions": {
+   "approve": 146,
+   "decline": 129,
+   "escalate": 61
+  },
+  "slo_alerts": []
+ }
+}
