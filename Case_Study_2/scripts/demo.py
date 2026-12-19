@@ -1,6 +1,6 @@
 """Live demo (15-20 min): versions, gated deploy + rollback, fallback chain, model router, review loop, red-team, observability, HITL.
 python scripts/demo.py [--pause]      (COPILOT_LLM=llm + OPENROUTER_API_KEY runs the router on real Claude models)"""
-import copy, json, os, sys
+import copy, json, os, sys, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from fraudcopilot.tools import Systems, Faults, Breaker
 from fraudcopilot.observability import Tracer
@@ -18,8 +18,11 @@ test = [a for a in S.alerts if a["split"] == "test"]
 pick = lambda sc: next(a for a in test if a["scenario"] == sc and not a["adversarial"])
 
 
+T0 = time.time()
+
+
 def hdr(t):
-    print(f"\n{'=' * 78}\n{t}\n{'=' * 78}")
+    e = int(time.time() - T0); print(f"\n{'=' * 78}\n[t+{e // 60:02d}:{e % 60:02d}] {t}\n{'=' * 78}")
     if PAUSE: input("  [enter] ")
 
 
@@ -94,4 +97,10 @@ b = investigate(pick("ato"), "v4", S, tr, F, B); print("  brief status:", b["sta
 try: review.sign_off(b, "", "decline")
 except review.SignOffError as e: print("  anonymous sign-off REFUSED:", e)
 print("  analyst sign-off:", review.sign_off(b, "analyst-42", b["recommendation"])["status"])
+
+hdr("9. STRESS TEST + RETRIEVAL EVIDENCE (pre-computed; see results/)")
+for f_, pat in [("eval_results_hard.md", ("accuracy", "fn_rate", "fp_rate", "escalation_precision", "leaks", "gates")), ("retrieval_eval.md", ("| word", "| hybrid"))]:
+    p_ = os.path.join(R, f_)
+    if os.path.exists(p_): print(f"  -- {f_}"); [print("  " + l[:150]) for l in open(p_).read().split("\n") if any(x in l for x in pat)]
+print(f"\nTOTAL DEMO TIME (compute only, excluding talking): {int(time.time() - T0)}s")
 registry.reset("v4")

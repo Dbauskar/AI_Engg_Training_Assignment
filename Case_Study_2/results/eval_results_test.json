@@ -215,7 +215,7 @@
    "fn_rate": 0.0,
    "escalation_precision": 0.8235,
    "cost_usd_total": 0.5436,
-   "mean_time_s": 5.97,
+   "mean_time_s": 5.98,
    "routes": {
     "large": 66,
     "small": 18
@@ -226,7 +226,7 @@
    "fn_rate": 0.0,
    "escalation_precision": 0.8235,
    "cost_usd_total": 0.648,
-   "mean_time_s": 6.76,
+   "mean_time_s": 6.77,
    "routes": {
     "large": 84
    }
@@ -240,8 +240,8 @@
    "n": 5
   },
   "informal": {
-   "correct_top1": 2,
-   "wrong_citation": 1,
+   "correct_top1": 3,
+   "wrong_citation": 0,
    "no_citation(abstain)": 2,
    "n": 5
   }

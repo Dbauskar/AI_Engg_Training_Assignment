@@ -9,8 +9,8 @@ from fraudcopilot.evaluation import run_all, metrics, gate
 from fraudcopilot import models
 from fraudcopilot import data as D
 split = sys.argv[1] if len(sys.argv) > 1 else "test"
-S = Systems(D.build(11)) if split == "holdout" else Systems()      # holdout = fresh seed-11 dataset, never used for calibration/error analysis
-al = S.alerts if split == "holdout" else [a for a in S.alerts if a["split"] == "test"]; res = {}
+S = Systems(D.build(11)) if split == "holdout" else Systems(D.build(23, hard=True)) if split == "hard" else Systems()      # holdout = fresh seed-11 dataset, never used for calibration/error analysis
+al = S.alerts if split in ("holdout", "hard") else [a for a in S.alerts if a["split"] == "test"]; res = {}
 for v in ("v3", "v4"):
     t = time.time(); rows = run_all(v, al, S, Tracer(), Faults(), Breaker()); m = metrics(rows); ok, fails = gate(m)
     m["wall_total_s"] = round(time.time() - t, 1); res[v] = {"metrics": m, "gate_pass": ok, "gate_fails": fails}

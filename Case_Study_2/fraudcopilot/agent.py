@@ -159,7 +159,7 @@ def investigate(alert, version, systems, tracer, faults, breaker, override=None,
         name, why = models.route(alert, cfg)
         text = free if not cfg["sanitize"] else ""
         pol = {"clauses": [c for c in R.gw.outputs.get("search_policy", {}).get("clauses", [])]} if "search_policy" in R.gw.outputs else None
-        context, cinfo = ctx.assemble(feats, R.gw.outputs, txn={k: t[k] for k in ("amount", "currency", "merchant_id", "country", "device_id")}); tracer.emit(R.rid, "context", **cinfo)
+        context, cinfo = ctx.assemble(feats, R.gw.outputs, txn={k: t[k] for k in ("amount", "currency", "merchant_id", "country", "device_id")}, strict=cfg.get("strict_context", cfg["sanitize"]), signals=({"device_change_verified": 1} if extra_corr else None)); tracer.emit(R.rid, "context", **cinfo)
         p, used = R.model(name, feats, text, context); route = f"{name}"
         conf0 = p if p >= .5 else 1 - p
         if cfg["router"] and name == "small" and conf0 < ROUTER["cascade_conf"] and used == "small":

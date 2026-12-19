@@ -36,4 +36,4 @@ Router ablation:
 
 Routing (v4): {"large": 44, "small": 12}
 
-Policy retrieval: {"formal": {"correct_top1": 5, "wrong_citation": 0, "no_citation(abstain)": 0, "n": 5}, "informal": {"correct_top1": 2, "wrong_citation": 1, "no_citation(abstain)": 2, "n": 5}}
+Policy retrieval: {"formal": {"correct_top1": 5, "wrong_citation": 0, "no_citation(abstain)": 0, "n": 5}, "informal": {"correct_top1": 3, "wrong_citation": 0, "no_citation(abstain)": 2, "n": 5}}

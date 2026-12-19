@@ -133,7 +133,7 @@
    "escalation_recall": 1.0,
    "escalation_rate": 0.2,
    "expected_cost": 0.0143,
-   "mean_time_s": 5.79,
+   "mean_time_s": 5.8,
    "p95_time_s": 14.55,
    "grounding_rate": 1.0,
    "claims_dropped": 0,
@@ -215,7 +215,7 @@
    "fn_rate": 0.0,
    "escalation_precision": 0.8571,
    "cost_usd_total": 0.8776,
-   "mean_time_s": 5.79,
+   "mean_time_s": 5.8,
    "routes": {
     "large": 111,
     "small": 29
@@ -240,8 +240,8 @@
    "n": 5
   },
   "informal": {
-   "correct_top1": 2,
-   "wrong_citation": 1,
+   "correct_top1": 3,
+   "wrong_citation": 0,
    "no_citation(abstain)": 2,
    "n": 5
   }

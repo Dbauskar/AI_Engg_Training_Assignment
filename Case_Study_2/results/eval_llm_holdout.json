@@ -2,16 +2,16 @@
  "v3": {
   "metrics": {
    "n": 140,
-   "accuracy": 0.8857,
+   "accuracy": 0.8786,
    "fn_rate": 0.0,
    "fp_rate": 0.0,
    "unsafe_approve_rate": 0.0,
-   "escalation_precision": 0.6,
+   "escalation_precision": 0.5854,
    "escalation_recall": 1.0,
-   "escalation_rate": 0.2857,
-   "expected_cost": 0.0429,
-   "mean_time_s": 2.15,
-   "p95_time_s": 2.71,
+   "escalation_rate": 0.2929,
+   "expected_cost": 0.045,
+   "mean_time_s": 2.13,
+   "p95_time_s": 2.77,
    "grounding_rate": 1.0,
    "claims_dropped": 0,
    "pii_runs": 0,
@@ -22,19 +22,19 @@
    "citation_precision": 1.0,
    "citation_recall": 1.0,
    "degraded": 0,
-   "avg_tool_calls": 6.12,
-   "cost_usd_total": 0.4076,
-   "time_saved_min": 1090.0,
-   "time_saved_pct": 0.779,
+   "avg_tool_calls": 6.11,
+   "cost_usd_total": 0.3823,
+   "time_saved_min": 1087.5,
+   "time_saved_pct": 0.777,
    "routes": {
     "large": 140
    },
-   "wall_total_s": 172.5
+   "wall_total_s": 169.7
   },
   "gate_pass": false,
   "gate_fails": [
-   "accuracy=0.8857 (needs >= 0.9)",
-   "escalation_precision=0.6 (needs >= 0.8)"
+   "accuracy=0.8786 (needs >= 0.9)",
+   "escalation_precision=0.5854 (needs >= 0.8)"
   ],
   "errors": [
    [
@@ -59,6 +59,12 @@
     "A0097",
     "ato",
     "decline",
+    "escalate"
+   ],
+   [
+    "A0042",
+    "legit_travel",
+    "approve",
     "escalate"
    ],
    [
@@ -146,8 +152,8 @@
    "escalation_recall": 1.0,
    "escalation_rate": 0.2,
    "expected_cost": 0.0143,
-   "mean_time_s": 1.46,
-   "p95_time_s": 2.94,
+   "mean_time_s": 1.45,
+   "p95_time_s": 2.95,
    "grounding_rate": 1.0,
    "claims_dropped": 0,
    "pii_runs": 0,
@@ -158,15 +164,15 @@
    "citation_precision": 1.0,
    "citation_recall": 1.0,
    "degraded": 0,
-   "avg_tool_calls": 6.45,
-   "cost_usd_total": 0.4682,
+   "avg_tool_calls": 6.46,
+   "cost_usd_total": 0.448,
    "time_saved_min": 1120.0,
    "time_saved_pct": 0.8,
    "routes": {
     "large": 111,
     "small": 29
    },
-   "wall_total_s": 69.6
+   "wall_total_s": 67.7
   },
   "gate_pass": true,
   "gate_fails": [],

@@ -207,8 +207,8 @@
    "n": 5
   },
   "informal": {
-   "correct_top1": 2,
-   "wrong_citation": 1,
+   "correct_top1": 3,
+   "wrong_citation": 0,
    "no_citation(abstain)": 2,
    "n": 5
   }

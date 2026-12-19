@@ -9,5 +9,5 @@ tool error rate  0.0%
 fallbacks        {}  (rate 0.0%)
 guard blocks     0   injection flags 16   refine loops 24
 self-healing     {}   analyst review actions {}   cap reached 0
-context budget   avg 1359/3000 chars, dropped sections: 0
+context budget   avg 1218/3000 chars, dropped sections: 0
 SLO ALERTS       none (all SLOs met)

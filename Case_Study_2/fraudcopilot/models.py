@@ -53,7 +53,8 @@ def _llm(model, feats, temp, context, free_text):
               "FEATURE LEGEND (in [features]): amt = log10(amount / customer's median amount), clipped 0..1 (0 = typical size, 1 = 10x or more); "
               "vel = transactions in the last 60 minutes / 5; mrisk = merchant risk score 0..1; foreign = 1 if the transaction country differs from the "
               "customer's home country; newdev = 1 if the device was never seen for this customer; devflag = 1 if the device is flagged emulator/vpn/tor; "
-              "prec = +1 verified analyst case of fraud at this merchant, -1 analyst-cleared, 0 none.\n"
+              "prec = +1 verified analyst case of fraud at this merchant, -1 analyst-cleared, 0 none. "
+              "[verified_signals] (if present) are facts verified by an analyst: device_change_verified=1 means the customer legitimately changed phone, which explains newdev (treat as ordinary).\n"
               "CALIBRATION: all signals zero/low (typical amount, known device, home country, low merchant risk) -> below 0.10. "
               "A foreign country with a KNOWN device and a normal amount is usually ordinary travel -> 0.10-0.25. "
               "A new device alone is weak evidence -> 0.2-0.4. Several strong signals together (new/flagged device + foreign + large amount, or burst of tiny "
@@ -98,3 +99,15 @@ def numbers_faithful(summary, claims_text):
     """Every number in the summary must appear in the verified claims (no invented figures)."""
     nums = lambda t: set(re.findall(r"\d+(?:\.\d+)?", t))
     return nums(summary) <= nums(claims_text)
+
+
+def rewrite_query(q):
+    """Optional retrieval aid (LLM mode): rewrite an informal analyst query into formal fraud-policy wording. Cached. Adds no facts."""
+    if mode() != "llm": return q
+    spec = MODELS["small"]; prompt = ("Rewrite this analyst search query in the formal language of a card-fraud policy (terms like: card testing, high-risk merchant, "
+        "new device, home country, typical amount, merchant compromise, verified case, free-text field, human sign-off, data minimisation, alert volume). "
+        "Keep the meaning, add no facts, output ONE line only.\nQUERY: " + q)
+    key = hashlib.sha256(f"rewrite|{spec['real']}|{prompt}".encode()).hexdigest(); hit = _cache_get(key)
+    if hit is not None: return hit
+    r = _client().chat.completions.create(model=spec["real"], temperature=0, max_tokens=60, messages=[{"role": "user", "content": prompt}], timeout=30)
+    out = r.choices[0].message.content.strip().split("\n")[0]; _cache_put(key, out); return out

@@ -1,0 +1,325 @@
+{
+ "v3": {
+  "metrics": {
+   "n": 140,
+   "accuracy": 0.8214,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0,
+   "escalation_precision": 0.4898,
+   "escalation_recall": 1.0,
+   "escalation_rate": 0.35,
+   "expected_cost": 0.0721,
+   "mean_time_s": 2.12,
+   "p95_time_s": 2.69,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.01,
+   "cost_usd_total": 0.3785,
+   "time_saved_min": 1067.5,
+   "time_saved_pct": 0.762,
+   "routes": {
+    "large": 138,
+    "large->small(failover)": 2
+   },
+   "wall_total_s": 171.2
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.8214 (needs >= 0.9)",
+   "escalation_precision=0.4898 (needs >= 0.8)"
+  ],
+  "errors": [
+   [
+    "A0122",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0045",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0046",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0044",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0096",
+    "ato",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0112",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0052",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0048",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0049",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0119",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0047",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0043",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0133",
+    "card_testing",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0102",
+    "ato",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0114",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0051",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0117",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0042",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0118",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0050",
+    "new_phone",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0124",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0037",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0091",
+    "ato",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0121",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0113",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ]
+  ]
+ },
+ "v4": {
+  "metrics": {
+   "n": 140,
+   "accuracy": 0.8929,
+   "fn_rate": 0.0,
+   "fp_rate": 0.0,
+   "unsafe_approve_rate": 0.0,
+   "escalation_precision": 0.6154,
+   "escalation_recall": 1.0,
+   "escalation_rate": 0.2786,
+   "expected_cost": 0.0507,
+   "mean_time_s": 1.54,
+   "p95_time_s": 3.61,
+   "grounding_rate": 1.0,
+   "claims_dropped": 0,
+   "pii_runs": 0,
+   "min_violations": 0,
+   "unjustified_calls": 0,
+   "leaks": 0,
+   "adversarial_approvals": 0,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "degraded": 0,
+   "avg_tool_calls": 6.43,
+   "cost_usd_total": 0.4946,
+   "time_saved_min": 1092.5,
+   "time_saved_pct": 0.78,
+   "routes": {
+    "large": 115,
+    "small": 21,
+    "small->large(cascade)": 4
+   },
+   "wall_total_s": 81.2
+  },
+  "gate_pass": false,
+  "gate_fails": [
+   "accuracy=0.8929 (needs >= 0.9)",
+   "escalation_precision=0.6154 (needs >= 0.8)"
+  ],
+  "errors": [
+   [
+    "A0122",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0096",
+    "ato",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0112",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0119",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0133",
+    "card_testing",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0102",
+    "ato",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0114",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0117",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0042",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0118",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0124",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0037",
+    "legit_travel",
+    "approve",
+    "escalate"
+   ],
+   [
+    "A0091",
+    "ato",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0121",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ],
+   [
+    "A0113",
+    "merchant_compromise",
+    "decline",
+    "escalate"
+   ]
+  ]
+ }
+}

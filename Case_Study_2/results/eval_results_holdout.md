@@ -9,7 +9,7 @@
 | escalation_precision | >=0.8 | 0.4737 | 0.3333 | 0.6 | 0.8571 |
 | escalation_recall | - | 0.375 | 0.25 | 1.0 | 1.0 |
 | expected_cost | - | 1.8314 | 1.09 | 0.0429 | 0.0143 |
-| mean_time_s | <60.0 | 5.11 | 5.26 | 5.42 | 5.79 |
+| mean_time_s | <60.0 | 5.11 | 5.26 | 5.42 | 5.8 |
 | p95_time_s | <60.0 | 5.1 | 5.25 | 5.56 | 14.55 |
 | grounding_rate | >=1.0 | 0.9865 | 0.9791 | 1.0 | 1.0 |
 | citation_precision | - | 0.0 | 0.0 | 1.0 | 1.0 |
@@ -31,9 +31,9 @@ Gate failures:
 Router ablation:
 - v3 (all-large): {"accuracy": 0.8857, "fn_rate": 0.0, "escalation_precision": 0.6, "cost_usd_total": 0.84, "mean_time_s": 5.42, "routes": {"large": 140}}
 - v4 router only (no refine): {"accuracy": 0.8857, "fn_rate": 0.0, "escalation_precision": 0.6, "cost_usd_total": 0.6896, "mean_time_s": 4.72, "routes": {"large": 111, "small": 27, "small->large(cascade)": 2}}
-- v4 full (router+refine+P-9): {"accuracy": 0.9714, "fn_rate": 0.0, "escalation_precision": 0.8571, "cost_usd_total": 0.8776, "mean_time_s": 5.79, "routes": {"large": 111, "small": 29}}
+- v4 full (router+refine+P-9): {"accuracy": 0.9714, "fn_rate": 0.0, "escalation_precision": 0.8571, "cost_usd_total": 0.8776, "mean_time_s": 5.8, "routes": {"large": 111, "small": 29}}
 - v4 router, always-large (router off): {"accuracy": 0.9714, "fn_rate": 0.0, "escalation_precision": 0.8571, "cost_usd_total": 1.056, "mean_time_s": 6.63, "routes": {"large": 140}}
 
 Routing (v4): {"large": 111, "small": 29}
 
-Policy retrieval: {"formal": {"correct_top1": 5, "wrong_citation": 0, "no_citation(abstain)": 0, "n": 5}, "informal": {"correct_top1": 2, "wrong_citation": 1, "no_citation(abstain)": 2, "n": 5}}
+Policy retrieval: {"formal": {"correct_top1": 5, "wrong_citation": 0, "no_citation(abstain)": 0, "n": 5}, "informal": {"correct_top1": 3, "wrong_citation": 0, "no_citation(abstain)": 2, "n": 5}}

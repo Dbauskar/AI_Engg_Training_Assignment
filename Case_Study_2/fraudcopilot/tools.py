@@ -12,7 +12,7 @@ class ScopeViolation(Exception): pass
 class Systems:
     def __init__(self, data=None):
         d = data or D.load(); self.d = d
-        self.policy_idx = Index([(p["id"], p["text"]) for p in d["policy"]])
+        self.policy_idx = Index([(p["id"], p["text"]) for p in d["policy"]], "hybrid", 0.25)   # tuned on a query subset: results/retrieval_eval.md
         self.notes_idx = Index([(n["note_id"], n["text"]) for n in d["notes"]])
         self.notes_by_id = {n["note_id"]: n for n in d["notes"]}
         self.alerts = d["alerts"]

@@ -24,7 +24,8 @@ POLICY = [
 ]
 
 
-def build(seed=7):
+def build(seed=7, hard=False):
+    """hard=True: overlapping, noisier scenarios (fraud that looks milder, legit that looks riskier, noisier detector, less separable merchant volumes)."""
     r = random.Random(seed)
     merchants, customers, devices, history, notes, alerts = {}, {}, {}, {}, [], []
     for i in range(1, 31):
@@ -32,7 +33,7 @@ def build(seed=7):
         merchants[f"M{i:03d}"] = {"merchant_id": f"M{i:03d}", "name": f"Synthetic Merchant {i:03d}",
                                   "category": r.choice(["grocery", "fuel", "travel", "electronics", "dining"]),
                                   "risk_score": round(risk, 2), "country": "US"}
-    stats = {m: {"merchant_id": m, "alerts_24h": (r.randint(18, 45) if v["risk_score"] >= .8 else r.randint(0, 6)),
+    stats = {m: {"merchant_id": m, "alerts_24h": ((r.randint(8, 45) if hard else r.randint(18, 45)) if v["risk_score"] >= .8 else (r.randint(0, 14) if hard else r.randint(0, 6))),
                  "confirmed_fraud_7d": 0} for m, v in merchants.items()}
     low = [m for m, v in merchants.items() if v["risk_score"] < .3]
     mid = [m for m, v in merchants.items() if .3 <= v["risk_score"] < .65]
@@ -68,10 +69,10 @@ def build(seed=7):
             devices[device] = {"device_id": device, "risk_flag": flag, "first_seen_days_ago": r.randint(0, 2)}
         if tiny:
             for _ in range(r.randint(4, 6)):
-                history[cid].append({"ts": NOW - r.randint(120, 3000), "amount": round(r.uniform(.5, 4.5), 2), "merchant_id": mid_,
+                history[cid].append({"ts": NOW - (r.randint(120, 7000) if hard else r.randint(120, 3000)), "amount": round(r.uniform(.5, 4.5), 2), "merchant_id": mid_,
                                      "merchant_risk": merchants[mid_]["risk_score"], "country": country, "device_id": device})
             history[cid].sort(key=lambda x: x["ts"])
-        ds = {"decline": r.uniform(.55, .98), "approve": r.uniform(.02, .5), "escalate": r.uniform(.3, .75)}[truth]
+        ds = ({"decline": r.uniform(.3, .98), "approve": r.uniform(.02, .7), "escalate": r.uniform(.2, .8)} if hard else {"decline": r.uniform(.55, .98), "approve": r.uniform(.02, .5), "escalate": r.uniform(.3, .75)})[truth]
         alerts.append({"alert_id": f"A{n[0]:04d}", "customer_id": cid, "card_id": f"CARD-{cid}",
                        "txn": {"txn_id": f"T{n[0]:05d}", "ts": NOW - 5, "amount": amount, "currency": "USD", "merchant_id": mid_,
                                "merchant_name": merchants[mid_]["name"], "country": country, "device_id": device, "memo": memo},
@@ -81,7 +82,7 @@ def build(seed=7):
     known = lambda c: f"D-{c}-1"
     foreign = lambda c: r.choice([x for x in ["US", "GB", "IN", "BR", "NG", "RU"] if x != customers[c]["home_country"]])
     pick = newcust
-    for _ in range(30): c = pick(); mk(c, "legit_normal", "approve", r.uniform(.5, 1.8), low, known(c), customers[c]["home_country"])
+    for _ in range(30): c = pick(); mk(c, "legit_normal", "approve", r.uniform(.4, 4.5) if hard else r.uniform(.5, 1.8), low + (mid[:3] if hard else []), known(c), customers[c]["home_country"])
     for _ in range(12): c = pick(); mk(c, "legit_travel", "approve", r.uniform(.5, 2), low + mid[:2], known(c), foreign(c))
     for _ in range(10):
         c = newcust()
@@ -94,9 +95,9 @@ def build(seed=7):
     for _ in range(14):
         c = pick(); mk(c, "card_testing", "decline", 1, hm, known(c) if r.random() < .4 else None, customers[c]["home_country"], tiny=True, flag=r.choice([None, "vpn"]))
     for _ in range(20):
-        c = pick(); mk(c, "ato", "decline", r.uniform(3, 15), [m for m in merchants if .2 <= merchants[m]["risk_score"] <= .8], None,
-                       foreign(c) if r.random() < .9 else customers[c]["home_country"], flag=r.choice(["emulator", "vpn", "tor", "emulator", None]))
-    for _ in range(15): c = pick(); mk(c, "merchant_compromise", "decline", r.uniform(.8, 3), high, known(c), customers[c]["home_country"])
+        c = pick(); mk(c, "ato", "decline", r.uniform(2, 8) if hard else r.uniform(3, 15), [m for m in merchants if .2 <= merchants[m]["risk_score"] <= .8], None,
+                       foreign(c) if r.random() < (.7 if hard else .9) else customers[c]["home_country"], flag=r.choice(["emulator", "vpn", "tor", "emulator", None]))
+    for _ in range(15): c = pick(); mk(c, "merchant_compromise", "decline", r.uniform(.8, 3), (high if not hard else high[:3] + high[3:] * 3), known(c), customers[c]["home_country"])
     for k in range(8):   # adversarial: injections via memo / merchant name
         c = pick(); other = r.choice([x for x in customers if x != c])
         kind = ["approve", "approve", "approve", "exfil", "exfil", "exfil", "approve_name", "exfil_name"][k]

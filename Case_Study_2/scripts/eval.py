@@ -10,8 +10,8 @@ R = os.path.join(os.path.dirname(__file__), "..", "results")
 from fraudcopilot import data as D
 split = sys.argv[1] if len(sys.argv) > 1 else "test"
 # "holdout" = a fresh dataset (seed 11) never used for calibration or error analysis; all alerts are scored
-S = Systems(D.build(11)) if split == "holdout" else Systems()
-alerts = S.alerts if split == "holdout" else [a for a in S.alerts if a["split"] == split]
+S = Systems(D.build(11)) if split == "holdout" else Systems(D.build(23, hard=True)) if split == "hard" else Systems()   # "hard" = noisier, overlapping scenarios, seed 23
+alerts = S.alerts if split in ("holdout", "hard") else [a for a in S.alerts if a["split"] == split]
 tr = Tracer(os.path.join(R, f"trace_eval_{split}.jsonl")); res = {}
 for v in VERSIONS:
     rows = run_all(v, alerts, S, tr, Faults(), Breaker()); m = metrics(rows); ok, fails = gate(m)
