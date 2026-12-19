@@ -1,7 +1,7 @@
-{"kind": "tool_failure", "alert_id": "A0017", "detail": {"tool": "get_merchant_risk", "error": "get_merchant_risk: failed after retries"}, "t": 1797656896.378185}
-{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: failed after retries", "stage": "fallback_rules"}, "t": 1797656896.3807518}
-{"kind": "tool_failure", "alert_id": "A0111", "detail": {"error": "get_transaction_history: failed after retries", "stage": "fallback_rules"}, "t": 1797656896.3815188}
-{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797656896.38212}
-{"kind": "tool_failure", "alert_id": "A0138", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797656896.3827221}
-{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797656896.3833659}
-{"kind": "review_cap", "alert_id": "A0048", "detail": {"history": [{"cycle": 1, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}, {"cycle": 2, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}, {"cycle": 3, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}]}, "t": 1797656896.505914}
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"tool": "get_merchant_risk", "error": "get_merchant_risk: failed after retries"}, "t": 1797660031.26903}
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: failed after retries", "stage": "fallback_rules"}, "t": 1797660031.2707603}
+{"kind": "tool_failure", "alert_id": "A0111", "detail": {"error": "get_transaction_history: failed after retries", "stage": "fallback_rules"}, "t": 1797660031.2713108}
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797660031.2717533}
+{"kind": "tool_failure", "alert_id": "A0138", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797660031.2722619}
+{"kind": "tool_failure", "alert_id": "A0017", "detail": {"error": "get_transaction_history: circuit open", "stage": "fallback_rules"}, "t": 1797660031.2727087}
+{"kind": "review_cap", "alert_id": "A0048", "detail": {"history": [{"cycle": 1, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}, {"cycle": 2, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}, {"cycle": 3, "rec": "approve", "action": "request_changes", "stages": ["history_90d"]}]}, "t": 1797660031.359206}

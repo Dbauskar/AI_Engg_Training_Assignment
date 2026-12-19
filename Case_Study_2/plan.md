@@ -1,6 +1,13 @@
 # Plan: Fraud-Alert Investigation Copilot (Case Study 2)
 
-Status: plan only. No code is written until this is approved.
+**Status: BUILT. This file is the original plan, kept for traceability, with the places where the build differs marked `[CHANGED]`. The README is the source of truth for what was built and measured.**
+
+Key differences between plan and build:
+- `[CHANGED]` Models: the plan said OpenAI gpt-4o / gpt-4o-mini. The supplied OpenRouter workspace blocks OpenAI models, so the real router pair is Claude Sonnet 4.5 (high tier) and Claude Haiku 4.5 (low tier). Deterministic simulation is the default.
+- `[CHANGED]` Retrieval: word TF-IDF became a hybrid of word and character n-grams. Embedding models were not testable (all blocked), so there is no dense retrieval.
+- `[CHANGED]` v1 includes the device tool; v2 = v1 + raw case-note retrieval + wider auto-approve band. v4 adds a merchant-alert-volume tool (policy P-9).
+- `[CHANGED]` Added: context hardening (allow-listed fields), indirect-injection red-team category 7, a `hard` stress dataset, per-slice deploy gate, infrastructure sweeps.
+- `[CHANGED]` Gate outcomes: v4 passes all gates on test and holdout (simulated and real models) but misses two gates on the hard set.
 
 ## 1. Use case (and why)
 **Use case 2: agent drafts a recommended action (approve / decline / escalate) with a mandatory human sign-off.**
@@ -21,7 +28,7 @@ Status: plan only. No code is written until this is approved.
 **Rejected alternatives**
 - Combined index of policy and case snapshots: staleness risk and policy/case conflation.
 - Pure RAG over snapshots: transaction data goes stale.
-- Embedding model: rejected for the offline build. Deterministic lexical (TF-IDF) retrieval needs no network, and tests cover both formal policy language and informal note language.
+- Embedding model: `[CHANGED]` could not be tested (all embedding models on the workspace are blocked). Lexical retrieval was compared on formal, informal and unrelated queries; see README section 1.
 
 **Context assembly:** live tool outputs go first, retrieved text after.
 
@@ -169,17 +176,8 @@ results/           eval, calibration, red-team log, traces
 8. Human sign-off: anonymous refused, analyst accepted.
 
 ## 15. Decisions made
-- **Models: real OpenAI models, with deterministic simulation as the offline/test mode.**
-  - Router: `gpt-4o-mini` (low tier, cheap, fast) vs `gpt-4o` (high tier). Model names are config, easy to change.
-  - The key is read only from the `OPENAI_API_KEY` environment variable. It is never written to a file, committed or logged.
-  - The deterministic `sim-*` models stay as the reproducible mode for CI/tests and as a final fallback tier. A reader without a key can still reproduce the evaluation.
-  - Real-model runs will have some variance. I'll fix temperature and seed where supported, report the real numbers, and note the variance.
-  - Cost control: the full evaluation is about 140 alerts x 4 versions. A `--limit` flag lets me smoke-test cheaply first.
-- **Git:** repo `https://github.com/Dbauskar/AI_Engg_Training_Assignment` (already has a `main` branch).
-  - Work goes into a `Case_Study_2/` subfolder so existing content is not overwritten.
-  - No push until you approve the finished build.
-  - Credentials are used per-command only, never stored in the remote URL, config or any file.
-  - `.gitignore` covers `.env`, traces containing keys, and `__pycache__`.
+- **Models:** `[CHANGED]` Claude Sonnet 4.5 / Haiku 4.5 via OpenRouter (key read only from the `OPENROUTER_API_KEY` environment variable, never written to a file). The deterministic `sim-*` models remain the reproducible default and the final fallback tier.
+- **Git:** repo `https://github.com/Dbauskar/AI_Engg_Training_Assignment`, work in the `Case_Study_2/` subfolder; credentials used per command only.
 
 ## 16. Looping design (patterns adapted from the reference architecture diagram, not copied)
 Three bounded loops. Each has a counter, a hard cap, and a safe exit, and each is logged to the trace.

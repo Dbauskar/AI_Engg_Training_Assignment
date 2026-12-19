@@ -98,8 +98,8 @@ class ToolGateway:
             raise ToolFailure(f"{tool}: circuit open")
         for attempt in range(TOOL_RETRIES + 1):
             mode = self.faults.get(tool)
-            if mode:
-                lat = TOOL_TIMEOUT_MS if mode == "timeout" else TOOL_LATENCY_MS
+            if mode and not (mode == "flaky" and attempt > 0):      # "flaky" = transient: fails the first attempt only
+                lat = TOOL_TIMEOUT_MS if mode in ("timeout", "flaky") else TOOL_LATENCY_MS
                 self.clock_ms += lat; self.br.record(tool, False)
                 self.tr.emit(self.rid, "tool_call", tool=tool, params=p, ok=False, error=mode, latency_ms=lat, attempt=attempt)
                 continue
